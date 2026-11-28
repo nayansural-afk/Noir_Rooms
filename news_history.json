@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "2e2fd938beb37dd88c06a542",
-      "story_id": "dc38a20d0963a1bf",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.theguardian.com/film/2026/aug/19/john-irvin-dead-british-director-tinker-tailor-soldier-spy-hamburger-hill",
-      "title": "John Irvin, British film-maker who directed Tinker Tailor Soldier Spy, dies aged 86",
-      "category": "movie_news",
-      "score": 70.01,
-      "freshness": 65.0,
-      "credibility": 94.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "bafta",
-        "john irvin",
-        "british",
-        "tinker tailor soldier",
-        "hollywood",
-        "hamburger hill",
-        "the dogs",
-        "raw deal john",
-        "irvin",
-        "raw deal",
-        "august",
-        "claire evans"
-      ],
-      "hook": "مخرج بریتانیایی جان ایروین درگذشت؛ آثار بی‌نظیر او در سینما",
-      "hooks": [
-        "جان ایروین، خالق Tinker Tailor Soldier Spy، درگذشت",
-        "مخرج جان ایروین، 86 ساله، درگذشت"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "John Irvin died aged 86"
-      ],
-      "status": "published",
-      "telegram_message_id": 6,
-      "published_at": "2026-08-20T11:31:44.237204+00:00",
-      "text": "مخرج بریتانیایی جان ایروین درگذشت؛ آثار بی‌نظیر او در سینما\n\n🎬 جان ایروین، خالق سریال برنده جایزه BAFTA 'Tinker Tailor Soldier Spy' درگذشت\n\nجان ایروین، کارگردان بریتانیایی و خالق سریال برنده جایزه BAFTA 'Tinker Tailor Soldier Spy'، در 11 اوت در خانه‌اش در آرامش درگذشت. او در طول دوران کاری‌اش فیلم‌های اکشن مانند Hamburger Hill، The Dogs of War و Raw Deal را نیز به کارگردانی رساند و در کنار خانواده‌اش در کنار صحنه‌های خاطره‌انگیز زندگی‌اش پایان یافت.\n\n📌 نکات مهم:\n• جان ایروین در 11 اوت در خانه‌اش در آرامش درگذشت\n• او کارگردان سریال BAFTA 'Tinker Tailor Soldier Spy' و فیلم‌های Hamburger Hill, The Dogs of War, Raw Deal بود\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/aug/19/john-irvin-dead-british-director-tinker-tailor-soldier-spy-hamburger-hill",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "215e4eefed5d58cad62c1e80",
       "story_id": "510bcf8499fa4cd8",
       "source": "The Guardian",
@@ -25970,6 +25918,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "71182a346bc7bef6735e4bcc",
+      "story_id": "dd730009c6e25586",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054",
+      "title": "Rob Lowe Claims ‘The Hotel New Hampshire’ Director Tony Richardson Encouraged the Cast to ‘Have Sex With Each Other’: ‘It Was a Different World’",
+      "category": "actors_directors",
+      "score": 74.08,
+      "freshness": 100.0,
+      "credibility": 96.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": false,
+      "entities": [
+        "netflix",
+        "rob lowe claims",
+        "the hotel new",
+        "hampshire",
+        "director tony richardson",
+        "encouraged",
+        "cast",
+        "have sex with",
+        "each other",
+        "it was",
+        "different world",
+        "rob lowe"
+      ],
+      "hook": "دستیاران هتل نیو همپین: ریکاردسون به روابط جنسی تشویق کرد",
+      "hooks": [
+        "روایت نگران‌کننده از هتل نیو همپین",
+        "دستیاران هتل نیو همپین: رازهای جنسی در صحنه"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "روب لو ادعا کرد که تونی ریکاردسون اعضای بازیگری را به روابط جنسی تشویق کرده"
+      ],
+      "status": "published",
+      "telegram_message_id": 509,
+      "published_at": "2026-11-28T20:40:49.682831+00:00",
+      "text": "دستیاران هتل نیو همپین: ریکاردسون به روابط جنسی تشویق کرد\n\n🎬 روبه‌رو با ریکاردسون: در هتل نیو همپین، روابط جنسی در صحنه\n\nروب لو در مستند جدید نِت‌فلیکس «The Outsider» ادعا کرد که کارگردان تونی ریکاردسون، در فیلم ۱۹۸۴ «Hotel New Hampshire»، اعضای بازیگری را به داشتن روابط جنسی با یکدیگر تشویق کرده بود.\nدر میان بازیگران، ناستاسیا کینسی، جودی فست و دیگران حضور داشتند، و این ادعا باعث بحث‌های گسترده در میان علاقه‌مندان به سینما شد.\n\n📌 نکات مهم:\n• کارگردان تونی ریکاردسون در هتل نیو همپین روابط جنسی را تشویق کرد\n• روب لو این ادعا را در مستند نِت‌فلیکس «The Outsider» مطرح کرد\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26475,7 +26476,8 @@
     "f77552fc0f9f7331d35ab023",
     "92f934eaf1d6f15ac1681e91",
     "633393232483384caa2e798d",
-    "a974bf41338b244e2dd0ede1"
+    "a974bf41338b244e2dd0ede1",
+    "71182a346bc7bef6735e4bcc"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -26980,7 +26982,8 @@
     "https://deadline.com/2026/11/william-shatner-responds-john-carpenter-snub-1237234380",
     "https://www.indiewire.com/features/craft/odyssey-cinematography-hoyte-van-hoytema-1235230743",
     "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o",
-    "https://variety.com/2026/film/columns/scout-willis-thriller-the-prostitute-1236960003"
+    "https://variety.com/2026/film/columns/scout-willis-thriller-the-prostitute-1236960003",
+    "https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054"
   ],
   "category_stats": {
     "movie_news": {
@@ -26990,7 +26993,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 212,
+      "published": 213,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27046,7 +27049,7 @@
       "published": 26
     },
     "20": {
-      "published": 46
+      "published": 47
     },
     "21": {
       "published": 32
@@ -27116,64 +27119,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-18T13:43:51.951288+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-18T17:45:26.220844+00:00",
       "version": 2,
@@ -30131,6 +30076,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-11-28T20:40:49.682951+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 411,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30635,9 +30638,94 @@
     "7c54eb231bf27268",
     "250346446ee3f193",
     "71ac183fc376b408",
-    "9325cf1f332e06cd"
+    "9325cf1f332e06cd",
+    "dd730009c6e25586"
   ],
   "entity_memory": {
+    "netflix": {
+      "count": 4,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "rob lowe claims": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "the hotel new": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "hampshire": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "director tony richardson": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "encouraged": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "cast": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "have sex with": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "each other": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "it was": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "different world": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "rob lowe": {
+      "count": 1,
+      "last_seen": "2026-11-28T20:40:49.682863+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "hollywood": {
       "count": 3,
       "last_seen": "2026-11-28T17:20:25.079657+00:00",
@@ -31607,13 +31695,6 @@
     "inside out": {
       "count": 1,
       "last_seen": "2026-11-26T02:43:52.024724+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "netflix": {
-      "count": 3,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
       "categories": [
         "actors_directors"
       ]
@@ -33395,83 +33476,6 @@
     "lili reinhart": {
       "count": 1,
       "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "talks": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "join": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "polly pocket": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "movie after lily": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "collins exit lili": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "reinhart": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "mattel studios": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "lily collins": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "collins": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "clea": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "louis garrel and": {
-      "count": 1,
-      "last_seen": "2026-11-20T17:30:12.084803+00:00",
       "categories": [
         "movie_news"
       ]
