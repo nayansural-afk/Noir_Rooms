@@ -2,60 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "215e4eefed5d58cad62c1e80",
-      "story_id": "510bcf8499fa4cd8",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.theguardian.com/film/2026/aug/18/phyllida-law-performer-stage-screen-dies",
-      "title": "Phyllida Law, prolific performer across stage and screen, dies aged 94",
-      "category": "movie_news",
-      "score": 70.01,
-      "freshness": 65.0,
-      "credibility": 94.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "phyllida law",
-        "sophie",
-        "emma thompson",
-        "emma",
-        "sophie thompson",
-        "jacky leggo",
-        "born",
-        "glasgow",
-        "bristol old vic",
-        "theatre",
-        "eric thompson",
-        "continue"
-      ],
-      "hook": "پلی‌دِی لا، ستارهٔ بی‌پایان، در 94 سالگی درگذشت",
-      "hooks": [
-        "پلی‌دِی لا درگذشت، ستارهٔ بی‌نظیر",
-        "دوران 8 دههٔ فعالیت، درگذشت در 94 سالگی"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "Phyllida Law died at age 94",
-        "She worked with her daughters Emma and Sophie Thompson",
-        "She studied at Bristol Old Vic Theatre School"
-      ],
-      "status": "published",
-      "telegram_message_id": 8,
-      "published_at": "2026-08-20T11:38:23.779387+00:00",
-      "text": "پلی‌دِی لا، ستارهٔ بی‌پایان، در 94 سالگی درگذشت\n\n🎬 پلی‌دِی لا، بازیگر بی‌نظیر، درگذشت؛ 94 سالگی\n\nپلی‌دِی لا، بازیگر برجستهٔ سکو و پرده، درگذشت و در خانهٔ خود، در کنار خانواده، آرام و صلح‌آمیز.\n\nاو در طول هشت دههٔ فعالیت در صحنه، تلویزیون و سینما، با دخترانش، امّا و سافی تومپسون، در نقش‌های مختلف همکاری کرد و در Bristol Old Vic Theatre School تحصیل کرد.\n\n📌 نکات مهم:\n• دوران 8 دههٔ فعالیت در صحنه، تلویزیون و سینما\n• درگذشت در خانه در کنار خانواده\n• کار با دخترانش، امّا و سافی تومپسون\n• تحصیل در Bristol Old Vic Theatre School\n\n#سینما #فیلم #بازیگر\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/aug/18/phyllida-law-performer-stage-screen-dies",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "f0825d27899b40001d469a35",
       "story_id": "dcf80bd8e54319ba",
       "source": "Deadline",
@@ -25971,6 +25917,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "862db05edfd081d948ac1e42",
+      "story_id": "4bcf073819316d59",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/global/his-weakest-creatures-crime-comedy-ahmed-helmy-hend-sabry-1236959991",
+      "title": "‘His Weakest Creatures’ Director on Offering Hope to Egyptians With His Feel-Good Crime Comedy, Starring Ahmed Helmy and Hend Sabry",
+      "category": "actors_directors",
+      "score": 71.37,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": false,
+      "entities": [
+        "his weakest creatures",
+        "director",
+        "offering hope",
+        "egyptians with his",
+        "feel",
+        "good crime comedy",
+        "starring ahmed helmy",
+        "hend sabry egyptian",
+        "omar hilal",
+        "arab",
+        "friday",
+        "marrakech film festival"
+      ],
+      "hook": "فیلمی که امید را به مصر می‌آورد",
+      "hooks": [
+        "کمدی جرائم با نگاهی امیدبخش",
+        "یک جشنواره در مراكش، دو ستاره عرب"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "فیلم در جشنواره فیلم مراكش نمایش داده شد"
+      ],
+      "status": "published",
+      "telegram_message_id": 510,
+      "published_at": "2026-11-28T22:39:03.938527+00:00",
+      "text": "فیلمی که امید را به مصر می‌آورد\n\n🎬 فیلم 'هست‌های کم‌قوت' اومار هلال، امیدی برای مصر\n\nفیلم جدید اومار هلال، 'هست‌های کم‌قوت'، ترکیبی از کمدی و ترسناک است که در جشنواره فیلم مراكش رونق یافت.\nستارگان احمد حلی و هند سابری در این اثر نقش‌های کلیدی ایفا می‌کنند و پیام امید را به تماشاگران مصر منتقل می‌کنند.\n\n📌 نکات مهم:\n• فیلم توسط اومار هلال ساخته شده است\n• در جشنواره فیلم مراكش رونق یافت\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/global/his-weakest-creatures-crime-comedy-ahmed-helmy-hend-sabry-1236959991",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26477,7 +26476,8 @@
     "92f934eaf1d6f15ac1681e91",
     "633393232483384caa2e798d",
     "a974bf41338b244e2dd0ede1",
-    "71182a346bc7bef6735e4bcc"
+    "71182a346bc7bef6735e4bcc",
+    "862db05edfd081d948ac1e42"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -26983,7 +26983,8 @@
     "https://www.indiewire.com/features/craft/odyssey-cinematography-hoyte-van-hoytema-1235230743",
     "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o",
     "https://variety.com/2026/film/columns/scout-willis-thriller-the-prostitute-1236960003",
-    "https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054"
+    "https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054",
+    "https://variety.com/2026/film/global/his-weakest-creatures-crime-comedy-ahmed-helmy-hend-sabry-1236959991"
   ],
   "category_stats": {
     "movie_news": {
@@ -26993,7 +26994,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 213,
+      "published": 214,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27067,7 +27068,7 @@
       "published": 26
     },
     "22": {
-      "published": 31
+      "published": 32
     },
     "7": {
       "published": 2
@@ -27119,64 +27120,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-18T17:45:26.220844+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-18T21:01:34.269454+00:00",
       "version": 2,
@@ -30134,6 +30077,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-11-28T22:39:03.938628+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 412,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30639,9 +30640,94 @@
     "250346446ee3f193",
     "71ac183fc376b408",
     "9325cf1f332e06cd",
-    "dd730009c6e25586"
+    "dd730009c6e25586",
+    "4bcf073819316d59"
   ],
   "entity_memory": {
+    "his weakest creatures": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "director": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "offering hope": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "egyptians with his": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "feel": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "good crime comedy": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "starring ahmed helmy": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "hend sabry egyptian": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "omar hilal": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "arab": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "friday": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "marrakech film festival": {
+      "count": 1,
+      "last_seen": "2026-11-28T22:39:03.938559+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "netflix": {
       "count": 4,
       "last_seen": "2026-11-28T20:40:49.682863+00:00",
@@ -33393,91 +33479,6 @@
       "last_seen": "2026-11-20T22:53:20.169277+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "the deuce": {
-      "count": 1,
-      "last_seen": "2026-11-20T22:53:20.169277+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "boardwalk empire": {
-      "count": 1,
-      "last_seen": "2026-11-20T22:53:20.169277+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "order": {
-      "count": 1,
-      "last_seen": "2026-11-20T22:53:20.169277+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "actor was": {
-      "count": 1,
-      "last_seen": "2026-11-20T22:53:20.169277+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "carroll": {
-      "count": 1,
-      "last_seen": "2026-11-20T22:53:20.169277+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "blue bloods": {
-      "count": 1,
-      "last_seen": "2026-11-20T22:53:20.169277+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "grand theft auto": {
-      "count": 1,
-      "last_seen": "2026-11-20T22:53:20.169277+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "jon mason": {
-      "count": 1,
-      "last_seen": "2026-11-20T22:53:20.169277+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "mason": {
-      "count": 1,
-      "last_seen": "2026-11-20T22:53:20.169277+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "lewis entertainment": {
-      "count": 1,
-      "last_seen": "2026-11-20T22:53:20.169277+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "amazon": {
-      "count": 3,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "lili reinhart": {
-      "count": 1,
-      "last_seen": "2026-11-20T20:52:03.319513+00:00",
-      "categories": [
-        "movie_news"
       ]
     }
   },
