@@ -2,52 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "855ff45303bf3228d5d390ac",
-      "story_id": "6f637e69e3aa8be4",
-      "source": "The Hollywood Reporter",
-      "sources": [
-        "The Hollywood Reporter"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.hollywoodreporter.com/business/business-news/new-mexico-film-tv-spending-production-1236677757",
-      "title": "Film and TV Spending Dropped In New Mexico. But There’s a Silver Lining",
-      "category": "movie_news",
-      "score": 77.71,
-      "freshness": 100.0,
-      "credibility": 94.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "spending dropped in",
-        "new mexico",
-        "but there",
-        "silver lining as",
-        "there"
-      ],
-      "hook": "بودجه‌های فیلم و تلویزیون در نیومکزیکو کاهش یافت، اما نوری در انتظار است",
-      "hooks": [
-        "کاهش بودجه‌های بزرگ، اما فرصت‌های مستقل در نیومکزیکو",
-        "تراژیک بودجه‌ها، اما رشد فیلم‌های مستقل در نیومکزیکو"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "استودیوهای بزرگ بودجه‌های پروژه‌های اصلی را کاهش می‌دهند",
-        "فعالیت فیلمبرداری در نیومکزیکو افزایش یافته"
-      ],
-      "status": "published",
-      "telegram_message_id": 13,
-      "published_at": "2026-08-20T20:00:43.111200+00:00",
-      "text": "بودجه‌های فیلم و تلویزیون در نیومکزیکو کاهش یافت، اما نوری در انتظار است\n\n🎬 کاهش بودجه‌های فیلم و تلویزیون در نیومکزیکو، اما نوری در انتظار\n\nاستودیوهای بزرگ در حال کاهش بودجه‌های پروژه‌های اصلی و سریال‌های بزرگ هستند، که باعث کاهش تعداد پروژه‌های بزرگ می‌شود.\nدر عوض، فیلم‌های مستقل رونق پیدا کرده و فعالیت‌های فیلمبرداری در این ایالت افزایش یافته است.\n\n📌 نکات مهم:\n• کاهش بودجه‌های استودیوهای بزرگ\n• کاهش پروژه‌های بزرگ\n• افزایش فیلم‌های مستقل\n• افزایش فعالیت فیلمبرداری\n\n#سینما #فیلم\n\n🔗 منبع: The Hollywood Reporter\nhttps://www.hollywoodreporter.com/business/business-news/new-mexico-film-tv-spending-production-1236677757",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "e923d0db739cecbd3c016aca",
       "story_id": "1cf45af28b7c50c4",
       "source": "The Guardian",
@@ -25975,6 +25929,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "3084f6dd2a6ce17247a720c3",
+      "story_id": "4fc605e88e3ee947",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398",
+      "title": "How SICA Helped Turn Ivorian Literary Classic ‘Ebinto’ Into a Homegrown Film Success Story",
+      "category": "movie_news",
+      "score": 85.3,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "helped turn ivorian",
+        "literary classic",
+        "ebinto",
+        "into",
+        "homegrown film success",
+        "story ivory coast",
+        "international salon",
+        "audiovisual content",
+        "abidjan",
+        "west africa",
+        "paris",
+        "grand rex"
+      ],
+      "hook": "سینمای آیوریا: از ادبیات به کانون تماشاگران در پاریس",
+      "hooks": [
+        "سینمای آیوریا در پاریس: داستانی از ادبیات و موفقیت",
+        "سینمای آیوریا: از ادبیات به کانون تماشاگران در پاریس"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "سِی‌کَا کمک کرد «Ebinto» به فیلم محلی موفق تبدیل شود"
+      ],
+      "status": "published",
+      "telegram_message_id": 514,
+      "published_at": "2026-11-29T21:03:45.208799+00:00",
+      "text": "سینمای آیوریا: از ادبیات به کانون تماشاگران در پاریس\n\n🎬 سینمای آیوریا: «Ebinto»، موفقیت محلی که در پاریس فروغ یافت\n\nسینمای آیوریا با کمک سِی‌کَا، اثر ادبی کلاسیک «Ebinto» را به یک فیلم موفق محلی تبدیل کرد. این فیلم در سراسر غرب آفریقا تماشاگران جذب کرده و شش نمایش در سینمای Grand Rex پاریس را پر کرده است.\nکارگردان لوک گنپا، با اقتباس از رمان امادو کون، این اثر را به تصویر کشید و نشان داد که سینمای آیوریا می‌تواند در بازارهای بین‌المللی رقابت کند.\n\n📌 نکات مهم:\n• سِی‌کَا کمک کرد «Ebinto» به فیلم محلی موفق تبدیل شود\n• شش نمایش در سینمای Grand Rex پاریس پر شد\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26485,7 +26492,8 @@
     "862db05edfd081d948ac1e42",
     "faa06c148ea5ff71ba35f6de",
     "01fb1b24271f327976e6d777",
-    "d4f0150e4e3ca904143b890e"
+    "d4f0150e4e3ca904143b890e",
+    "3084f6dd2a6ce17247a720c3"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -26995,11 +27003,12 @@
     "https://variety.com/2026/film/global/his-weakest-creatures-crime-comedy-ahmed-helmy-hend-sabry-1236959991",
     "https://deadline.com/2026/11/denis-villeneuve-disappointed-avengers-dune-release-date-1237234307",
     "https://variety.com/2026/film/markets-festivals/reza-rahadian-casparina-prison-island-doc-jaff-market-1236960311",
-    "https://variety.com/2026/film/features/eldar-isgandarov-club-kid-the-debut-a24-awards-season-azerbaijan-1236960265"
+    "https://variety.com/2026/film/features/eldar-isgandarov-club-kid-the-debut-a24-awards-season-azerbaijan-1236960265",
+    "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 251,
+      "published": 252,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27064,7 +27073,7 @@
       "published": 47
     },
     "21": {
-      "published": 32
+      "published": 33
     },
     "23": {
       "published": 38
@@ -27131,64 +27140,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-19T14:13:01.341547+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-19T17:56:40.864249+00:00",
       "version": 2,
@@ -30146,6 +30097,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-11-29T21:03:45.208903+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Will Yun Lee Boards John Hensley’s ‘White Lightning Lullaby’",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 412,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30655,9 +30664,94 @@
     "4bcf073819316d59",
     "888471454c46dcb0",
     "5ecd0e76bd651129",
-    "2c903d5c8d10fe43"
+    "2c903d5c8d10fe43",
+    "4fc605e88e3ee947"
   ],
   "entity_memory": {
+    "helped turn ivorian": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "literary classic": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "ebinto": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "into": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "homegrown film success": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "story ivory coast": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "international salon": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "audiovisual content": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "abidjan": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "west africa": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "paris": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "grand rex": {
+      "count": 1,
+      "last_seen": "2026-11-29T21:03:45.208833+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "a24": {
       "count": 4,
       "last_seen": "2026-11-29T17:24:11.347570+00:00",
@@ -33411,90 +33505,6 @@
       "last_seen": "2026-11-21T21:57:51.799509+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "according": {
-      "count": 1,
-      "last_seen": "2026-11-21T21:57:51.799509+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "puck": {
-      "count": 1,
-      "last_seen": "2026-11-21T21:57:51.799509+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "matthew belloni": {
-      "count": 1,
-      "last_seen": "2026-11-21T21:57:51.799509+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "culkin": {
-      "count": 1,
-      "last_seen": "2026-11-21T21:57:51.799509+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "kevin": {
-      "count": 1,
-      "last_seen": "2026-11-21T21:57:51.799509+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "deadline": {
-      "count": 1,
-      "last_seen": "2026-11-21T21:57:51.799509+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "makeup team transformed": {
-      "count": 1,
-      "last_seen": "2026-11-21T19:53:31.059742+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "stars andrew scott": {
-      "count": 1,
-      "last_seen": "2026-11-21T19:53:31.059742+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "olivia colman": {
-      "count": 1,
-      "last_seen": "2026-11-21T19:53:31.059742+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "bring": {
-      "count": 1,
-      "last_seen": "2026-11-21T19:53:31.059742+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "story": {
-      "count": 1,
-      "last_seen": "2026-11-21T19:53:31.059742+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ian charleson": {
-      "count": 1,
-      "last_seen": "2026-11-21T19:53:31.059742+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
