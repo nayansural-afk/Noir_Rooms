@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "e923d0db739cecbd3c016aca",
-      "story_id": "1cf45af28b7c50c4",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.theguardian.com/film/2026/aug/17/beatles-film-recreates-iconic-abbey-road-album-cover-sam-mendes",
-      "title": "Beatles film recreates iconic Abbey Road album cover",
-      "category": "movie_news",
-      "score": 64.51,
-      "freshness": 40.0,
-      "credibility": 94.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "beatles",
-        "abbey road",
-        "social",
-        "sam mendes",
-        "london",
-        "footage",
-        "sunday",
-        "harris dickinson",
-        "john lennon",
-        "barry keoghan",
-        "ringo starr",
-        "paul mescal"
-      ],
-      "hook": "فیلم بیاتلز، بازسازی پوشش آبی را در خیابان آبی",
-      "hooks": [
-        "سازمان‌سازی بیاتلز در خیابان آبی",
-        "فیلم جدید بیاتلز در استودیو آبی"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فیلم بیاتلز در حال ساخت است",
-        "فیلم در استودیو آبی در لندن فیلمبرداری می‌کند"
-      ],
-      "status": "published",
-      "telegram_message_id": 14,
-      "published_at": "2026-08-20T21:58:46.569723+00:00",
-      "text": "فیلم بیاتلز، بازسازی پوشش آبی را در خیابان آبی\n\n🎬 سازمان‌سازی بیاتلز در خیابان آبی: فیلم جدید سام مدنس\n\nفیلم بیاتلز، که توسط کارگردان سام مدنس ساخته می‌شود، در استودیو آبی در لندن فیلمبرداری می‌کند. بازیگران شامل حریس دیکنسون به عنوان جان لنوین و باری کیگن به عنوان رینگو استرونگ هستند.\n\nدر این فیلم، بازسازی پوشش آلبوم آبی را در خیابان آبی نشان می‌دهد و به یادبود لحظه‌ای معروف است که بیاتلز در آن عکس گرفته بودند.\n\n📌 نکات مهم:\n• فیلم بیاتلز توسط سام مدنس ساخته می‌شود\n• حریس دیکنسون نقش جان لنوین را بازی می‌کند\n• باری کیگن نقش رینگو استرونگ را بازی می‌کند\n• فیلم در استودیو آبی در لندن فیلمبرداری می‌کند\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/aug/17/beatles-film-recreates-iconic-abbey-road-album-cover-sam-mendes",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "05ef33d04a0147d2644ac815",
       "story_id": "402069b4ca4b1e00",
       "source": "The Hollywood Reporter",
@@ -25982,6 +25929,60 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "6243db3a932e896ff4647f52",
+      "story_id": "42a50dc518744deb",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film",
+        "Deadline"
+      ],
+      "multi_source_count": 2,
+      "url": "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934",
+      "title": "‘All Of A Sudden’ Arrives, ‘Elsinore’ Expands In Dense Indie Weekend Ahead Of Gotham Awards — Specialty Box Office",
+      "category": "box_office",
+      "score": 46.05,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 71.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "all of",
+        "sudden",
+        "arrives",
+        "elsinore",
+        "expands in dense",
+        "indie weekend ahead",
+        "of gotham awards",
+        "specialty box office",
+        "buzzy",
+        "thanksgiving",
+        "club kid",
+        "wicker"
+      ],
+      "hook": "فروش ویژه در تعطیلات شکرگزاری",
+      "hooks": [
+        "فروش ویژه در تعطیلات شکرگزاری",
+        "فروش ویژه در هفته گاموت"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "All Of A Sudden arrives",
+        "Elsinore expands"
+      ],
+      "status": "published",
+      "telegram_message_id": 515,
+      "published_at": "2026-11-29T22:57:19.006367+00:00",
+      "text": "فروش ویژه در تعطیلات شکرگزاری\n\n🎬 فروش ویژه: «All Of A Sudden» می‌آید و «Elsinore» گسترش می‌یابد\n\nدر آخر هفته تعطیلات شکرگزاری، فیلم‌های مستقل با نظرات عالی و تبلیغات کلامی قوی به صحنه می‌آیند. «All Of A Sudden» به عنوان یک تازه‌نشر، در کنار فیلم‌های ثابت مانند «Club Kid» و «Elsinore» حضور پیدا می‌کند و در حالی که فیلم‌های دیگری مانند «Wicker» و «The Last Living Pickpocket In New York» در حال کاهش فروش هستند، بازار ویژه در حال حرکت است.\n\nبا نزدیک شدن به جشنواره فیلم گاموت، این هفته ویژه برای علاقه‌مندان به سینمای مستقل، فرصتی طلایی برای تجربه آثار جدید و قدیمی است.\n\n📌 نکات مهم:\n• «All Of A Sudden» به بازار می‌آید\n• «Elsinore» در هفته شکرگزاری گسترش می‌یابد\n• فروش ویژه در تعطیلات شکرگزاری رونق می‌یابد\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26493,7 +26494,8 @@
     "faa06c148ea5ff71ba35f6de",
     "01fb1b24271f327976e6d777",
     "d4f0150e4e3ca904143b890e",
-    "3084f6dd2a6ce17247a720c3"
+    "3084f6dd2a6ce17247a720c3",
+    "6243db3a932e896ff4647f52"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27004,7 +27006,8 @@
     "https://deadline.com/2026/11/denis-villeneuve-disappointed-avengers-dune-release-date-1237234307",
     "https://variety.com/2026/film/markets-festivals/reza-rahadian-casparina-prison-island-doc-jaff-market-1236960311",
     "https://variety.com/2026/film/features/eldar-isgandarov-club-kid-the-debut-a24-awards-season-azerbaijan-1236960265",
-    "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398"
+    "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398",
+    "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934"
   ],
   "category_stats": {
     "movie_news": {
@@ -27032,7 +27035,7 @@
       "samples_with_metrics": 0
     },
     "box_office": {
-      "published": 14,
+      "published": 15,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27088,7 +27091,7 @@
       "published": 26
     },
     "22": {
-      "published": 32
+      "published": 33
     },
     "7": {
       "published": 2
@@ -27140,64 +27143,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-19T17:56:40.864249+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-19T21:06:05.347263+00:00",
       "version": 2,
@@ -30155,6 +30100,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-11-29T22:57:19.006479+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Will Yun Lee Boards John Hensley’s ‘White Lightning Lullaby’",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 409,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30665,9 +30668,97 @@
     "888471454c46dcb0",
     "5ecd0e76bd651129",
     "2c903d5c8d10fe43",
-    "4fc605e88e3ee947"
+    "4fc605e88e3ee947",
+    "42a50dc518744deb"
   ],
   "entity_memory": {
+    "club kid": {
+      "count": 2,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "elsinore": {
+      "count": 3,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "specialty box office": {
+      "count": 3,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "all of": {
+      "count": 1,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "sudden": {
+      "count": 1,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "arrives": {
+      "count": 1,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "expands in dense": {
+      "count": 1,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "indie weekend ahead": {
+      "count": 1,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "of gotham awards": {
+      "count": 1,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "buzzy": {
+      "count": 1,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "thanksgiving": {
+      "count": 1,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "wicker": {
+      "count": 1,
+      "last_seen": "2026-11-29T22:57:19.006399+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
     "helped turn ivorian": {
       "count": 1,
       "last_seen": "2026-11-29T21:03:45.208833+00:00",
@@ -30796,13 +30887,6 @@
       ]
     },
     "the azerbaijani": {
-      "count": 1,
-      "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "club kid": {
       "count": 1,
       "last_seen": "2026-11-29T17:24:11.347570+00:00",
       "categories": [
@@ -33181,21 +33265,7 @@
         "actors_directors"
       ]
     },
-    "elsinore": {
-      "count": 2,
-      "last_seen": "2026-11-22T22:15:19.067412+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "andrew scott": {
-      "count": 2,
-      "last_seen": "2026-11-22T22:15:19.067412+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "specialty box office": {
       "count": 2,
       "last_seen": "2026-11-22T22:15:19.067412+00:00",
       "categories": [
@@ -33442,69 +33512,6 @@
       "last_seen": "2026-11-22T00:14:19.199712+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "running to helm": {
-      "count": 1,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "escape": {
-      "count": 1,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "reimagining after": {
-      "count": 1,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "zack snyder": {
-      "count": 1,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "carpenter": {
-      "count": 1,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "synder": {
-      "count": 1,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "home alone": {
-      "count": 1,
-      "last_seen": "2026-11-21T21:57:51.799509+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "christmas": {
-      "count": 1,
-      "last_seen": "2026-11-21T21:57:51.799509+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "seth rogen": {
-      "count": 1,
-      "last_seen": "2026-11-21T21:57:51.799509+00:00",
-      "categories": [
-        "movie_news"
       ]
     }
   },
