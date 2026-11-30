@@ -2,61 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "05ef33d04a0147d2644ac815",
-      "story_id": "402069b4ca4b1e00",
-      "source": "The Hollywood Reporter",
-      "sources": [
-        "The Hollywood Reporter",
-        "Variety"
-      ],
-      "multi_source_count": 2,
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/dave-bautista-god-of-war-kratos-1236663324",
-      "title": "Dave Bautista Officially Cast as Kratos in ‘God of War’ Series",
-      "category": "actors_directors",
-      "score": 51.87,
-      "freshness": 100.0,
-      "credibility": 94.0,
-      "audience_interest": 66.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": true,
-      "entities": [
-        "dave bautista officially",
-        "cast",
-        "kratos",
-        "series the",
-        "guardians",
-        "galaxy",
-        "ryan hurst",
-        "prime video",
-        "hurst",
-        "series dave bautista",
-        "variety",
-        "amazon prime video",
-        "bautista"
-      ],
-      "hook": "دیو باوتیستا به نقش کراتوس در سریال 'گاد آف وار' منصوب شد",
-      "hooks": [
-        "دیو باوتیستا جای ریان هرس را در 'گاد آف وار' می‌گیرد",
-        "ریان هرس به دلیل صدمه در صحنه، جای دیو باوتیستا را می‌گیرد"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "دیو باوتیستا به طور رسمی در سریال 'گاد آف وار' نقش کراتوس را بر عهده گرفته است",
-        "ریان هرس در حین فیلمبرداری صدمه‌ای دریافت کرده"
-      ],
-      "status": "published",
-      "telegram_message_id": 15,
-      "published_at": "2026-08-20T23:02:29.434948+00:00",
-      "text": "دیو باوتیستا به نقش کراتوس در سریال 'گاد آف وار' منصوب شد\n\n🎬 دیو باوتیستا در سریال 'گاد آف وار' جای ریان هرس را می‌گیرد\n\nدیو باوتیستا، بازیگر معروف از سریال 'گاردینز آف گالاکسی'، به طور رسمی در سریال 'گاد آف وار' نقش کراتوس را بر عهده گرفته است.\nریان هرس، که در حین فیلمبرداری صدمه‌ای دریافت کرده بود، جای او را در این سریال Prime Video می‌گیرد.\n\n📌 نکات مهم:\n• دیو باوتیستا در سریال 'گاد آف وار' نقش کراتوس را بر عهده گرفته است\n• ریان هرس در حین فیلمبرداری صدمه‌ای دریافت کرده و جای او را در سریال می‌گیرد\n\n✅ تأیید چندمنبعی: The Hollywood Reporter, Variety\n\n#سینما #فیلم\n\n🔗 منبع: The Hollywood Reporter\nhttps://www.hollywoodreporter.com/tv/tv-news/dave-bautista-god-of-war-kratos-1236663324",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "9804cd53ed99792a82302db1",
       "story_id": "dcb2c91443ff1358",
       "source": "Deadline Film",
@@ -25983,6 +25928,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "873db5e4f9b98cbd4e84daab",
+      "story_id": "8568183f84c7aab6",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462",
+      "title": "Luke Wilson Says Sarah Jessica Parker ‘Helped Put’ ‘The Family Stone’ Sequel Together, Teases November 2027 Release Date: ‘It’s Been Really Fun’",
+      "category": "movie_news",
+      "score": 79.8,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 60.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": false,
+      "entities": [
+        "luke wilson says",
+        "sarah jessica parker",
+        "helped put",
+        "the family stone",
+        "sequel together",
+        "teases november",
+        "release date",
+        "been really fun",
+        "luke wilson",
+        "the families stone",
+        "family stone",
+        "rachel"
+      ],
+      "hook": "سارا جکسون پارکر، لئو ولین و خانواده‌ی دوباره‌ی 'The Family Stone'",
+      "hooks": [
+        "سارا جکسون پارکر در پشت صحنه‌ی 'The Family Stone'",
+        "نویسنده‌ی 'The Family Stone' در مورد بازیگران بازگشتی"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "Luke Wilson says Sarah Jessica Parker helped put The Family Stone sequel together."
+      ],
+      "status": "published",
+      "telegram_message_id": 516,
+      "published_at": "2026-11-30T01:52:51.980311+00:00",
+      "text": "سارا جکسون پارکر، لئو ولین و خانواده‌ی دوباره‌ی 'The Family Stone'\n\n🎬 سارا جکسون پارکر، لئو ولین و بازگشت خانواده‌ی 'The Family Stone'\n\nلئو ولین در مورد تجربه‌ی فیلم‌سازی در 'The Family Stone' جدید صحبت می‌کند و می‌گوید که سارا جکسون پارکر در شکل‌گیری این سریال نقش مهمی داشت.\nسریال در نوامبر ۲۰۲۷ منتشر خواهد شد و بازگشت بازیگران اصلی مانند رِیچل مک‌آدمز، سارا جکسون پارکر و کلیر دانز را جشن می‌گیرد.\n\n📌 نکات مهم:\n• سارا جکسون پارکر در شکل‌گیری سریال کمک کرد\n• پیش‌بینی انتشار در نوامبر ۲۰۲۷\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26495,7 +26493,8 @@
     "01fb1b24271f327976e6d777",
     "d4f0150e4e3ca904143b890e",
     "3084f6dd2a6ce17247a720c3",
-    "6243db3a932e896ff4647f52"
+    "6243db3a932e896ff4647f52",
+    "873db5e4f9b98cbd4e84daab"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27007,11 +27006,12 @@
     "https://variety.com/2026/film/markets-festivals/reza-rahadian-casparina-prison-island-doc-jaff-market-1236960311",
     "https://variety.com/2026/film/features/eldar-isgandarov-club-kid-the-debut-a24-awards-season-azerbaijan-1236960265",
     "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398",
-    "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934"
+    "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934",
+    "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 252,
+      "published": 253,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27106,7 +27106,7 @@
       "published": 23
     },
     "1": {
-      "published": 9
+      "published": 10
     },
     "2": {
       "published": 8
@@ -27143,64 +27143,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-19T21:06:05.347263+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-19T23:21:20.704045+00:00",
       "version": 2,
@@ -30158,6 +30100,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-11-30T01:52:51.980433+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Will Yun Lee Boards John Hensley’s ‘White Lightning Lullaby’",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 412,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30669,9 +30669,94 @@
     "5ecd0e76bd651129",
     "2c903d5c8d10fe43",
     "4fc605e88e3ee947",
-    "42a50dc518744deb"
+    "42a50dc518744deb",
+    "8568183f84c7aab6"
   ],
   "entity_memory": {
+    "luke wilson says": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "sarah jessica parker": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "helped put": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the family stone": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "sequel together": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "teases november": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "release date": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "been really fun": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "luke wilson": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the families stone": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "family stone": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "rachel": {
+      "count": 1,
+      "last_seen": "2026-11-30T01:52:51.980346+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "club kid": {
       "count": 2,
       "last_seen": "2026-11-29T22:57:19.006399+00:00",
@@ -33424,92 +33509,6 @@
     "about syrian officer": {
       "count": 1,
       "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "who blew": {
-      "count": 1,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "whistle": {
-      "count": 1,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "assad regime torture": {
-      "count": 1,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "be directed": {
-      "count": 1,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ameer fakher eldin": {
-      "count": 1,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "the stranger": {
-      "count": 1,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "yunan": {
-      "count": 1,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "having": {
-      "count": 2,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "new york": {
-      "count": 3,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "dc": {
-      "count": 3,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "john carpenter reveals": {
-      "count": 1,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "robert rodriguez in": {
-      "count": 1,
-      "last_seen": "2026-11-22T00:14:19.199712+00:00",
       "categories": [
         "actors_directors"
       ]
