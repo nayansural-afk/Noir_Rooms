@@ -2,52 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "75f00634412f4d558f066491",
-      "story_id": "e2b34dfd39649b53",
-      "source": "BBC",
-      "sources": [
-        "BBC"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.bbc.co.uk/news/articles/cr7kddmn97do",
-      "title": "Actress Phyllida Law, mother of Emma and Sophie Thompson, dies at 94",
-      "category": "movie_news",
-      "score": 63.98,
-      "freshness": 40.0,
-      "credibility": 92.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.56,
-      "is_breaking": true,
-      "entities": [
-        "actress phyllida law",
-        "emma",
-        "sophie thompson",
-        "dame emma",
-        "sophie"
-      ],
-      "hook": "دختران سینما، مادرشان فوت کرد: فیلدا لا در 94 سالگی",
-      "hooks": [
-        "فیلدا لا، مادر دو ستاره سینما، درگذشت",
-        "در 94 سالگی، فیلدا لا، مادر امّا و سافی، جان داد"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فیلدا لا در سن 94 سالگی درگذشت",
-        "فیلدا لا در فیلم 1996 'Emma' با دخترانش حضور داشت"
-      ],
-      "status": "published",
-      "telegram_message_id": 17,
-      "published_at": "2026-08-21T05:51:24.539203+00:00",
-      "text": "دختران سینما، مادرشان فوت کرد: فیلدا لا در 94 سالگی\n\n🎬 فیلدا لا، مادر دو ستاره سینما، درگذشت\n\nفیلدا لا، بازیگر برجسته بریتانیایی، درگذشت. او در سن 94 سالگی درگذشت.\nلا نه تنها در نقش‌های خود، بلکه در کنار دخترانش، امّا و سافی، در فیلم‌های مختلف حضور داشت، از جمله فیلم 1996 به نام 'Emma'.\n\n📌 نکات مهم:\n• درگذشت در سن 94 سالگی\n• در فیلم‌های مشترک با دخترانش، از جمله 'Emma' 1996\n\n#سینما #فیلم\n\n🔗 منبع: BBC\nhttps://www.bbc.co.uk/news/articles/cr7kddmn97do",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "9a219ea59e411411f0abb9d0",
       "story_id": "74eeb13a0a8ecd25",
       "source": "Variety Film",
@@ -25981,6 +25935,57 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "2f0130dab486f02cd8446200",
+      "story_id": "16e4a3e1e34be2e7",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.theguardian.com/film/2026/nov/30/uncut-gems-safdie-brothers-feelgood-movie",
+      "title": "‘I find immense comfort’: why Uncut Gems is my feelgood movie",
+      "category": "movie_news",
+      "score": 73.75,
+      "freshness": 82.0,
+      "credibility": 94.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": true,
+      "entities": [
+        "uncut gems",
+        "safdies",
+        "new york",
+        "here",
+        "across",
+        "josh",
+        "benny safdie",
+        "high",
+        "marty supreme",
+        "the smashing machine",
+        "continue"
+      ],
+      "hook": "Uncut Gems: آرامش در دل اضطراب",
+      "hooks": [
+        "فیلم اضطراب‌آور، آرامش‌بخش",
+        "Uncut Gems، آرامش در هیاهو"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "Uncut Gems به‌عنوان فیلم آرامش‌بخش برای نویسنده شناخته شد"
+      ],
+      "status": "published",
+      "telegram_message_id": 518,
+      "published_at": "2026-11-30T21:55:35.012306+00:00",
+      "text": "Uncut Gems: آرامش در دل اضطراب\n\n🎬 Uncut Gems: فیلم اضطراب‌آور که آرامش‌بخش است\n\nUncut Gems، فیلمی از برادران Safdie، به‌عنوان یک فیلم آرامش‌بخش برای نویسنده معرفی شد. در حالی که این فیلم به‌صورت معمولی اضطراب‌زا است، نویسنده احساس راحتی و آرامش در تماشای آن می‌کند.\n\nاین انتخاب غیرمنتظره، نشان می‌دهد که حتی در دل هیاهوی نیویورک، فیلمی می‌تواند حس آرامش را به ما برساند.\n\n📌 نکات مهم:\n• Uncut Gems فیلمی از برادران Safdie است\n• نویسنده این فیلم را به‌عنوان فیلم آرامش‌بخش می‌داند\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/nov/30/uncut-gems-safdie-brothers-feelgood-movie",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26495,7 +26500,8 @@
     "3084f6dd2a6ce17247a720c3",
     "6243db3a932e896ff4647f52",
     "873db5e4f9b98cbd4e84daab",
-    "dfb4c66e473abbc6d58bc99c"
+    "dfb4c66e473abbc6d58bc99c",
+    "2f0130dab486f02cd8446200"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27009,11 +27015,12 @@
     "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398",
     "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934",
     "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462",
-    "https://deadline.com/2026/11/this-is-private-short-film-interview-leandre-thomas-1237235046"
+    "https://deadline.com/2026/11/this-is-private-short-film-interview-leandre-thomas-1237235046",
+    "https://www.theguardian.com/film/2026/nov/30/uncut-gems-safdie-brothers-feelgood-movie"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 253,
+      "published": 254,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27078,7 +27085,7 @@
       "published": 47
     },
     "21": {
-      "published": 33
+      "published": 34
     },
     "23": {
       "published": 38
@@ -27145,64 +27152,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-20T01:43:48.883510+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 410,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-20T13:54:26.485927+00:00",
       "version": 2,
@@ -30160,6 +30109,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-11-30T21:55:35.012411+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Will Yun Lee Boards John Hensley’s ‘White Lightning Lullaby’",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Britt Robertson Joins Kellan Lutz In Faith-Based Survival Thriller ‘The Rescue’ — AFM",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 410,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30673,9 +30680,89 @@
     "4fc605e88e3ee947",
     "42a50dc518744deb",
     "8568183f84c7aab6",
-    "b1a44479847ea21b"
+    "b1a44479847ea21b",
+    "16e4a3e1e34be2e7"
   ],
   "entity_memory": {
+    "continue": {
+      "count": 7,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "uncut gems": {
+      "count": 1,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "safdies": {
+      "count": 1,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "new york": {
+      "count": 1,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "here": {
+      "count": 1,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "across": {
+      "count": 1,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "josh": {
+      "count": 1,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "benny safdie": {
+      "count": 1,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "high": {
+      "count": 1,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "marty supreme": {
+      "count": 1,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the smashing machine": {
+      "count": 1,
+      "last_seen": "2026-11-30T21:55:35.012339+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "director": {
       "count": 2,
       "last_seen": "2026-11-30T16:42:10.531853+00:00",
@@ -32150,15 +32237,6 @@
         "movie_news"
       ]
     },
-    "continue": {
-      "count": 6,
-      "last_seen": "2026-11-26T18:48:11.318574+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "box_office"
-      ]
-    },
     "they": {
       "count": 1,
       "last_seen": "2026-11-26T18:48:11.318574+00:00",
@@ -33442,77 +33520,6 @@
       "last_seen": "2026-11-22T22:15:19.067412+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "opens strong": {
-      "count": 1,
-      "last_seen": "2026-11-22T22:15:19.067412+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "focus features": {
-      "count": 1,
-      "last_seen": "2026-11-22T22:15:19.067412+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "wednesday": {
-      "count": 1,
-      "last_seen": "2026-11-22T22:15:19.067412+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ramayana": {
-      "count": 2,
-      "last_seen": "2026-11-22T20:04:22.765467+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
-    "sets new": {
-      "count": 1,
-      "last_seen": "2026-11-22T20:04:22.765467+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "box office record": {
-      "count": 1,
-      "last_seen": "2026-11-22T20:04:22.765467+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "indian films with": {
-      "count": 1,
-      "last_seen": "2026-11-22T20:04:22.765467+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "nitesh tiwari": {
-      "count": 1,
-      "last_seen": "2026-11-22T20:04:22.765467+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "hindu": {
-      "count": 1,
-      "last_seen": "2026-11-22T20:04:22.765467+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "indian": {
-      "count": 1,
-      "last_seen": "2026-11-22T20:04:22.765467+00:00",
-      "categories": [
-        "movie_news"
       ]
     }
   },
