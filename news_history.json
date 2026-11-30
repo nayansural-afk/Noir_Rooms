@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "9804cd53ed99792a82302db1",
-      "story_id": "dcb2c91443ff1358",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film"
-      ],
-      "multi_source_count": 1,
-      "url": "https://deadline.com/lists/jenna-ortega-upcoming-movies-tv-shows",
-      "title": "Upcoming Jenna Ortega Projects From ‘Klara And The Sun’ To ‘The Gallerist’",
-      "category": "movie_news",
-      "score": 49.09,
-      "freshness": 82.0,
-      "credibility": 96.0,
-      "audience_interest": 63.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.58,
-      "is_breaking": true,
-      "entities": [
-        "netflix",
-        "upcoming jenna ortega",
-        "projects from",
-        "klara and the",
-        "the gallerist",
-        "wednesday",
-        "jenna ortega",
-        "season",
-        "tim burton",
-        "in october",
-        "taika waititi",
-        "klara"
-      ],
-      "hook": "جنیه اورتیه در پروژه‌های آینده‌اش، از «کلارا و خورشید» تا «گالریست»",
-      "hooks": [
-        "جنیه اورتیه در صحنه‌های جدید، از «کلارا و خورشید» تا «گالریست»",
-        "پروژه‌های آینده جنیه اورتیه: «کلارا و خورشید»، «گالریست» و سه‌ام فصل «دوشنبه»"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "جنیه اورتیه در فیلم «کلارا و خورشید» نقش دارد"
-      ],
-      "status": "published",
-      "telegram_message_id": 16,
-      "published_at": "2026-08-21T03:32:16.082414+00:00",
-      "text": "جنیه اورتیه در پروژه‌های آینده‌اش، از «کلارا و خورشید» تا «گالریست»\n\n🎬 جنیه اورتیه در مسیرهای سینمایی: «کلارا و خورشید»، «گالریست» و فصل سوم «دوشنبه»\n\nجنیه اورتیه، ستاره سریال «دوشنبه»، در فصل سوم این سریال که توسط تیم برتون کارگردانی می‌شود، حضور دارد.\n\nاو همچنین در فیلم «کلارا و خورشید» که توسط تایکا ویتی کارگردانی شده، نقش دوست مصنوعی را بازی می‌کند و در سال ۲۰۲۷ در یک فیلم دیگر حضور خواهد داشت. علاوه بر این، او در فیلم «گالریست» نیز نقش دارد که در این سال به نمایش در می‌آید.\n\n📌 نکات مهم:\n• جنیه اورتیه در فصل سوم «دوشنبه» کار می‌کند\n• در فیلم «کلارا و خورشید» نقش دوست مصنوعی را بازی می‌کند\n• فیلم «گالریست» در این سال در حال تولید است\n• یک فیلم دیگر در سال ۲۰۲۷ برنامه‌ریزی شده است\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/lists/jenna-ortega-upcoming-movies-tv-shows",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "75f00634412f4d558f066491",
       "story_id": "e2b34dfd39649b53",
       "source": "BBC",
@@ -25981,6 +25929,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "dfb4c66e473abbc6d58bc99c",
+      "story_id": "b1a44479847ea21b",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film",
+        "Deadline"
+      ],
+      "multi_source_count": 2,
+      "url": "https://deadline.com/2026/11/this-is-private-short-film-interview-leandre-thomas-1237235046",
+      "title": "‘Star Wars: Visions’ Director LeAndre Thomas Explores The Weight Of Black Student Struggles In Short Film ‘This Is Private’",
+      "category": "actors_directors",
+      "score": 80.82,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 76.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "star wars",
+        "oscar",
+        "visions",
+        "director",
+        "thomas explores the",
+        "weight of black",
+        "student struggles in",
+        "short film",
+        "this is private",
+        "royce",
+        "birgundi baker"
+      ],
+      "hook": "درست‌سازان در تاریکی: فیلم کوتاه 'This Is Private' به چالش‌های دانشجویان سیاه‌پوست می‌پردازد",
+      "hooks": [
+        "این فیلم کوتاه در مورد استفاده از رقص خصوصی برای درمان است",
+        "یک دانشجوی روان‌شناسی در کلاب رقص خصوصی به کمک می‌آید"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "این فیلم کوتاه در مورد چالش‌های دانشجویان سیاه‌پوست است"
+      ],
+      "status": "published",
+      "telegram_message_id": 517,
+      "published_at": "2026-11-30T16:42:10.531814+00:00",
+      "text": "درست‌سازان در تاریکی: فیلم کوتاه 'This Is Private' به چالش‌های دانشجویان سیاه‌پوست می‌پردازد\n\n🎬 LeAndre Thomas در 'This Is Private' به چالش‌های دانشجویان سیاه‌پوست می‌پردازد\n\nفیلم کوتاه Oscar-qualifying 'This Is Private' توسط LeAndre Thomas ساخته شده و به زندگی یک دانشجوی روان‌شناسی سیاه‌پوست به نام Royce (Birgundi Baker) می‌پردازد.\nRoyce در شب‌های خود در یک کلاب رقص خصوصی، به جای تمرین، به‌عنوان یک جلسه درمانی برای خود و دیگران عمل می‌کند تا در کلاس‌هایش موفق شود.\n\n📌 نکات مهم:\n• LeAndre Thomas – Director\n• Short film 'This Is Private' – Oscar-qualifying\n• Main character Royce (Birgundi Baker) – Black psychology student\n• Plot: uses strip club nights as therapy to pass class\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/11/this-is-private-short-film-interview-leandre-thomas-1237235046",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26494,7 +26494,8 @@
     "d4f0150e4e3ca904143b890e",
     "3084f6dd2a6ce17247a720c3",
     "6243db3a932e896ff4647f52",
-    "873db5e4f9b98cbd4e84daab"
+    "873db5e4f9b98cbd4e84daab",
+    "dfb4c66e473abbc6d58bc99c"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27007,7 +27008,8 @@
     "https://variety.com/2026/film/features/eldar-isgandarov-club-kid-the-debut-a24-awards-season-azerbaijan-1236960265",
     "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398",
     "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934",
-    "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462"
+    "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462",
+    "https://deadline.com/2026/11/this-is-private-short-film-interview-leandre-thomas-1237235046"
   ],
   "category_stats": {
     "movie_news": {
@@ -27017,7 +27019,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 216,
+      "published": 217,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27067,7 +27069,7 @@
       "published": 18
     },
     "16": {
-      "published": 24
+      "published": 25
     },
     "18": {
       "published": 26
@@ -27143,64 +27145,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-19T23:21:20.704045+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-20T01:43:48.883510+00:00",
       "version": 2,
@@ -30158,6 +30102,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-11-30T16:42:10.531942+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Will Yun Lee Boards John Hensley’s ‘White Lightning Lullaby’",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 409,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30670,9 +30672,90 @@
     "2c903d5c8d10fe43",
     "4fc605e88e3ee947",
     "42a50dc518744deb",
-    "8568183f84c7aab6"
+    "8568183f84c7aab6",
+    "b1a44479847ea21b"
   ],
   "entity_memory": {
+    "director": {
+      "count": 2,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "oscar": {
+      "count": 52,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news",
+        "awards_festivals",
+        "trailers_first_look"
+      ]
+    },
+    "star wars": {
+      "count": 1,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "visions": {
+      "count": 1,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "thomas explores the": {
+      "count": 1,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "weight of black": {
+      "count": 1,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "student struggles in": {
+      "count": 1,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "short film": {
+      "count": 1,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "this is private": {
+      "count": 1,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "royce": {
+      "count": 1,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "birgundi baker": {
+      "count": 1,
+      "last_seen": "2026-11-30T16:42:10.531853+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "luke wilson says": {
       "count": 1,
       "last_seen": "2026-11-30T01:52:51.980346+00:00",
@@ -31178,13 +31261,6 @@
       ]
     },
     "his weakest creatures": {
-      "count": 1,
-      "last_seen": "2026-11-28T22:39:03.938559+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "director": {
       "count": 1,
       "last_seen": "2026-11-28T22:39:03.938559+00:00",
       "categories": [
@@ -31937,16 +32013,6 @@
       "last_seen": "2026-11-27T02:44:43.201199+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "oscar": {
-      "count": 51,
-      "last_seen": "2026-11-27T00:54:00.089728+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "awards_festivals",
-        "trailers_first_look"
       ]
     },
     "spielberg": {
@@ -33447,70 +33513,6 @@
       "last_seen": "2026-11-22T20:04:22.765467+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "indian films": {
-      "count": 1,
-      "last_seen": "2026-11-22T20:04:22.765467+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "bad girls": {
-      "count": 1,
-      "last_seen": "2026-11-22T16:51:35.341021+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "helen fraser": {
-      "count": 1,
-      "last_seen": "2026-11-22T16:51:35.341021+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "actress helen fraser": {
-      "count": 1,
-      "last_seen": "2026-11-22T16:51:35.341021+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "caesar": {
-      "count": 2,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "neon": {
-      "count": 2,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "syrian": {
-      "count": 2,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "backed biopic": {
-      "count": 1,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "about syrian officer": {
-      "count": 1,
-      "last_seen": "2026-11-22T13:09:47.439155+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
