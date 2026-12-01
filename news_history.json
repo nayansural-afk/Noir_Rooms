@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "0b8649c0783a3cc88cc944df",
-      "story_id": "fc28f6093500da41",
-      "source": "Variety Film",
-      "sources": [
-        "Variety Film",
-        "Variety"
-      ],
-      "multi_source_count": 2,
-      "url": "https://variety.com/2026/film/global/supporting-role-ana-urushadze-fear-of-butterflies-1236839801",
-      "title": "‘Supporting Role’ Director Ana Urushadze Preps ‘Fear of Butterflies,’ a Detective Story With ‘Mysticism and a Touch of Body Horror’ (EXCLUSIVE)",
-      "category": "actors_directors",
-      "score": 72.49,
-      "freshness": 92.0,
-      "credibility": 96.0,
-      "audience_interest": 63.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": false,
-      "entities": [
-        "supporting role",
-        "director ana urushadze",
-        "preps",
-        "fear",
-        "butterflies",
-        "detective story with",
-        "mysticism",
-        "touch",
-        "body horror",
-        "georgian",
-        "ana urushadze",
-        "scary mother"
-      ],
-      "hook": "دستگاه ترس در Fear of Butterflies، سرگذشت معمایی و بدن‌زخم",
-      "hooks": [
-        "در Fear of Butterflies، معمایی با بدن‌زخم",
-        "کارگردان آنا اوروشادزه، در حال ساخت داستانی معمایی"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "آنا اوروشادزه در حال ساخت سومین فیلم خود است"
-      ],
-      "status": "published",
-      "telegram_message_id": 21,
-      "published_at": "2026-08-21T14:08:31.880152+00:00",
-      "text": "دستگاه ترس در Fear of Butterflies، سرگذشت معمایی و بدن‌زخم\n\n🎬 آنا اوروشادزه، کارگردان گرجستانی، در حال ساخت Fear of Butterflies، داستانی معمایی و بدن‌زخم\n\nکارگردان گرجستانی آنا اوروشادزه، برنده جایزه Rotterdam برای فیلم Supporting Role، در حال ساخت سومین فیلم خود، Fear of Butterflies، است. این فیلم، داستانی معمایی با عناصر بدن‌زخم و ماجراجویی است که در آن یک زن جوان در آستانه ۳۰ سالگی، تجربیات عجیب ذهنی و جسمی را تجربه می‌کند.\n\n📌 نکات مهم:\n• آنا اوروشادزه، کارگردان گرجستانی\n• فیلم Supporting Role برنده جایزه Rotterdam و در رقابت جشنواره سارایوو است\n• فیلم Fear of Butterflies در حال ساخت است و سومین فیلم اوست\n• موضوع فیلم: داستان معمایی با عناصر بدن‌زخم و ماجراجویی\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/global/supporting-role-ana-urushadze-fear-of-butterflies-1236839801",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "aefded4b5decf72caf6ef254",
       "story_id": "872b65c58706b5e6",
       "source": "TheWrap",
@@ -25987,6 +25934,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "be486bc3244cccb3f308d9d4",
+      "story_id": "98496988e6ab40fb",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-sensationally-charismatic-actor-unmistakable-movie-brand",
+      "title": "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand",
+      "category": "movie_news",
+      "score": 75.95,
+      "freshness": 92.0,
+      "credibility": 94.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": true,
+      "entities": [
+        "christopher nolan",
+        "nolan",
+        "michael caine",
+        "britain",
+        "alfie",
+        "british",
+        "latest",
+        "hollywood",
+        "warhol",
+        "what jean gabin",
+        "french",
+        "humphrey bogart"
+      ],
+      "hook": "موتی که سینمای انگلیس را تغییر داد",
+      "hooks": [
+        "یک ستاره‌ی بی‌نظیر، ۹۳ ساله، از ما رفت",
+        "حضور مایکل کین، نماد سینمای بریتانیا، از دنیا رفت"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "مایکل کین درگذشت"
+      ],
+      "status": "published",
+      "telegram_message_id": 522,
+      "published_at": "2026-12-01T23:37:09.858293+00:00",
+      "text": "موتی که سینمای انگلیس را تغییر داد\n\n🎬 مایکل کین، ستاره‌ی بی‌نظیر سینمای بریتانیا، درگذشت\n\nمایکل کین، بازیگر برجسته‌ی سینمای بریتانیا، درگذشت و در سن ۹۳ سالگی از دنیا رفت.\nاو با صدای خاص و حضور بی‌نظیر در فیلم‌های مثل 'آلفی'، به عنوان نماد فرهنگ سینمایی شناخته می‌شد.\n\n📌 نکات مهم:\n• دور از ۹۳ سالگی درگذشت\n• ستاره‌ی فیلم 'آلفی'\n• صدای خاص و حضور بی‌نظیر\n• از تئاتر رپورتوار شروع کرد\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/dec/01/michael-caine-sensationally-charismatic-actor-unmistakable-movie-brand",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26505,7 +26504,8 @@
     "2f0130dab486f02cd8446200",
     "9eeb9cc08f14f1cc9f5afee6",
     "54ac8a88063dcf71492f5291",
-    "b6ebd5e399704f758bf8dc93"
+    "b6ebd5e399704f758bf8dc93",
+    "be486bc3244cccb3f308d9d4"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27023,11 +27023,12 @@
     "https://www.theguardian.com/film/2026/nov/30/uncut-gems-safdie-brothers-feelgood-movie",
     "https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352",
     "https://deadline.com/gallery/violent-night-2-red-carpet-photos-universal-pictures",
-    "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling"
+    "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling",
+    "https://www.theguardian.com/film/2026/dec/01/michael-caine-sensationally-charismatic-actor-unmistakable-movie-brand"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 256,
+      "published": 257,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27095,7 +27096,7 @@
       "published": 34
     },
     "23": {
-      "published": 38
+      "published": 39
     },
     "3": {
       "published": 5
@@ -27159,64 +27160,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-20T22:53:20.169347+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-21T01:19:00.585571+00:00",
       "version": 2,
@@ -30174,6 +30117,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-01T23:37:09.858395+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Britt Robertson Joins Kellan Lutz In Faith-Based Survival Thriller ‘The Rescue’ — AFM",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Gkids Acquires U.S. Rights to Cartoon Saloon’s Animated Film ‘Julián,’ Directed by Louise Bagnall and Executive Produced by Zoe Saldaña (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 408,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30691,9 +30692,95 @@
     "16e4a3e1e34be2e7",
     "28748e7659ea4dd1",
     "e4427442d334042c",
-    "636a6cbbf0cece91"
+    "636a6cbbf0cece91",
+    "98496988e6ab40fb"
   ],
   "entity_memory": {
+    "hollywood": {
+      "count": 4,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "christopher nolan": {
+      "count": 2,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "nolan": {
+      "count": 2,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "british": {
+      "count": 2,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "michael caine": {
+      "count": 1,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "britain": {
+      "count": 1,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "alfie": {
+      "count": 1,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "latest": {
+      "count": 1,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "warhol": {
+      "count": 1,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "what jean gabin": {
+      "count": 1,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "french": {
+      "count": 1,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "humphrey bogart": {
+      "count": 1,
+      "last_seen": "2026-12-01T23:37:09.858324+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "star wars": {
       "count": 2,
       "last_seen": "2026-12-01T09:20:24.704754+00:00",
@@ -31751,14 +31838,6 @@
         "actors_directors"
       ]
     },
-    "hollywood": {
-      "count": 3,
-      "last_seen": "2026-11-28T17:20:25.079657+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
     "star": {
       "count": 10,
       "last_seen": "2026-11-28T17:20:25.079657+00:00",
@@ -31870,20 +31949,6 @@
       "last_seen": "2026-11-28T13:58:48.884389+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "christopher nolan": {
-      "count": 1,
-      "last_seen": "2026-11-28T02:34:34.022009+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "nolan": {
-      "count": 1,
-      "last_seen": "2026-11-28T02:34:34.022009+00:00",
-      "categories": [
-        "movie_news"
       ]
     },
     "odyssey": {
@@ -32928,13 +32993,6 @@
         "movie_news"
       ]
     },
-    "british": {
-      "count": 1,
-      "last_seen": "2026-11-25T15:22:59.085171+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "donald": {
       "count": 1,
       "last_seen": "2026-11-25T15:22:59.085171+00:00",
@@ -33474,62 +33532,6 @@
       "last_seen": "2026-11-24T00:30:56.888251+00:00",
       "categories": [
         "awards_festivals"
-      ]
-    },
-    "groups": {
-      "count": 1,
-      "last_seen": "2026-11-24T00:30:56.888251+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "guard its spoilers": {
-      "count": 1,
-      "last_seen": "2026-11-24T00:30:56.888251+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "earth": {
-      "count": 1,
-      "last_seen": "2026-11-24T00:30:56.888251+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "mightiest heroes": {
-      "count": 1,
-      "last_seen": "2026-11-24T00:30:56.888251+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "doctor doom": {
-      "count": 1,
-      "last_seen": "2026-11-24T00:30:56.888251+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "sadie sandler": {
-      "count": 1,
-      "last_seen": "2026-11-23T20:49:54.564502+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "netflix horror movie": {
-      "count": 1,
-      "last_seen": "2026-11-23T20:49:54.564502+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "malibu": {
-      "count": 1,
-      "last_seen": "2026-11-23T20:49:54.564502+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
