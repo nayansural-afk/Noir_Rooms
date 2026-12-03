@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "3451c82f476c390983de54db",
-      "story_id": "506b588f96a6e2a2",
-      "source": "Variety Film",
-      "sources": [
-        "Variety Film",
-        "Variety"
-      ],
-      "multi_source_count": 2,
-      "url": "https://variety.com/2026/film/news/harry-potter-jessie-cave-onlyfans-embarrassing-saved-me-1236840193",
-      "title": "‘Harry Potter’ Star Jessie Cave Says It Was ‘Embarrassing’ to Join OnlyFans to Pay the Bills but ‘It Has Saved Me’: Lavender Brown ‘Was a Small Part 20 Years Ago’",
-      "category": "actors_directors",
-      "score": 74.08,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 63.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": false,
-      "entities": [
-        "harry potter",
-        "star jessie cave",
-        "says it was",
-        "embarrassing",
-        "join",
-        "bills",
-        "it has saved",
-        "lavender brown",
-        "small part",
-        "years ago",
-        "jessie cave",
-        "this morning"
-      ],
-      "hook": "ستاره هری پاتر، جسی کاف، درباره OnlyFans و بدهی‌ها گفت.",
-      "hooks": [
-        "جسی کاف: OnlyFans برای پرداخت بدهی‌ها، شرم‌آور اما نجات‌بخش",
-        "باریکه در کنسروشن هری پاتر ممنوع شد، جسی کاف درباره OnlyFans صحبت کرد"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "OnlyFans به او کمک کرد تا بدهی‌هایش را پرداخت کند"
-      ],
-      "status": "published",
-      "telegram_message_id": 27,
-      "published_at": "2026-08-21T22:56:51.340788+00:00",
-      "text": "ستاره هری پاتر، جسی کاف، درباره OnlyFans و بدهی‌ها گفت.\n\n🎬 جسی کاف: OnlyFans، شرم‌آور اما نجات‌بخش برای پرداخت بدهی‌ها\n\nجسی کاف، بازیگر نقش Lavender Brown در سه فیلم هری پاتر، در برنامه \"This Morning\" درباره تصمیمش برای راه‌اندازی OnlyFans صحبت کرد.\nدر سال گذشته این پلتفرم را برای پرداخت بدهی‌هایش راه‌اندازی کرد و اگرچه شرم‌آور بود، اما او را نجات داد. این اقدام باعث شد در کنسروشن هری پاتر ممنوع شود.\n\n📌 نکات مهم:\n• جسی کاف، بازیگر هری پاتر، در سه فیلم نقش Lavender Brown را داشت\n• در سال گذشته OnlyFans راه‌اندازی کرد تا بدهی‌هایش را پرداخت کند\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/news/harry-potter-jessie-cave-onlyfans-embarrassing-saved-me-1236840193",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "3a20de97c915dec52d59181c",
       "story_id": "dcaba01ddfb8cefa",
       "source": "Deadline Film",
@@ -25989,6 +25936,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "cfc3bc2486aaeb57541d1294",
+      "story_id": "5212b5f14fa9a6bb",
+      "source": "Deadline",
+      "sources": [
+        "Deadline"
+      ],
+      "multi_source_count": 1,
+      "url": "https://deadline.com/2026/12/phil-dunster-royal-shakespeare-company-richard-ii-1237238591",
+      "title": "Phil Dunster To Make Royal Shakespeare Company Debut In ‘Richard II’ This Spring",
+      "category": "movie_news",
+      "score": 78.69,
+      "freshness": 100.0,
+      "credibility": 93.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.565,
+      "is_breaking": true,
+      "entities": [
+        "phil dunster to",
+        "make royal shakespeare",
+        "company debut in",
+        "richard",
+        "this spring ted",
+        "lasso",
+        "phil dunster",
+        "royal shakespeare company",
+        "shakespeare",
+        "the crown",
+        "elizabeth debicki",
+        "daniel raggett"
+      ],
+      "hook": "فلِد دَنستر در نقش هانری بولینگبرگ، در رقص شیکسپیر",
+      "hooks": [
+        "دَنستر در نقش هانری بولینگبرگ در رقص شیکسپیر",
+        "رکمان رِچارد دوم: دَنستر و دیبیکی"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "فلِد دَنستر در نقش هانری بولینگبرگ در رِچارد دوم"
+      ],
+      "status": "published",
+      "telegram_message_id": 528,
+      "published_at": "2026-12-03T10:56:31.657660+00:00",
+      "text": "فلِد دَنستر در نقش هانری بولینگبرگ، در رقص شیکسپیر\n\n🎬 فلِد دَنستر در نقش هانری بولینگبرگ در رقص شیکسپیر\n\nفلِد دَنستر، بازیگر سریال تِد لاسو، در بهار این سال در نقش هانری بولینگبرگ در نمایش رِچارد دوم شرکت می‌کند.\nدر کنار الیزابت دیبیکی، که نقش رِچارد دوم را بر عهده دارد، این تولید توسط دانیل رَگِتِت هدایت می‌شود.\n\n📌 نکات مهم:\n• فلِد دَنستر در نقش هانری بولینگبرگ در رِچارد دوم\n• الیزابت دیبیکی در نقش رِچارد دوم\n\n#سینما #فیلم\n\n🔗 منبع: Deadline\nhttps://deadline.com/2026/12/phil-dunster-royal-shakespeare-company-richard-ii-1237238591",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26513,7 +26512,8 @@
     "af924462f57f55a724fbfb30",
     "fcbf1f4a0d1fd43bce3a98fe",
     "92bb72f90cda573ad873ea2d",
-    "9184fde172f3fe684c0c72f6"
+    "9184fde172f3fe684c0c72f6",
+    "cfc3bc2486aaeb57541d1294"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27037,11 +27037,12 @@
     "https://www.theguardian.com/film/2026/dec/02/gondola-review-veit-helmer",
     "https://variety.com/2026/film/global/peru-tondero-tigresa-biopic-la-gran-sangre-box-office-hit-1236960111",
     "https://deadline.com/2026/12/the-ms-pat-show-season-6-premiere-date-photos-guest-stars-1237237844",
-    "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635"
+    "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635",
+    "https://deadline.com/2026/12/phil-dunster-royal-shakespeare-company-richard-ii-1237238591"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 259,
+      "published": 260,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27088,7 +27089,7 @@
       "published": 3
     },
     "10": {
-      "published": 12
+      "published": 13
     },
     "11": {
       "published": 25
@@ -27173,64 +27174,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-22T00:14:19.199792+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 409,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-22T13:09:47.439239+00:00",
       "version": 2,
@@ -30188,6 +30131,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-03T10:56:31.657774+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Rick Cosnett, Richard Kind & Tammy Blanchard Join Alice Eve In Indie ‘The Long Run’",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Kai Cech to Voice Lead in Himalayan Animated Feature ‘Lost in Mandala’ (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Margot Robbie & Kristoffer Borgli Team On ‘The Week Of Pain’ From A24 And Square Peg",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 412,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30711,9 +30712,94 @@
     "0b41143b62113762",
     "c96cb3276f1de945",
     "d0bfa1a8b0409405",
-    "1aa7fa831e9002d1"
+    "1aa7fa831e9002d1",
+    "5212b5f14fa9a6bb"
   ],
   "entity_memory": {
+    "phil dunster to": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "make royal shakespeare": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "company debut in": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "richard": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "this spring ted": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "lasso": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "phil dunster": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "royal shakespeare company": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "shakespeare": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the crown": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "elizabeth debicki": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "daniel raggett": {
+      "count": 1,
+      "last_seen": "2026-12-03T10:56:31.657697+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "actor": {
       "count": 2,
       "last_seen": "2026-12-03T04:45:26.167399+00:00",
@@ -33469,90 +33555,6 @@
       "last_seen": "2026-11-25T01:13:00.899831+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "gina prince": {
-      "count": 1,
-      "last_seen": "2026-11-25T01:13:00.899831+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "black bear buys": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "thriller": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "seeker": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "starring": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "obsession": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "cooper tomlinson": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "off campus": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "actor mika abdalla": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "black bear": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "mika abdalla": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "happy death day": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
