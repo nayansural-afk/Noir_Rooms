@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "fb7978475406b70f0a49b3dd",
-      "story_id": "81eb68c641431b74",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film",
-        "Deadline"
-      ],
-      "multi_source_count": 2,
-      "url": "https://deadline.com/2026/08/michelle-pfeiffer-clarifies-never-said-retiring-1237047868",
-      "title": "Michelle Pfeiffer Clarifies She “Never Said” She’s Retiring: “The Most Ridiculous Thing”",
-      "category": "movie_news",
-      "score": 88.31,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 63.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": true,
-      "entities": [
-        "oscar",
-        "michelle pfeiffer clarifies",
-        "never said",
-        "retiring",
-        "the most ridiculous",
-        "thing",
-        "the madison",
-        "margo",
-        "got money troubles",
-        "michelle pfeiffer",
-        "after"
-      ],
-      "hook": "پفیفر: نه بازنشستگی، بلکه انتخاب متفاوت",
-      "hooks": [
-        "پفیفر: هنوز در صحنه، نه در کنار",
-        "پفیفر: به جای بازنشستگی، به انتخاب دیگر"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "میشل پفیفر در توضیح خود تأکید کرد که نه بازنشستگی است"
-      ],
-      "status": "published",
-      "telegram_message_id": 26,
-      "published_at": "2026-08-21T21:56:27.157687+00:00",
-      "text": "پفیفر: نه بازنشستگی، بلکه انتخاب متفاوت\n\n🎬 میشل پفیفر: نه بازنشستگی، بلکه انتخاب متفاوت در سینما\n\nمیشل پفیفر، نامزد سه‌بار جایزه اسکار، اخیراً گفته بود که نمی‌خواهد در فیلم دیگری بازی کند. او در ادامه توضیح داد که این گفته فقط نشان‌دهنده ترجیح او برای شرکت در پروژه‌های دیگر است و نه بازنشستگی.\nبا نزدیک شدن فصل‌های جدید سریال‌های \"The Madison\" و \"Margo’s Got Money Troubles\"، پفیفر هنوز در حال فعالیت است و هیچ برنامه‌ای برای توقف فعالیت ندارد.\n\n📌 نکات مهم:\n• میشل پفیفر نه بازنشستگی می‌گوید\n• او ترجیح می‌دهد در پروژه‌های دیگر شرکت کند\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/08/michelle-pfeiffer-clarifies-never-said-retiring-1237047868",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "3451c82f476c390983de54db",
       "story_id": "506b588f96a6e2a2",
       "source": "Variety Film",
@@ -25988,6 +25936,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "9184fde172f3fe684c0c72f6",
+      "story_id": "1aa7fa831e9002d1",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety",
+        "Deadline"
+      ],
+      "multi_source_count": 3,
+      "url": "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635",
+      "title": "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
+      "category": "actors_directors",
+      "score": 85.76,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 66.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.95,
+      "is_breaking": true,
+      "entities": [
+        "hawaii five",
+        "boston public",
+        "actor",
+        "dies",
+        "kenneth",
+        "captain lou grover",
+        "steven harper",
+        "courtney",
+        "actor was",
+        "pushing daisies",
+        "deadline"
+      ],
+      "hook": "بازیگر محبوب، کیت مکبری، درگذشت؛ خاطراتی از هالیوود",
+      "hooks": [
+        "کیت مکبری، ستاره‌ی هالیوود، درگذشت",
+        "کیت مکبری، بازیگر «هائوی فایو-۰»، درگذشت"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "کیت مکبری در نقش کاپیتان لو گروور در هائوی فایو-۰ بازی می‌کرد"
+      ],
+      "status": "published",
+      "telegram_message_id": 527,
+      "published_at": "2026-12-03T04:45:26.167365+00:00",
+      "text": "بازیگر محبوب، کیت مکبری، درگذشت؛ خاطراتی از هالیوود\n\n🎬 کیت مکبری، بازیگر «هائوی فایو-۰» و «بوسٹن پبلک»، درگذشت\n\nکیت مکبری، بازیگر آمریکایی، در سن ۶۵ سالگی درگذشت. او نقش کاپیتان لو گروور در بازسازی سریال «هائوی فایو-۰» و مدیر مدرسه استیون هارپر در سریال «بوسٹن پبلک» را ایفا کرده بود.\n\nپسر او، کورتون مکبری، به TMZ گفت که مرگ پدرش «خیلی غیرمنتظره» بود.\n\n📌 نکات مهم:\n• کیت مکبری ۶۵ ساله بود\n• نقش‌های برجسته او در «هائوی فایو-۰» و «بوسٹن پبلک»\n\n✅ تأیید چندمنبعی: Variety Film, Variety, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26511,7 +26512,8 @@
     "9c1ef849e1a5f26e9348e459",
     "af924462f57f55a724fbfb30",
     "fcbf1f4a0d1fd43bce3a98fe",
-    "92bb72f90cda573ad873ea2d"
+    "92bb72f90cda573ad873ea2d",
+    "9184fde172f3fe684c0c72f6"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27034,7 +27036,8 @@
     "https://www.theguardian.com/film/live/2026/dec/01/michael-caine-dies-aged-93-latest-news",
     "https://www.theguardian.com/film/2026/dec/02/gondola-review-veit-helmer",
     "https://variety.com/2026/film/global/peru-tondero-tigresa-biopic-la-gran-sangre-box-office-hit-1236960111",
-    "https://deadline.com/2026/12/the-ms-pat-show-season-6-premiere-date-photos-guest-stars-1237237844"
+    "https://deadline.com/2026/12/the-ms-pat-show-season-6-premiere-date-photos-guest-stars-1237237844",
+    "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635"
   ],
   "category_stats": {
     "movie_news": {
@@ -27044,7 +27047,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 220,
+      "published": 221,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27151,7 +27154,7 @@
       "published": 18
     },
     "4": {
-      "published": 1
+      "published": 2
     }
   },
   "strategy": {
@@ -27170,64 +27173,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-21T21:57:51.799596+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-22T00:14:19.199792+00:00",
       "version": 2,
@@ -30185,6 +30130,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-03T04:45:26.167467+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Gkids Acquires U.S. Rights to Cartoon Saloon’s Animated Film ‘Julián,’ Directed by Louise Bagnall and Executive Produced by Zoe Saldaña (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Rick Cosnett, Richard Kind & Tammy Blanchard Join Alice Eve In Indie ‘The Long Run’",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Kai Cech to Voice Lead in Himalayan Animated Feature ‘Lost in Mandala’ (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 409,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30707,9 +30710,89 @@
     "1dcb6d6545f4e3fc",
     "0b41143b62113762",
     "c96cb3276f1de945",
-    "d0bfa1a8b0409405"
+    "d0bfa1a8b0409405",
+    "1aa7fa831e9002d1"
   ],
   "entity_memory": {
+    "actor": {
+      "count": 2,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "dies": {
+      "count": 3,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "movie_news",
+        "awards_festivals",
+        "actors_directors"
+      ]
+    },
+    "hawaii five": {
+      "count": 1,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "boston public": {
+      "count": 1,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "kenneth": {
+      "count": 1,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "captain lou grover": {
+      "count": 1,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "steven harper": {
+      "count": 1,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "courtney": {
+      "count": 1,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "actor was": {
+      "count": 1,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "pushing daisies": {
+      "count": 1,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "deadline": {
+      "count": 1,
+      "last_seen": "2026-12-03T04:45:26.167399+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "paramount": {
       "count": 1,
       "last_seen": "2026-12-02T16:00:25.649919+00:00",
@@ -32207,13 +32290,6 @@
         "actors_directors"
       ]
     },
-    "actor": {
-      "count": 1,
-      "last_seen": "2026-11-28T13:58:48.884389+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "gallagher": {
       "count": 1,
       "last_seen": "2026-11-28T13:58:48.884389+00:00",
@@ -32712,14 +32788,6 @@
       ]
     },
     "list": {
-      "count": 2,
-      "last_seen": "2026-11-27T00:54:00.089728+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals"
-      ]
-    },
-    "dies": {
       "count": 2,
       "last_seen": "2026-11-27T00:54:00.089728+00:00",
       "categories": [
@@ -33483,70 +33551,6 @@
     "happy death day": {
       "count": 1,
       "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "jessica rothe": {
-      "count": 1,
-      "last_seen": "2026-11-24T22:51:41.721214+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "macaulay culkin": {
-      "count": 2,
-      "last_seen": "2026-11-24T19:54:29.695167+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "constance wu": {
-      "count": 1,
-      "last_seen": "2026-11-24T19:54:29.695167+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ken leung and": {
-      "count": 1,
-      "last_seen": "2026-11-24T19:54:29.695167+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ethan eng to": {
-      "count": 1,
-      "last_seen": "2026-11-24T19:54:29.695167+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "star in new": {
-      "count": 1,
-      "last_seen": "2026-11-24T19:54:29.695167+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "film from director": {
-      "count": 1,
-      "last_seen": "2026-11-24T19:54:29.695167+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "walter woodman": {
-      "count": 1,
-      "last_seen": "2026-11-24T19:54:29.695167+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ken leung": {
-      "count": 1,
-      "last_seen": "2026-11-24T19:54:29.695167+00:00",
       "categories": [
         "actors_directors"
       ]
