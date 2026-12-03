@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "1aff962451bd7592faacf0ac",
-      "story_id": "3ab08910089fa76b",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film",
-        "Deadline"
-      ],
-      "multi_source_count": 2,
-      "url": "https://deadline.com/2026/08/rose-mcgowan-anna-paquin-child-stars-hayden-panettiere-1237048049",
-      "title": "Rose McGowan, Anna Paquin Call Out “Profoundly Sad” Mistreatment Of Child Stars While Paying Tribute To Hayden Panettiere",
-      "category": "actors_directors",
-      "score": 72.95,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": false,
-      "entities": [
-        "rose",
-        "anna paquin call",
-        "profoundly sad",
-        "mistreatment of child",
-        "stars while paying",
-        "tribute to hayden",
-        "panettiere as hollywood",
-        "hayden panettiere",
-        "on friday",
-        "anna paquin",
-        "rest"
-      ],
-      "hook": "مرداد هانید پانتیری: یادبود و انتقاد از رفتار با ستارگان کودک",
-      "hooks": [
-        "حسرت و انتقاد: دو ستاره بزرگ درباره هانید پانتیری",
-        "مراسم یادبود هانید پانتیری و انتقاد از صنعت"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "رِوز مک‌گوارن و آنا پاکین به رفتار نگران‌کننده صنعت با ستارگان کودک اشاره کردند"
-      ],
-      "status": "published",
-      "telegram_message_id": 30,
-      "published_at": "2026-08-22T05:05:35.212349+00:00",
-      "text": "مرداد هانید پانتیری: یادبود و انتقاد از رفتار با ستارگان کودک\n\n🎬 رِوز مک‌گوارن و آنا پاکین: یادبود هانید پانتیری و انتقاد از رفتار با ستارگان کودک\n\nدر حالی که هالیوود به یاد هانید پانتیری، بازیگر محبوب، رفته، دو ستاره بزرگ، رِوز مک‌گوارن و آنا پاکین، در روز جمعه یادبود او را نوشتند.\nدر کنار این، آن‌ها به رفتار «بسیار ناراحت‌کننده» صنعت با ستارگان کودک اشاره کردند و خواستار تغییرات شدید شدند.\n\n📌 نکات مهم:\n• رِوز مک‌گوارن و آنا پاکین یادبود هانید پانتیری نوشتند\n• آن‌ها به رفتار نگران‌کننده صنعت با ستارگان کودک اشاره کردند\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/08/rose-mcgowan-anna-paquin-child-stars-hayden-panettiere-1237048049",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "f13929aa8ff86f5ec3d73845",
       "story_id": "be52f3d65e96e0bb",
       "source": "Variety Film",
@@ -25988,6 +25936,53 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "3f74bf0af5129a59a3d92334",
+      "story_id": "e4e927ba232bdbd6",
+      "source": "Deadline",
+      "sources": [
+        "Deadline"
+      ],
+      "multi_source_count": 1,
+      "url": "https://deadline.com/2026/12/afi-awards-2026-tv-top-10-1237239933",
+      "title": "AFI Awards TV Top 10: ‘The Pitt’, ‘Widow’s Bay’ & ‘DTF St. Louis’ Among Honorees",
+      "category": "movie_news",
+      "score": 78.69,
+      "freshness": 100.0,
+      "credibility": 93.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.565,
+      "is_breaking": true,
+      "entities": [
+        "dc",
+        "awards",
+        "the pitt",
+        "widow",
+        "louis",
+        "among honorees the",
+        "american film institute"
+      ],
+      "hook": "فهرست برتر ۱۰ تلویزیون AFI 2026: تغییرات جالب",
+      "hooks": [
+        "AFI اعلام کرد: ۱۰ برترین برنامه تلویزیونی 2026",
+        "تغییرات در فهرست برتر AFI: سه کمدی و سه برنده تکراری"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "فهرست برتر ۱۰ تلویزیون AFI 2026 شامل سه کمدی و سه برنده تکراری است"
+      ],
+      "status": "published",
+      "telegram_message_id": 531,
+      "published_at": "2026-12-03T20:29:43.323566+00:00",
+      "text": "فهرست برتر ۱۰ تلویزیون AFI 2026: تغییرات جالب\n\n🎬 AFI فهرست برتر ۱۰ تلویزیون 2026 را اعلام کرد: سه کمدی و سه برنده تکراری\n\nAFI اعلام کرد فهرست برتر ۱۰ برنامه تلویزیونی سال ۲۰۲۶. فهرست شامل سه برنده تکراری، سه کمدی و علاقه‌مندی به شبکه‌های پخش است، در حالی که سال گذشته برترها بیشتر در سرویس‌های استریم بودند.\n\n📌 نکات مهم:\n• AFI فهرست برتر ۱۰ تلویزیونی 2026 را منتشر کرد\n• فهرست شامل سه برنده تکراری، سه کمدی و علاقه‌مندی به شبکه‌های پخش است\n• برنامه‌های برجسته شامل 'The Pitt', 'Widow's Bay', 'DTF St. Louis'\n\n#سینما #فیلم\n\n🔗 منبع: Deadline\nhttps://deadline.com/2026/12/afi-awards-2026-tv-top-10-1237239933",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26515,7 +26510,8 @@
     "9184fde172f3fe684c0c72f6",
     "cfc3bc2486aaeb57541d1294",
     "b066606190702da042d5da49",
-    "3624c72445a603f0f83cf58d"
+    "3624c72445a603f0f83cf58d",
+    "3f74bf0af5129a59a3d92334"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27042,11 +27038,12 @@
     "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635",
     "https://deadline.com/2026/12/phil-dunster-royal-shakespeare-company-richard-ii-1237238591",
     "https://deadline.com/2026/12/katie-holmes-joshua-jackson-movie-happy-hours-us-release-1237239421",
-    "https://deadline.com/2026/12/lucy-hale-starring-in-the-watchtower-thriller-1237239434"
+    "https://deadline.com/2026/12/lucy-hale-starring-in-the-watchtower-thriller-1237239434",
+    "https://deadline.com/2026/12/afi-awards-2026-tv-top-10-1237239933"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 262,
+      "published": 263,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27108,7 +27105,7 @@
       "published": 27
     },
     "20": {
-      "published": 47
+      "published": 48
     },
     "21": {
       "published": 34
@@ -27178,64 +27175,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-22T20:04:22.765560+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 408,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-22T22:15:19.067486+00:00",
       "version": 2,
@@ -30193,6 +30132,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-03T20:29:43.323669+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Kai Cech to Voice Lead in Himalayan Animated Feature ‘Lost in Mandala’ (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Margot Robbie & Kristoffer Borgli Team On ‘The Week Of Pain’ From A24 And Square Peg",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 407,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30719,9 +30716,59 @@
     "1aa7fa831e9002d1",
     "5212b5f14fa9a6bb",
     "2b456caf9957977e",
-    "697556e10b36bb9e"
+    "697556e10b36bb9e",
+    "e4e927ba232bdbd6"
   ],
   "entity_memory": {
+    "dc": {
+      "count": 1,
+      "last_seen": "2026-12-03T20:29:43.323598+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "awards": {
+      "count": 1,
+      "last_seen": "2026-12-03T20:29:43.323598+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the pitt": {
+      "count": 1,
+      "last_seen": "2026-12-03T20:29:43.323598+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "widow": {
+      "count": 1,
+      "last_seen": "2026-12-03T20:29:43.323598+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "louis": {
+      "count": 1,
+      "last_seen": "2026-12-03T20:29:43.323598+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "among honorees the": {
+      "count": 1,
+      "last_seen": "2026-12-03T20:29:43.323598+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "american film institute": {
+      "count": 1,
+      "last_seen": "2026-12-03T20:29:43.323598+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "lucy hale": {
       "count": 1,
       "last_seen": "2026-12-03T18:34:27.439675+00:00",
@@ -33510,55 +33557,6 @@
     "release for austin": {
       "count": 1,
       "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "shot psychotic neighbor": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "horror": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "dark shy films": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "january": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "john valley": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "the austin": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "british industry braces": {
-      "count": 1,
-      "last_seen": "2026-11-25T15:22:59.085171+00:00",
       "categories": [
         "movie_news"
       ]
