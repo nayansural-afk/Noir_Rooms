@@ -2,55 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "845be7158b1009eef5e0edbf",
-      "story_id": "794912b6a38ac1ad",
-      "source": "The Hollywood Reporter",
-      "sources": [
-        "The Hollywood Reporter"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/busan-film-festival-2026-vision-korea-vision-asia-sections-1236679526",
-      "title": "Busan Film Festival Sets 23 Titles for Vision Korea, Vision Asia Sections",
-      "category": "movie_news",
-      "score": 77.71,
-      "freshness": 100.0,
-      "credibility": 94.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "busan film festival",
-        "sets",
-        "titles",
-        "vision korea",
-        "vision asia sections",
-        "busan",
-        "korean",
-        "asia"
-      ],
-      "hook": "فستیوال بین‌المللی فیلم بوسان، 23 عنوان جدید در Vision Korea و Vision Asia",
-      "hooks": [
-        "بوسان 2026: 12 فیلم مستقل کره‌ای و 11 اثر از خلاقان نوظهور آسیا",
-        "فستیوال بوسان: Vision Korea و Vision Asia با 23 عنوان تازه"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فستیوال بوسان 2026 انتخاب 12 فیلم مستقل کره‌ای در Vision Korea",
-        "Vision Asia شامل 11 فیلم از کارگردانان نوظهور آسیا"
-      ],
-      "status": "published",
-      "telegram_message_id": 32,
-      "published_at": "2026-08-24T08:09:58.436291+00:00",
-      "text": "فستیوال بین‌المللی فیلم بوسان، 23 عنوان جدید در Vision Korea و Vision Asia\n\n🎬 فستیوال بوسان 2026: 23 عنوان جدید در Vision Korea و Vision Asia\n\nفستیوال فیلم بوسان در سال 2026، بخش Vision Korea را با 12 فیلم مستقل کره‌ای پر کرده است. بخش Vision Asia نیز 11 فیلم از کارگردانان نوظهور سراسر آسیا را معرفی کرده است.\\n\\nاین انتخاب‌ها، در حالی که هنوز برنامه اصلی رقابت اعلام نشده، نشان‌دهنده تمایل فستیوال به ترویج هنرهای نوظهور در منطقه است.\n\n📌 نکات مهم:\n• فستیوال بوسان 2026 انتخاب 12 فیلم مستقل کره‌ای در Vision Korea\n• Vision Asia شامل 11 فیلم از کارگردانان نوظهور آسیا\n• در مجموع 23 عنوان در دو بخش Vision Korea و Vision Asia\n\n#سینما #فیلم\n\n🔗 منبع: The Hollywood Reporter\nhttps://www.hollywoodreporter.com/movies/movie-news/busan-film-festival-2026-vision-korea-vision-asia-sections-1236679526",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "3f25cf5054f917b2a5714648",
       "story_id": "afaa4188f4ff1fdd",
       "source": "Variety Film",
@@ -25983,6 +25934,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "0154eed317eb3753cf8e8242",
+      "story_id": "133e6150f310052b",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film"
+      ],
+      "multi_source_count": 1,
+      "url": "https://deadline.com/2026/12/asian-academy-creative-awards-the-violinist-raahk-winners-1237240534",
+      "title": "‘The Violinist’ & ‘Raahk’ Win At Asian Academy Creative Awards",
+      "category": "movie_news",
+      "score": 76.48,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.58,
+      "is_breaking": true,
+      "entities": [
+        "the violinist",
+        "raahk",
+        "win at asian",
+        "academy creative awards",
+        "the asian academy",
+        "creative awards",
+        "singaporean",
+        "prime video",
+        "raakh",
+        "ervin han",
+        "best feature film",
+        "best animation"
+      ],
+      "hook": "ویولنست و راهک برنده در جشنواره آسیا",
+      "hooks": [
+        "ویولنست و راهک در جشنواره آسیا برنده شدند",
+        "جشنواره آسیا: ویولنست و راهک برنده"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "ویولنست بهترین فیلم و بهترین انیمیشن را در جشنواره آسیا برنده شد"
+      ],
+      "status": "published",
+      "telegram_message_id": 533,
+      "published_at": "2026-12-04T17:41:30.217319+00:00",
+      "text": "ویولنست و راهک برنده در جشنواره آسیا\n\n🎬 ویولنست و راهک در جشنواره آسیا برنده شدند\n\nفیلم انیمیشنی سنگاپوری \"ویولنست\" با همکاری ارون هان و رائول گارسیا، بهترین فیلم و بهترین انیمیشن را در جشنواره آسیا کسب کرد. این موفقیت، سنگاپور را در جایگاه دوم، تنها یک جایزه از ژاپن، که هشت جایزه کسب کرده بود، قرار داد.\n\nسریال جنایی \"راهک\" از پلتفرم Prime Video نیز در این جشنواره حضور داشت، اما جزئیات جایزه آن در متن موجود نیست.\n\n📌 نکات مهم:\n• ویولنست بهترین فیلم و بهترین انیمیشن را برنده شد\n• سنگاپور هفت جایزه کسب کرد، ژاپن هشت\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/asian-academy-creative-awards-the-violinist-raahk-winners-1237240534",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26512,7 +26515,8 @@
     "b066606190702da042d5da49",
     "3624c72445a603f0f83cf58d",
     "3f74bf0af5129a59a3d92334",
-    "703af51ad643f9dc70a49933"
+    "703af51ad643f9dc70a49933",
+    "0154eed317eb3753cf8e8242"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27041,11 +27045,12 @@
     "https://deadline.com/2026/12/katie-holmes-joshua-jackson-movie-happy-hours-us-release-1237239421",
     "https://deadline.com/2026/12/lucy-hale-starring-in-the-watchtower-thriller-1237239434",
     "https://deadline.com/2026/12/afi-awards-2026-tv-top-10-1237239933",
-    "https://deadline.com/2026/12/dune-director-robert-pattinson-chameleon-james-bond-filming-1237240270"
+    "https://deadline.com/2026/12/dune-director-robert-pattinson-chameleon-james-bond-filming-1237240270",
+    "https://deadline.com/2026/12/asian-academy-creative-awards-the-violinist-raahk-winners-1237240534"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 263,
+      "published": 264,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27149,7 +27154,7 @@
       "published": 39
     },
     "17": {
-      "published": 47
+      "published": 48
     },
     "12": {
       "published": 13
@@ -27177,64 +27182,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-23T00:43:49.525790+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-23T15:47:16.748030+00:00",
       "version": 2,
@@ -30192,6 +30139,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-04T17:41:30.217450+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Margot Robbie & Kristoffer Borgli Team On ‘The Week Of Pain’ From A24 And Square Peg",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 412,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30720,9 +30725,94 @@
     "2b456caf9957977e",
     "697556e10b36bb9e",
     "e4e927ba232bdbd6",
-    "015966a213f3af97"
+    "015966a213f3af97",
+    "133e6150f310052b"
   ],
   "entity_memory": {
+    "the violinist": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "raahk": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "win at asian": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "academy creative awards": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the asian academy": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "creative awards": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "singaporean": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "prime video": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "raakh": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "ervin han": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "best feature film": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "best animation": {
+      "count": 1,
+      "last_seen": "2026-12-04T17:41:30.217359+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "denis villeneuve": {
       "count": 4,
       "last_seen": "2026-12-04T05:48:43.318976+00:00",
@@ -33478,90 +33568,6 @@
     "the hawk": {
       "count": 1,
       "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "starring will ferrell": {
-      "count": 1,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "canceled after one": {
-      "count": 1,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "season": {
-      "count": 1,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "will ferrell": {
-      "count": 1,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "july": {
-      "count": 1,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "while": {
-      "count": 1,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "will ferrell comedy": {
-      "count": 1,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "canceled by netflix": {
-      "count": 1,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "after one season": {
-      "count": 1,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ferrell": {
-      "count": 1,
-      "last_seen": "2026-11-26T00:47:45.623248+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "veteran nigerian nollywood": {
-      "count": 1,
-      "last_seen": "2026-11-25T22:04:42.495205+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "pete edochie": {
-      "count": 1,
-      "last_seen": "2026-11-25T22:04:42.495205+00:00",
       "categories": [
         "actors_directors"
       ]
