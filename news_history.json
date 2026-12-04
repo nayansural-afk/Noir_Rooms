@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "f13929aa8ff86f5ec3d73845",
-      "story_id": "be52f3d65e96e0bb",
-      "source": "Variety Film",
-      "sources": [
-        "Variety Film",
-        "Variety"
-      ],
-      "multi_source_count": 2,
-      "url": "https://variety.com/2026/film/news/paramount-responds-mark-ruffalo-merger-attack-israel-1236840552",
-      "title": "Paramount Slams Mark Ruffalo Merger Attack as ‘Antisemitic,’ Says Company Does Not ‘Tolerate Prejudice of Any Kind’",
-      "category": "actors_directors",
-      "score": 71.37,
-      "freshness": 92.0,
-      "credibility": 96.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": false,
-      "entities": [
-        "paramount",
-        "paramount slams mark",
-        "ruffalo merger attack",
-        "antisemitic",
-        "says company does",
-        "tolerate prejudice",
-        "any kind",
-        "friday",
-        "mark ruffalo",
-        "david",
-        "larry ellison",
-        "david ellison"
-      ],
-      "hook": "پراموئیت، واکنش شدید به ادعاهای مارک رافالو",
-      "hooks": [
-        "پراموئیت، رد ادعاهای نژادپرستانه مارک رافالو",
-        "پراموئیت، اعلام عدم تحمل تبعیض نژادی"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "پراموئیت اعلام کرد که تبعیض نژادی را تحمل نمی‌کند"
-      ],
-      "status": "published",
-      "telegram_message_id": 31,
-      "published_at": "2026-08-22T07:46:52.849802+00:00",
-      "text": "پراموئیت، واکنش شدید به ادعاهای مارک رافالو\n\n🎬 پراموئیت، واکنش شدید به ادعاهای مارک رافالو درباره اریسون‌ها\n\nپراموئیت در پاسخ به مقاله‌ای که مارک رافالو در آن به دو میلیاردر دایو و لری اریسون اشاره کرد، بی‌تردید واکنش نشان داد.\nشرکت اعلام کرد که هر گونه تبعیض نژادی و استفاده از تمپلیت‌های نژادپرستانه را تحمل نمی‌کند و از ادعاهای رافالو انتقاد شد.\n\n📌 نکات مهم:\n• پراموئیت واکنش شدید به ادعاهای مارک رافالو\n• شرکت اعلام کرد که تبعیض نژادی را تحمل نمی‌کند\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/news/paramount-responds-mark-ruffalo-merger-attack-israel-1236840552",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "845be7158b1009eef5e0edbf",
       "story_id": "794912b6a38ac1ad",
       "source": "The Hollywood Reporter",
@@ -25983,6 +25930,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "703af51ad643f9dc70a49933",
+      "story_id": "015966a213f3af97",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film"
+      ],
+      "multi_source_count": 1,
+      "url": "https://deadline.com/2026/12/dune-director-robert-pattinson-chameleon-james-bond-filming-1237240270",
+      "title": "‘Dune’ Director Calls Robert Pattinson A “Chameleon” Ahead Of James Bond Filming: “He’s An Acrobat As An Actor”",
+      "category": "actors_directors",
+      "score": 74.01,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 81.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.58,
+      "is_breaking": true,
+      "entities": [
+        "james bond",
+        "denis villeneuve",
+        "dune",
+        "director calls robert",
+        "pattinson",
+        "chameleon",
+        "ahead of james",
+        "bond filming",
+        "an acrobat as",
+        "an actor",
+        "robert pattinson",
+        "part three"
+      ],
+      "hook": "پاتینسون: چابک، چندوجهی، آماده نقش باند جدید",
+      "hooks": [
+        "پاتینسون، چابک و چندوجهی، آماده نقش باند جدید",
+        "دینس ویلنویو: پاتینسون، چابک و چندوجهی، چمن‌پوش در نقش باند جدید"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "پاتینسون در نقش جیمز باند انتخاب شد",
+        "دینس ویلنویو او را چابک و چندوجهی می‌داند"
+      ],
+      "status": "published",
+      "telegram_message_id": 532,
+      "published_at": "2026-12-04T05:48:43.318945+00:00",
+      "text": "پاتینسون: چابک، چندوجهی، آماده نقش باند جدید\n\n🎬 دینس ویلنویو: پاتینسون، چابک و چندوجهی، چمن‌پوش در نقش باند جدید\n\nدر مصاحبه‌ای تازه، کارگردان ‘دون’ دینس ویلنویو دربارهٔ انتخاب رُبِرت پاتینسون برای نقش جیمز باند صحبت کرد.\nوی به او لقب «چمن‌پوش» داد و گفت او «چابک و چندوجهی» است و می‌تواند در نقش‌های مختلف بدرخشد.\n\n📌 نکات مهم:\n• پاتینسون به عنوان جیمز باند انتخاب شد\n• دینس ویلنویو او را چابک و چندوجهی می‌داند\n• پاتینسون در نقش‌های مختلف توانایی تبدیل شدن دارد\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/dune-director-robert-pattinson-chameleon-james-bond-filming-1237240270",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26511,7 +26511,8 @@
     "cfc3bc2486aaeb57541d1294",
     "b066606190702da042d5da49",
     "3624c72445a603f0f83cf58d",
-    "3f74bf0af5129a59a3d92334"
+    "3f74bf0af5129a59a3d92334",
+    "703af51ad643f9dc70a49933"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27039,7 +27040,8 @@
     "https://deadline.com/2026/12/phil-dunster-royal-shakespeare-company-richard-ii-1237238591",
     "https://deadline.com/2026/12/katie-holmes-joshua-jackson-movie-happy-hours-us-release-1237239421",
     "https://deadline.com/2026/12/lucy-hale-starring-in-the-watchtower-thriller-1237239434",
-    "https://deadline.com/2026/12/afi-awards-2026-tv-top-10-1237239933"
+    "https://deadline.com/2026/12/afi-awards-2026-tv-top-10-1237239933",
+    "https://deadline.com/2026/12/dune-director-robert-pattinson-chameleon-james-bond-filming-1237240270"
   ],
   "category_stats": {
     "movie_news": {
@@ -27049,7 +27051,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 221,
+      "published": 222,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27117,7 +27119,7 @@
       "published": 5
     },
     "5": {
-      "published": 23
+      "published": 24
     },
     "19": {
       "published": 26
@@ -27175,64 +27177,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-22T22:15:19.067486+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tami Roman To Star In & EP ‘Double Double Trouble’ Sequel At Lifetime; Roger Cross To Co-Lead",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 407,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-23T00:43:49.525790+00:00",
       "version": 2,
@@ -30190,6 +30134,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-04T05:48:43.319055+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Kai Cech to Voice Lead in Himalayan Animated Feature ‘Lost in Mandala’ (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Margot Robbie & Kristoffer Borgli Team On ‘The Week Of Pain’ From A24 And Square Peg",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 409,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30717,9 +30719,97 @@
     "5212b5f14fa9a6bb",
     "2b456caf9957977e",
     "697556e10b36bb9e",
-    "e4e927ba232bdbd6"
+    "e4e927ba232bdbd6",
+    "015966a213f3af97"
   ],
   "entity_memory": {
+    "denis villeneuve": {
+      "count": 4,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "dune": {
+      "count": 2,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "part three": {
+      "count": 2,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "james bond": {
+      "count": 1,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "director calls robert": {
+      "count": 1,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "pattinson": {
+      "count": 1,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "chameleon": {
+      "count": 1,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "ahead of james": {
+      "count": 1,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "bond filming": {
+      "count": 1,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "an acrobat as": {
+      "count": 1,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "an actor": {
+      "count": 1,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "robert pattinson": {
+      "count": 1,
+      "last_seen": "2026-12-04T05:48:43.318976+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "dc": {
       "count": 1,
       "last_seen": "2026-12-03T20:29:43.323598+00:00",
@@ -32281,14 +32371,6 @@
         "actors_directors"
       ]
     },
-    "denis villeneuve": {
-      "count": 3,
-      "last_seen": "2026-11-29T01:10:36.994283+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
     "avengers": {
       "count": 5,
       "last_seen": "2026-11-29T01:10:36.994283+00:00",
@@ -32309,13 +32391,6 @@
         "awards_festivals"
       ]
     },
-    "dune": {
-      "count": 1,
-      "last_seen": "2026-11-29T01:10:36.994283+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "deeply disappointed": {
       "count": 1,
       "last_seen": "2026-11-29T01:10:36.994283+00:00",
@@ -32331,13 +32406,6 @@
       ]
     },
     "same weekend as": {
-      "count": 1,
-      "last_seen": "2026-11-29T01:10:36.994283+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "part three": {
       "count": 1,
       "last_seen": "2026-11-29T01:10:36.994283+00:00",
       "categories": [
@@ -33496,69 +33564,6 @@
       "last_seen": "2026-11-25T22:04:42.495205+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "odochie": {
-      "count": 1,
-      "last_seen": "2026-11-25T22:04:42.495205+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "chinua achebe": {
-      "count": 1,
-      "last_seen": "2026-11-25T22:04:42.495205+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "things fall apart": {
-      "count": 1,
-      "last_seen": "2026-11-25T22:04:42.495205+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "hbo": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "american dollhouse": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "trailer": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "dark sky films": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "sets january": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "release for austin": {
-      "count": 1,
-      "last_seen": "2026-11-25T18:57:05.759252+00:00",
-      "categories": [
-        "movie_news"
       ]
     }
   },
