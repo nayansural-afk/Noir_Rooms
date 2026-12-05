@@ -2,50 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "7bc4c42c3fbe6cf1d71e8a0e",
-      "story_id": "f4078794dc847fcb",
-      "source": "BBC",
-      "sources": [
-        "BBC"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.bbc.co.uk/news/articles/cg7k9rp10l0o",
-      "title": "Nigerian film star Ogogo dies from cancer aged 66",
-      "category": "movie_news",
-      "score": 73.22,
-      "freshness": 82.0,
-      "credibility": 92.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.56,
-      "is_breaking": true,
-      "entities": [
-        "nigerian",
-        "ogogo",
-        "taiwo hassan",
-        "yoruba"
-      ],
-      "hook": "نقش اوگوگو در سینمای یوروبا، با پایان ناگهانی",
-      "hooks": [
-        "یک ستاره یوروبا، با بیماری سرطان، درگذشت",
-        "اوگوگو، چهره‌ی شناخته‌شده‌ی سینمای یوروبا، از دنیا رفت"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "اوگوگو درگذشت از سرطان"
-      ],
-      "status": "published",
-      "telegram_message_id": 37,
-      "published_at": "2026-08-25T06:03:45.313029+00:00",
-      "text": "نقش اوگوگو در سینمای یوروبا، با پایان ناگهانی\n\n🎬 اوگوگو، ستاره‌ی سینمای یوروبا، درگذشت از سرطان\n\nتایو حسن، معروف به اوگوگو، یکی از چهره‌های برجسته‌ی سینمای یوروبا بود. او درگذشت و به دلیل سرطان، در سن ۶۶ سالگی از دنیا رفت.\n\n📌 نکات مهم:\n• اوگوگو درگذشت از سرطان\n• او ۶۶ سال داشت\n• اوگوگو چهره‌ی شناخته‌شده‌ی سینمای یوروبا بود\n\n#سینما #فیلم\n\n🔗 منبع: BBC\nhttps://www.bbc.co.uk/news/articles/cg7k9rp10l0o",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "c64bff0b6fd53459d3fe2c51",
       "story_id": "56f85d7420483b8f",
       "source": "Variety Film",
@@ -25989,6 +25945,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "d5e31878d41adfc3c4b0c66e",
+      "story_id": "09a2b178d5ebc1c4",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-reaping-violent-night-2-1236966561",
+      "title": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 With $6.42 Million as ‘Violent Night 2’ Opens to $3 Million on Friday",
+      "category": "movie_news",
+      "score": 88.31,
+      "freshness": 100.0,
+      "credibility": 96.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "box office",
+        "hunger games",
+        "sunrise",
+        "reaping",
+        "remains no",
+        "million",
+        "violent night",
+        "opens",
+        "friday",
+        "the hunger games",
+        "christmas",
+        "lionsgate"
+      ],
+      "hook": "سینمای هانگر گیمز، قهرمان روز جمعه",
+      "hooks": [
+        "هجوم هانگر گیمز بر رقابت‌های سینمایی",
+        "پیش‌سلسله هانگر گیمز، برترترین فیلم روز"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "هانگر گیمز در روز جمعه 6.42 میلیون دلار درآمد داشت."
+      ],
+      "status": "published",
+      "telegram_message_id": 538,
+      "published_at": "2026-12-05T17:43:02.982487+00:00",
+      "text": "سینمای هانگر گیمز، قهرمان روز جمعه\n\n🎬 هانگر گیمز: 'سورج طلوع بر رِیپینگ' برترترین فیلم روز با 6.42 میلیون دلار\n\nدر روز جمعه، پیش‌سلسله هانگر گیمز با 6.42 میلیون دلار در 3,592 سینما در آمریکای شمالی، جایگاه اول را حفظ کرد. در مقابل، فیلم جدید 'وایلنت نایت 2' با 3 میلیون دلار در همان روز، جایگاه دوم را به دست آورد.\n\n📌 نکات مهم:\n• در 3,592 سینما در آمریکای شمالی، هانگر گیمز 6.42 میلیون دلار جمع‌آوری کرد.\n• وایلنت نایت 2 در روز جمعه 3 میلیون دلار درآمد داشت.\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-reaping-violent-night-2-1236966561",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26523,7 +26532,8 @@
     "4e6e32fbabd23451f8ea4277",
     "8d8ae67adc37b8193d804bdc",
     "1aff509467d8800ab9dcc782",
-    "9a6ec0500064fed7a039cb95"
+    "9a6ec0500064fed7a039cb95",
+    "d5e31878d41adfc3c4b0c66e"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27057,11 +27067,12 @@
     "https://www.indiewire.com/news/analysis/a24-expensive-bet-kane-parsons-analysis-1235233148",
     "https://deadline.com/2026/12/indie-films-opening-behemoth-the-gallerist-nuisance-bear-1237240941",
     "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279",
-    "https://deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392"
+    "https://deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392",
+    "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-reaping-violent-night-2-1236966561"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 267,
+      "published": 268,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27165,7 +27176,7 @@
       "published": 39
     },
     "17": {
-      "published": 48
+      "published": 49
     },
     "12": {
       "published": 13
@@ -27193,64 +27204,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-24T04:41:12.352305+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Tinto Brass Dies: Italian ‘Caligula’ Director Was 93",
-          "category": "movie_news",
-          "score": 93.29,
-          "multi_source_count": 3
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 410,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-24T15:38:37.686733+00:00",
       "version": 2,
@@ -30208,6 +30161,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-05T17:43:02.982590+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 3
+        },
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 409,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30741,9 +30752,95 @@
     "8902a08be6d1bd90",
     "29ec36c74b91a751",
     "0a22db75bcb16685",
-    "cba4ed00d96cc477"
+    "cba4ed00d96cc477",
+    "09a2b178d5ebc1c4"
   ],
   "entity_memory": {
+    "violent night": {
+      "count": 2,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "christmas": {
+      "count": 2,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "friday": {
+      "count": 2,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "box office": {
+      "count": 1,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "hunger games": {
+      "count": 1,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "sunrise": {
+      "count": 1,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "reaping": {
+      "count": 1,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "remains no": {
+      "count": 1,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "million": {
+      "count": 1,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "opens": {
+      "count": 1,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the hunger games": {
+      "count": 1,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "lionsgate": {
+      "count": 1,
+      "last_seen": "2026-12-05T17:43:02.982521+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "documentary awards": {
       "count": 1,
       "last_seen": "2026-12-05T14:06:35.120550+00:00",
@@ -32069,13 +32166,6 @@
         "box_office"
       ]
     },
-    "violent night": {
-      "count": 1,
-      "last_seen": "2026-12-01T07:27:20.481440+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "premiere red carpet": {
       "count": 1,
       "last_seen": "2026-12-01T07:27:20.481440+00:00",
@@ -32133,13 +32223,6 @@
       ]
     },
     "tommy wirkola": {
-      "count": 1,
-      "last_seen": "2026-12-01T07:27:20.481440+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "christmas": {
       "count": 1,
       "last_seen": "2026-12-01T07:27:20.481440+00:00",
       "categories": [
@@ -32888,13 +32971,6 @@
         "actors_directors"
       ]
     },
-    "friday": {
-      "count": 1,
-      "last_seen": "2026-11-28T22:39:03.938559+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "marrakech film festival": {
       "count": 1,
       "last_seen": "2026-11-28T22:39:03.938559+00:00",
@@ -33513,77 +33589,6 @@
       "last_seen": "2026-11-27T02:44:43.201199+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "the new yorker": {
-      "count": 1,
-      "last_seen": "2026-11-27T02:44:43.201199+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "spielberg": {
-      "count": 2,
-      "last_seen": "2026-11-27T00:54:00.089728+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals"
-      ]
-    },
-    "gerald": {
-      "count": 2,
-      "last_seen": "2026-11-27T00:54:00.089728+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals"
-      ]
-    },
-    "molen": {
-      "count": 2,
-      "last_seen": "2026-11-27T00:54:00.089728+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals"
-      ]
-    },
-    "schindler": {
-      "count": 2,
-      "last_seen": "2026-11-27T00:54:00.089728+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals"
-      ]
-    },
-    "list": {
-      "count": 2,
-      "last_seen": "2026-11-27T00:54:00.089728+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals"
-      ]
-    },
-    "steven spielberg": {
-      "count": 2,
-      "last_seen": "2026-11-27T00:54:00.089728+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals"
-      ]
-    },
-    "instagram": {
-      "count": 2,
-      "last_seen": "2026-11-27T00:54:00.089728+00:00",
-      "categories": [
-        "actors_directors",
-        "awards_festivals"
-      ]
-    },
-    "academy award": {
-      "count": 2,
-      "last_seen": "2026-11-27T00:54:00.089728+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals"
       ]
     }
   },
