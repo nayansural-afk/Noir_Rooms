@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "ce3253e38ad1e7a1ba93e719",
-      "story_id": "3892d1ee42fad0a8",
-      "source": "Deadline",
-      "sources": [
-        "Deadline"
-      ],
-      "multi_source_count": 1,
-      "url": "https://deadline.com/2026/08/tom-hiddleston-tenzing-zurich-film-festival-1237049582",
-      "title": "Tom Hiddleston Thriller ‘Tenzing’ To Open Zurich Film Festival",
-      "category": "movie_news",
-      "score": 77.44,
-      "freshness": 100.0,
-      "credibility": 93.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.565,
-      "is_breaking": true,
-      "entities": [
-        "tom hiddleston thriller",
-        "tenzing",
-        "to open zurich",
-        "film festival mount",
-        "everest",
-        "tom hiddleston",
-        "willem dafoe",
-        "zurich film festival",
-        "september",
-        "the apple original",
-        "films",
-        "jennifer peedom"
-      ],
-      "hook": "تنسینگ: تریلر هیجان‌انگیز، توم هیدلستون در صدر جشنواره زوریخ",
-      "hooks": [
-        "تنسینگ با توم هیدلستون، آغاز جشنواره زوریخ",
-        "تنسینگ: ماجرا در کوهستان، توم هیدلستون و ویلم دافو"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "تنسینگ در جشنواره فیلم زوریخ افتتاح می‌شود"
-      ],
-      "status": "published",
-      "telegram_message_id": 39,
-      "published_at": "2026-08-25T15:27:42.109825+00:00",
-      "text": "تنسینگ: تریلر هیجان‌انگیز، توم هیدلستون در صدر جشنواره زوریخ\n\n🎬 تنسینگ: توم هیدلستون در صدر جشنواره فیلم زوریخ\n\nفیلم تریلر کوهستانی 'تنسینگ' با بازی توم هیدلستون و ویلم دافو، در تاریخ ۲۴ سپتامبر، نسخه‌ی ۲۲ جشنواره فیلم زوریخ را افتتاح می‌کند.\nاین اثر، ساخته‌ی جنیفر پیدم، بر اساس زندگی واقعی تنزینگ نروگی، قهرمان کوهستانی هیمالیا، ساخته شده و توسط Apple Original Films تولید شده است.\n\n📌 نکات مهم:\n• تنسینگ در جشنواره فیلم زوریخ افتتاح می‌شود\n• توم هیدلستون و ویلم دافو در نقش‌های اصلی بازی می‌کنند\n\n#سینما #فیلم\n\n🔗 منبع: Deadline\nhttps://deadline.com/2026/08/tom-hiddleston-tenzing-zurich-film-festival-1237049582",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "263415c4beb8af85c6a2353c",
       "story_id": "38f84a29af11fa2f",
       "source": "Deadline Film",
@@ -25993,6 +25941,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "178a4f1eb322cd4dacbd5a98",
+      "story_id": "56f030462fc1caa1",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film"
+      ],
+      "multi_source_count": 1,
+      "url": "https://variety.com/2026/film/features/behemoth-scoring-stages-los-angeles-locations-1236965316",
+      "title": "How ‘Behemoth!’ Shot on Historic Hollywood Scoring Stages and Doubled L.A. for Chicago and Boston",
+      "category": "actors_directors",
+      "score": 70.63,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 66.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.58,
+      "is_breaking": true,
+      "entities": [
+        "behemoth",
+        "shot",
+        "historic hollywood scoring",
+        "stages",
+        "doubled",
+        "chicago",
+        "boston some",
+        "newman scoring stage",
+        "barbra streisand",
+        "sony",
+        "pedro pascal",
+        "tony gilroy"
+      ],
+      "hook": "استودیوهای تاریخی، صداهای بی‌نظیر، Behemoth! را کشف کنید",
+      "hooks": [
+        "Behemoth! در استودیوهای تاریخی ساخته شد",
+        "پدرو پاسکال در Behemoth! نقش برجسته ای دارد"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "فیلم در استودیوهای تاریخی ساخته شد"
+      ],
+      "status": "published",
+      "telegram_message_id": 540,
+      "published_at": "2026-12-05T22:53:46.342549+00:00",
+      "text": "استودیوهای تاریخی، صداهای بی‌نظیر، Behemoth! را کشف کنید\n\n🎬 Behemoth! در استودیوهای تاریخی نوومین و برابرا استریند ساخته شد\n\nفیلم Behemoth! در استودیوهای تاریخی نوومین در فاکس و برابرا استریند در سونی ساخته شد، جایی که بسیاری از آهنگ‌های سینمایی برجسته خلق شدند.\n\nپدرو پاسکال در نقش اصلی حضور دارد و کارگردان فیلم، تونی گیلروی، به تماشاگران نگاهی به پشت صحنه استودیوهای تاریخی می‌دهد.\n\n📌 نکات مهم:\n• فیلم Behemoth! در استودیوهای تاریخی نوومین و برابرا استریند ساخته شد\n• پدرو پاسکال بازیگر اصلی و تونی گیلروی کارگردان است\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/features/behemoth-scoring-stages-los-angeles-locations-1236965316",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26529,7 +26529,8 @@
     "1aff509467d8800ab9dcc782",
     "9a6ec0500064fed7a039cb95",
     "d5e31878d41adfc3c4b0c66e",
-    "628740fca357d389e6464b6c"
+    "628740fca357d389e6464b6c",
+    "178a4f1eb322cd4dacbd5a98"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27065,7 +27066,8 @@
     "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279",
     "https://deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392",
     "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-reaping-violent-night-2-1236966561",
-    "https://variety.com/2026/tv/news/marlyne-barrett-dead-chicago-med-1236966636"
+    "https://variety.com/2026/tv/news/marlyne-barrett-dead-chicago-med-1236966636",
+    "https://variety.com/2026/film/features/behemoth-scoring-stages-los-angeles-locations-1236965316"
   ],
   "category_stats": {
     "movie_news": {
@@ -27075,7 +27077,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 223,
+      "published": 224,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27149,7 +27151,7 @@
       "published": 26
     },
     "22": {
-      "published": 33
+      "published": 34
     },
     "7": {
       "published": 3
@@ -27201,64 +27203,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-24T19:54:29.695238+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Maya Hawke Boards ‘Magic: The Gathering’ Movie From Legendary And Hasbro",
-          "category": "movie_news",
-          "score": 94.54,
-          "multi_source_count": 3
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 410,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-24T22:51:41.721286+00:00",
       "version": 2,
@@ -30216,6 +30160,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-05T22:53:46.342657+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 411,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30751,9 +30753,95 @@
     "0a22db75bcb16685",
     "cba4ed00d96cc477",
     "09a2b178d5ebc1c4",
-    "dacf74739f8b6c15"
+    "dacf74739f8b6c15",
+    "56f030462fc1caa1"
   ],
   "entity_memory": {
+    "behemoth": {
+      "count": 2,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "awards_festivals",
+        "actors_directors"
+      ]
+    },
+    "shot": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "historic hollywood scoring": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "stages": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "doubled": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "chicago": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "boston some": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "newman scoring stage": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "barbra streisand": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "sony": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "pedro pascal": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "tony gilroy": {
+      "count": 1,
+      "last_seen": "2026-12-05T22:53:46.342582+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "actor": {
       "count": 3,
       "last_seen": "2026-12-05T21:03:30.042088+00:00",
@@ -31066,13 +31154,6 @@
       ]
     },
     "sundance": {
-      "count": 1,
-      "last_seen": "2026-12-04T23:37:12.253042+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "behemoth": {
       "count": 1,
       "last_seen": "2026-12-04T23:37:12.253042+00:00",
       "categories": [
@@ -33510,83 +33591,6 @@
       "last_seen": "2026-11-27T14:50:17.734766+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "because": {
-      "count": 1,
-      "last_seen": "2026-11-27T14:50:17.734766+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "director kane parsons": {
-      "count": 1,
-      "last_seen": "2026-11-27T14:50:17.734766+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "he was so": {
-      "count": 1,
-      "last_seen": "2026-11-27T14:50:17.734766+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "young": {
-      "count": 1,
-      "last_seen": "2026-11-27T14:50:17.734766+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "chiwetel ejiofor": {
-      "count": 1,
-      "last_seen": "2026-11-27T14:50:17.734766+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "kane parsons": {
-      "count": 1,
-      "last_seen": "2026-11-27T14:50:17.734766+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "when": {
-      "count": 1,
-      "last_seen": "2026-11-27T14:50:17.734766+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "jesse eisenberg says": {
-      "count": 1,
-      "last_seen": "2026-11-27T02:44:43.201199+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "no sexuality to": {
-      "count": 1,
-      "last_seen": "2026-11-27T02:44:43.201199+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "my work": {
-      "count": 1,
-      "last_seen": "2026-11-27T02:44:43.201199+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "why life is": {
-      "count": 1,
-      "last_seen": "2026-11-27T02:44:43.201199+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
