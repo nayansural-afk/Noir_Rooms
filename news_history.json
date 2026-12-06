@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "2698dcf844efb2dd671d926a",
-      "story_id": "49a2f0e9cf582090",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.theguardian.com/film/2026/aug/26/the-last-sunrise-movie-review-amazon",
-      "title": "The Last Sunrise review – Amazon’s soapy YA romance is thankless and bland",
-      "category": "movie_news",
-      "score": 77.71,
-      "freshness": 100.0,
-      "credibility": 94.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "the last sunrise",
-        "amazon",
-        "another",
-        "carlson young",
-        "anna todd",
-        "after",
-        "todd",
-        "one direction",
-        "every year after",
-        "the summer",
-        "turned pretty",
-        "nothing"
-      ],
-      "hook": "آتش‌زده‌ی آخرین طلوع: رمان YA بی‌روح در آمازون",
-      "hooks": [
-        "آخرین طلوع: رمان YA بی‌روح در آمازون",
-        "رمان YA بی‌روح در آمازون: آخرین طلوع"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فیلم «آخرین طلوع» بی‌روح و خالی از جذابیت است"
-      ],
-      "status": "published",
-      "telegram_message_id": 42,
-      "published_at": "2026-08-26T07:34:26.213132+00:00",
-      "text": "آتش‌زده‌ی آخرین طلوع: رمان YA بی‌روح در آمازون\n\n🎬 نقد «آخرین طلوع»: رمان YA آمازون بی‌روح و خالی از جذابیت\n\nفیلم «آخرین طلوع» در سال 2025 بر اساس رمان یکسان اثر آنا تود ساخته شد و در مجموعه‌ی «رومانس» آمازون قرار دارد. کارگردان فیلم کارلنس یانگ است و به‌عنوان رمان YA با سبک سافه و بی‌روح نقد می‌شود.\n\nنقدگران فیلم را به‌عنوان رمان YA بی‌روح و خالی از جذابیت توصیف کرده‌اند و اشاره کرده‌اند که فیلم از مکان‌های آفتابی بهره‌مند نیست و به‌جای جذابیت، به‌دست‌کاری‌های کم‌هزینه در قالب درام می‌پردازد.\n\n📌 نکات مهم:\n• فیلم «آخرین طلوع» در سال 2025 بر اساس رمان یکسان اثر آنا تود ساخته شد\n• کارگردان فیلم کارلنس یانگ است\n• فیلم در مجموعه‌ی «رومانس» آمازون قرار دارد\n• فیلم به‌عنوان رمان YA با سبک سافه و بی‌روح نقد شد\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/aug/26/the-last-sunrise-movie-review-amazon",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "22dc7a023a828952457e3381",
       "story_id": "5c03976cbb416544",
       "source": "Deadline Film",
@@ -25992,6 +25940,56 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "1edcc476807193427e22566c",
+      "story_id": "abe7608568e552e7",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+      "title": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
+      "category": "actors_directors",
+      "score": 64.81,
+      "freshness": 65.0,
+      "credibility": 94.0,
+      "audience_interest": 66.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": true,
+      "entities": [
+        "idris elba",
+        "king charles he",
+        "luther",
+        "eve elba",
+        "would",
+        "have",
+        "fifteen",
+        "elba",
+        "hollywood",
+        "continue"
+      ],
+      "hook": "ایدرِس البا: از جوانی تا پیر شدن در صحنه",
+      "hooks": [
+        "از عضلات ضخیم تا نقش دادگاه، سفر ایدرس البا",
+        "کینگ چارلز و ایدرس البا: در مورد پیر شدن"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "ایدرِس البا درباره پیری و نقش‌های جدید صحبت کرد"
+      ],
+      "status": "published",
+      "telegram_message_id": 543,
+      "published_at": "2026-12-06T17:37:41.535597+00:00",
+      "text": "ایدرِس البا: از جوانی تا پیر شدن در صحنه\n\n🎬 ایدرِس البا درباره پیر شدن، موسیقی فولک و نقش‌های جدید گفت‌وگو می‌کند\n\nدر مصاحبه‌ای که در سالن با حضور مادرش برگزار شد، ایدرس البا درباره تأثیر پیری بر بازیگری‌اش صحبت کرد. او همچنین به موسیقی فولک جدید، دغدغه‌های مالی و اینکه چگونه به نقش‌های 'پدربزرگ' و 'قاضی' تبدیل می‌شود، اشاره کرد.\n\n📌 نکات مهم:\n• ایدرِس البا در مورد پیری صحبت کرد\n• موسیقی فولک جدید او\n• دغدغه‌های مالی او\n• نقش‌های پدربزرگ و قاضی\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26531,7 +26529,8 @@
     "628740fca357d389e6464b6c",
     "178a4f1eb322cd4dacbd5a98",
     "3a404c2306026e396b765d1a",
-    "7794010b1d7c8d29c636700e"
+    "7794010b1d7c8d29c636700e",
+    "1edcc476807193427e22566c"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27070,7 +27069,8 @@
     "https://variety.com/2026/tv/news/marlyne-barrett-dead-chicago-med-1236966636",
     "https://variety.com/2026/film/features/behemoth-scoring-stages-los-angeles-locations-1236965316",
     "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742",
-    "https://variety.com/2026/film/features/sylvester-stallone-rocky-anthony-ippolito-interview-1236962040"
+    "https://variety.com/2026/film/features/sylvester-stallone-rocky-anthony-ippolito-interview-1236962040",
+    "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles"
   ],
   "category_stats": {
     "movie_news": {
@@ -27080,7 +27080,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 225,
+      "published": 226,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27178,7 +27178,7 @@
       "published": 39
     },
     "17": {
-      "published": 49
+      "published": 50
     },
     "12": {
       "published": 13
@@ -27206,64 +27206,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-25T03:28:14.570079+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Rosamund Pike Set To Star In, Produce ‘Feed’ Body Horror From Director Leslye Headland; Sales Launching At AFM",
-          "category": "actors_directors",
-          "score": 88.47,
-          "multi_source_count": 4
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-25T15:22:59.085234+00:00",
       "version": 2,
@@ -30221,6 +30163,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-06T17:37:41.535696+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 408,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30759,9 +30759,83 @@
     "dacf74739f8b6c15",
     "56f030462fc1caa1",
     "dab9a714d2fef96f",
-    "3239c55e2c5791ec"
+    "3239c55e2c5791ec",
+    "abe7608568e552e7"
   ],
   "entity_memory": {
+    "continue": {
+      "count": 9,
+      "last_seen": "2026-12-06T17:37:41.535627+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "hollywood": {
+      "count": 5,
+      "last_seen": "2026-12-06T17:37:41.535627+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "idris elba": {
+      "count": 1,
+      "last_seen": "2026-12-06T17:37:41.535627+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "king charles he": {
+      "count": 1,
+      "last_seen": "2026-12-06T17:37:41.535627+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "luther": {
+      "count": 1,
+      "last_seen": "2026-12-06T17:37:41.535627+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "eve elba": {
+      "count": 1,
+      "last_seen": "2026-12-06T17:37:41.535627+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "would": {
+      "count": 1,
+      "last_seen": "2026-12-06T17:37:41.535627+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "have": {
+      "count": 1,
+      "last_seen": "2026-12-06T17:37:41.535627+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "fifteen": {
+      "count": 1,
+      "last_seen": "2026-12-06T17:37:41.535627+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "elba": {
+      "count": 1,
+      "last_seen": "2026-12-06T17:37:41.535627+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "rocky": {
       "count": 1,
       "last_seen": "2026-12-06T14:15:43.689916+00:00",
@@ -32246,15 +32320,6 @@
         "actors_directors"
       ]
     },
-    "continue": {
-      "count": 8,
-      "last_seen": "2026-12-02T06:29:38.486441+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "box_office"
-      ]
-    },
     "tributes": {
       "count": 1,
       "last_seen": "2026-12-02T06:29:38.486441+00:00",
@@ -32280,14 +32345,6 @@
       "count": 1,
       "last_seen": "2026-12-02T06:29:38.486441+00:00",
       "categories": [
-        "actors_directors"
-      ]
-    },
-    "hollywood": {
-      "count": 4,
-      "last_seen": "2026-12-01T23:37:09.858324+00:00",
-      "categories": [
-        "movie_news",
         "actors_directors"
       ]
     },
@@ -33537,62 +33594,6 @@
     "piece of": {
       "count": 1,
       "last_seen": "2026-11-28T00:18:33.183450+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "for snub william": {
-      "count": 1,
-      "last_seen": "2026-11-28T00:18:33.183450+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "shatner": {
-      "count": 1,
-      "last_seen": "2026-11-28T00:18:33.183450+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "star trek": {
-      "count": 1,
-      "last_seen": "2026-11-28T00:18:33.183450+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "orlando": {
-      "count": 1,
-      "last_seen": "2026-11-28T00:18:33.183450+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "filming": {
-      "count": 1,
-      "last_seen": "2026-11-27T21:45:38.784237+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "moroccan horse": {
-      "count": 1,
-      "last_seen": "2026-11-27T21:45:38.784237+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "riding doc": {
-      "count": 1,
-      "last_seen": "2026-11-27T21:45:38.784237+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "bardi": {
-      "count": 1,
-      "last_seen": "2026-11-27T21:45:38.784237+00:00",
       "categories": [
         "actors_directors"
       ]
