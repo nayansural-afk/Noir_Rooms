@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "aee114ec3f7aa3f617e28236",
-      "story_id": "73dfc9970acd0330",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.theguardian.com/film/filmblog/2026/aug/26/dr-frank-n-furter-tim-curry-rocky-horror-picture-show",
-      "title": "Farewell, Dr Frank-N-Furter: why Tim Curry’s Rocky Horror Show will go on",
-      "category": "actors_directors",
-      "score": 38.91,
-      "freshness": 40.0,
-      "credibility": 94.0,
-      "audience_interest": 66.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "farewell",
-        "dr frank",
-        "furter",
-        "tim curry",
-        "rocky horror show",
-        "the rocky horror",
-        "picture show",
-        "stephen king",
-        "clowns",
-        "over",
-        "curry",
-        "tony"
-      ],
-      "hook": "دست‌و‌دست به دکتر فرانک-ن-فرتر",
-      "hooks": [
-        "دست‌و‌دست به دکتر فرانک-ن-فرتر",
-        "مراسم وداع برای تام کری"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "نقش او در «روکی هورر پیکچر شُو» او را به نماد سینمای زیرزمینی دهه هفتاد تبدیل کرد",
-        "تام کری پیشگام در بحث هویت ترنس و فلوئیدیتی جنسیتی بود"
-      ],
-      "status": "published",
-      "telegram_message_id": 52,
-      "published_at": "2026-08-28T22:00:25.617873+00:00",
-      "text": "دست‌و‌دست به دکتر فرانک-ن-فرتر\n\n🎬 تام کری، ستارهٔ «روکی هورر»، درگذشت\n\nتام کری، بازیگر و خوانندهٔ چند جانبه، درگذشت و در سن 80 سالگی، نقش او در فیلم «روکی هورر پیکچر شُو» او را به نماد سینمای زیرزمینی دهه هفتاد و پروتو-پانک تبدیل کرد. او در فیلم «ایت» اثر استیفن کینگ نیز حضور داشت و پس از زخم مغزی و 50 سال فعالیت در عرصهٔ هنر، به عنوان پیشگام در بحث هویت ترنس و فلوئیدیتی جنسیتی شناخته می‌شود.\n\n📌 نکات مهم:\n• تام کری در سن 80 سالگی درگذشت\n• نقش او در «روکی هورر پیکچر شُو» او را به نماد سینمای زیرزمینی دهه هفتاد تبدیل کرد\n• او در فیلم «ایت» اثر استیفن کینگ حضور داشت\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/filmblog/2026/aug/26/dr-frank-n-furter-tim-curry-rocky-horror-picture-show",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "1f1e3fe107557765c2428bab",
       "story_id": "b562975b30780d54",
       "source": "Variety Film",
@@ -25990,6 +25937,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "613a67eb3906da00a3a33b8f",
+      "story_id": "5e34ba7d917057bf",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.theguardian.com/film/2026/dec/08/kevin-connor-obituary",
+      "title": "Kevin Connor obituary",
+      "category": "movie_news",
+      "score": 75.95,
+      "freshness": 92.0,
+      "credibility": 94.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": true,
+      "entities": [
+        "kevin connor",
+        "director",
+        "the land that",
+        "time forgot if",
+        "connor",
+        "saturday",
+        "some",
+        "edgar rice burroughs",
+        "doug",
+        "the virginian",
+        "troy",
+        "the simpsons"
+      ],
+      "hook": "مراسم یادبود کارگردان 1970ها: کیوین کانر",
+      "hooks": [
+        "دوران طلایی سینمای 1970ها در خاطره‌ی کیوین کانر",
+        "سینمای روزهای سبز، یادگار کیوین کانر"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "کیوین کانر درگذشت در سن 89 سال",
+        "فیلم The Land That Time Forgot در سال 1974"
+      ],
+      "status": "published",
+      "telegram_message_id": 553,
+      "published_at": "2026-12-08T21:06:58.619927+00:00",
+      "text": "مراسم یادبود کارگردان 1970ها: کیوین کانر\n\n🎬 کیوین کانر، کارگردان فیلم‌های ماجراجویی 1970ها، درگذشت\n\nکیوین کانر، کارگردان مشهور فیلم‌های ماجراجویی دهه 1970، درگذشت و در سن 89 سالگی از دنیا رفت. آثار او، از جمله «The Land That Time Forgot»، با هیجان و هیولاهای چوبی و آتشفشان‌های کاغذی، به عنوان فیلم‌های «شنبه صبح» بدون ادعاهای بزرگ شناخته می‌شد.\nبیشتر فیلم‌های او بر اساس رمان‌های ادگار رای بری، و اکثر آنها با بازی دگ مک‌کلور، ستاره‌ی سریال «The Virginian»، ساخته شد. این کارگردان با سبک خاص خود، به یادگار مانده و در فرهنگ سینمایی جایگاه ویژه‌ای دارد.\n\n📌 نکات مهم:\n• کیوین کانر درگذشت، سن 89 سال\n• فیلم‌های او شامل The Land That Time Forgot\n• بیشتر آثار بر اساس ادگار رای بری\n• دگ مک‌کلور در اکثر فیلم‌ها حضور داشت\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/dec/08/kevin-connor-obituary",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26539,7 +26539,8 @@
     "a584346e6da417276c07ba39",
     "412593ef71b7a98d50bf7d37",
     "d7b8b4ef3660e76f8646dfa8",
-    "e83a407e916f0b1b661269d2"
+    "e83a407e916f0b1b661269d2",
+    "613a67eb3906da00a3a33b8f"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27088,11 +27089,12 @@
     "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno",
     "https://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450",
     "https://variety.com/2026/film/news/imax-china-ceo-daniel-manwaring-asia-pacific-md-1236967733",
-    "https://variety.com/2026/film/global/scooter-crick-ellie-james-british-indie-feature-giants-1236968409"
+    "https://variety.com/2026/film/global/scooter-crick-ellie-james-british-indie-feature-giants-1236968409",
+    "https://www.theguardian.com/film/2026/dec/08/kevin-connor-obituary"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 274,
+      "published": 275,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27157,7 +27159,7 @@
       "published": 48
     },
     "21": {
-      "published": 37
+      "published": 38
     },
     "23": {
       "published": 41
@@ -27224,64 +27226,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-27T02:44:43.201269+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-27T14:50:17.734882+00:00",
       "version": 2,
@@ -30239,6 +30183,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-08T21:06:58.620067+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 410,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30787,9 +30789,95 @@
     "26186170475be9cc",
     "27163ae5892dba95",
     "2cc98cf6483745b8",
-    "6d4e223c642f5af1"
+    "6d4e223c642f5af1",
+    "5e34ba7d917057bf"
   ],
   "entity_memory": {
+    "troy": {
+      "count": 2,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "director": {
+      "count": 3,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "kevin connor": {
+      "count": 1,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the land that": {
+      "count": 1,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "time forgot if": {
+      "count": 1,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "connor": {
+      "count": 1,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "saturday": {
+      "count": 1,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "some": {
+      "count": 1,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "edgar rice burroughs": {
+      "count": 1,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "doug": {
+      "count": 1,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the virginian": {
+      "count": 1,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the simpsons": {
+      "count": 1,
+      "last_seen": "2026-12-08T21:06:58.619963+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "story": {
       "count": 2,
       "last_seen": "2026-12-08T16:26:04.857445+00:00",
@@ -32524,13 +32612,6 @@
         "movie_news"
       ]
     },
-    "troy": {
-      "count": 1,
-      "last_seen": "2026-12-03T18:34:27.439675+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "production": {
       "count": 1,
       "last_seen": "2026-12-03T18:34:27.439675+00:00",
@@ -33427,13 +33508,6 @@
         "movie_news"
       ]
     },
-    "director": {
-      "count": 2,
-      "last_seen": "2026-11-30T16:42:10.531853+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "visions": {
       "count": 1,
       "last_seen": "2026-11-30T16:42:10.531853+00:00",
@@ -33544,78 +33618,6 @@
       "last_seen": "2026-11-30T01:52:51.980346+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "luke wilson": {
-      "count": 1,
-      "last_seen": "2026-11-30T01:52:51.980346+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "the families stone": {
-      "count": 1,
-      "last_seen": "2026-11-30T01:52:51.980346+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "family stone": {
-      "count": 1,
-      "last_seen": "2026-11-30T01:52:51.980346+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "rachel": {
-      "count": 1,
-      "last_seen": "2026-11-30T01:52:51.980346+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "club kid": {
-      "count": 2,
-      "last_seen": "2026-11-29T22:57:19.006399+00:00",
-      "categories": [
-        "actors_directors",
-        "box_office"
-      ]
-    },
-    "elsinore": {
-      "count": 3,
-      "last_seen": "2026-11-29T22:57:19.006399+00:00",
-      "categories": [
-        "actors_directors",
-        "box_office"
-      ]
-    },
-    "all of": {
-      "count": 1,
-      "last_seen": "2026-11-29T22:57:19.006399+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "sudden": {
-      "count": 1,
-      "last_seen": "2026-11-29T22:57:19.006399+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "arrives": {
-      "count": 1,
-      "last_seen": "2026-11-29T22:57:19.006399+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "expands in dense": {
-      "count": 1,
-      "last_seen": "2026-11-29T22:57:19.006399+00:00",
-      "categories": [
-        "box_office"
       ]
     }
   },
