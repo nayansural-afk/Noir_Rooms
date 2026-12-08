@@ -2,61 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "8d79bc2bf6a7b840605160e5",
-      "story_id": "14258a9c724fca6a",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian",
-        "BBC"
-      ],
-      "multi_source_count": 2,
-      "url": "https://www.theguardian.com/film/2026/aug/27/actor-peter-cullen-voice-optimus-prime-and-eeyore-dies",
-      "title": "Actor Peter Cullen, voice of Optimus Prime and Eeyore, dies aged 85",
-      "category": "actors_directors",
-      "score": 59.19,
-      "freshness": 65.0,
-      "credibility": 94.0,
-      "audience_interest": 71.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": true,
-      "entities": [
-        "disney",
-        "actor peter cullen",
-        "optimus prime",
-        "eeyore",
-        "montreal",
-        "knight rider",
-        "predator",
-        "canadian",
-        "peter cullen",
-        "winnie",
-        "pooh",
-        "transformers",
-        "cullen",
-        "hollywood"
-      ],
-      "hook": "مرداد، صدای اوپتیمس پرایم، درگذشت",
-      "hooks": [
-        "سایه‌ی صوتی در دنیای سینما، رفت",
-        "یک صدای بی‌نظیر، از بین رفت"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "پیت کولن درگذشت"
-      ],
-      "status": "published",
-      "telegram_message_id": 50,
-      "published_at": "2026-08-28T21:50:29.427549+00:00",
-      "text": "مرداد، صدای اوپتیمس پرایم، درگذشت\n\n🎬 پیت کولن، صدای اوپتیمس پرایم و اییور، درگذشت\n\nپیت کولن، بازیگر و صدابردار کانادایی، در سن 85 سالگی درگذشت.\nاو در طول دوران حرفه‌ای خود، صداهای برجسته‌ای از جمله KARR در Knight Rider، هیولای Predator، اییور در سری‌الشهری Disney و اوپتیمس پرایم در Transformers را به ارمغان آورد.\n\n📌 نکات مهم:\n• پیت کولن در مونترال به دنیا آمد\n• او صدای KARR در Knight Rider بود\n• صدای هیولای Predator را داشت\n• صدای اییور در سری‌الشهری Winnie the Pooh بود\n\n✅ تأیید چندمنبعی: The Guardian, BBC\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/aug/27/actor-peter-cullen-voice-optimus-prime-and-eeyore-dies",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "da22f05afbd72b965da2024c",
       "story_id": "726ea82e102e9780",
       "source": "Deadline Film",
@@ -25989,6 +25934,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "d7b8b4ef3660e76f8646dfa8",
+      "story_id": "2cc98cf6483745b8",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/news/imax-china-ceo-daniel-manwaring-asia-pacific-md-1236967733",
+      "title": "Imax Promotes China CEO Daniel Manwaring to Managing Director, Asia-Pacific (EXCLUSIVE)",
+      "category": "actors_directors",
+      "score": 72.49,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": false,
+      "entities": [
+        "imax promotes china",
+        "daniel manwaring",
+        "managing director",
+        "asia",
+        "pacific",
+        "imax",
+        "china",
+        "chinese",
+        "southeast asia",
+        "south korea",
+        "australia",
+        "new zealand"
+      ],
+      "hook": "دانیل مانوارینگ، مدیرعامل چین، به مدیرعامل آسیا-پاسیفیک ارتقا یافت",
+      "hooks": [
+        "دانیل مانوارینگ، مدیرعامل چین، به مدیرعامل آسیا-پاسیفیک ارتقا یافت",
+        "ایماکس با ارتقای دانیل مانوارینگ، حضور خود را در آسیا-پاسیفیک تقویت می‌کند"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "دانیل مانوارینگ به مدیرعامل آسیا-پاسیفیک ارتقا یافت"
+      ],
+      "status": "published",
+      "telegram_message_id": 551,
+      "published_at": "2026-12-08T06:42:47.664190+00:00",
+      "text": "دانیل مانوارینگ، مدیرعامل چین، به مدیرعامل آسیا-پاسیفیک ارتقا یافت\n\n🎬 ایماکس: دانیل مانوارینگ به مدیرعامل آسیا-پاسیفیک ارتقا یافت\n\nایماکس با ارتقای دانیل مانوارینگ، مدیرعامل چین، به مدیرعامل آسیا-پاسیفیک تبدیل شد.\nاو مسئول فعالیت‌های شرکت در جنوب شرق آسیا، کره جنوبی، استرالیا و نیوزیلند خواهد بود و به دنبال تقویت روابط با فیلم‌سازان و استودیوهاست.\n\n📌 نکات مهم:\n• دانیل مانوارینگ به مدیرعامل آسیا-پاسیفیک ارتقا یافت\n• شامل مسئولیت جنوب شرق آسیا، کره جنوبی، استرالیا و نیوزیلند است\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/news/imax-china-ceo-daniel-manwaring-asia-pacific-md-1236967733",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26536,7 +26534,8 @@
     "2826abea7bbbce94a6f072de",
     "e1e4d62914922abad7ffa37b",
     "a584346e6da417276c07ba39",
-    "412593ef71b7a98d50bf7d37"
+    "412593ef71b7a98d50bf7d37",
+    "d7b8b4ef3660e76f8646dfa8"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27083,7 +27082,8 @@
     "https://www.theguardian.com/film/2026/dec/07/recherche-medee-review-medea",
     "https://deadline.com/2026/12/love-island-amaya-movie-acting-debut-one-last-bad-decision-1237243265",
     "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno",
-    "https://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450"
+    "https://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450",
+    "https://variety.com/2026/film/news/imax-china-ceo-daniel-manwaring-asia-pacific-md-1236967733"
   ],
   "category_stats": {
     "movie_news": {
@@ -27093,7 +27093,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 227,
+      "published": 228,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27176,7 +27176,7 @@
       "published": 39
     },
     "6": {
-      "published": 2
+      "published": 3
     },
     "15": {
       "published": 24
@@ -27219,64 +27219,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-26T22:02:48.056189+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-27T00:54:00.089811+00:00",
       "version": 2,
@@ -30234,6 +30176,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-08T06:42:47.664290+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 412,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30780,9 +30780,94 @@
     "459acd8252c7fcbe",
     "f349181ddf01371a",
     "26186170475be9cc",
-    "27163ae5892dba95"
+    "27163ae5892dba95",
+    "2cc98cf6483745b8"
   ],
   "entity_memory": {
+    "imax promotes china": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "daniel manwaring": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "managing director": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "asia": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "pacific": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "imax": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "china": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "chinese": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "southeast asia": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "south korea": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "australia": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "new zealand": {
+      "count": 1,
+      "last_seen": "2026-12-08T06:42:47.664222+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "team": {
       "count": 2,
       "last_seen": "2026-12-08T05:30:00.285735+00:00",
@@ -33524,90 +33609,6 @@
       "last_seen": "2026-11-29T21:03:45.208833+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "international salon": {
-      "count": 1,
-      "last_seen": "2026-11-29T21:03:45.208833+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "audiovisual content": {
-      "count": 1,
-      "last_seen": "2026-11-29T21:03:45.208833+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "abidjan": {
-      "count": 1,
-      "last_seen": "2026-11-29T21:03:45.208833+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "west africa": {
-      "count": 1,
-      "last_seen": "2026-11-29T21:03:45.208833+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "paris": {
-      "count": 1,
-      "last_seen": "2026-11-29T21:03:45.208833+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "grand rex": {
-      "count": 1,
-      "last_seen": "2026-11-29T21:03:45.208833+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "this gen": {
-      "count": 1,
-      "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "actor from azerbaijan": {
-      "count": 1,
-      "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "is awards season": {
-      "count": 1,
-      "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "biggest surprise eldar": {
-      "count": 1,
-      "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "isgandarov": {
-      "count": 1,
-      "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "the azerbaijani": {
-      "count": 1,
-      "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
