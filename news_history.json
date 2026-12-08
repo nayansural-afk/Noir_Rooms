@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "28f792b8cf82b6b8fd19826e",
-      "story_id": "e410aec2939f7923",
-      "source": "Deadline",
-      "sources": [
-        "Deadline"
-      ],
-      "multi_source_count": 1,
-      "url": "https://deadline.com/2026/08/james-walsh-dead-1237062176",
-      "title": "James Walsh Dies: Tony-Winning Broadway Producer Of ‘The Heidi Chronicles’ & ‘I’m Not Rappaport’ Was 89",
-      "category": "actors_directors",
-      "score": 72.62,
-      "freshness": 100.0,
-      "credibility": 93.0,
-      "audience_interest": 71.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.565,
-      "is_breaking": true,
-      "entities": [
-        "oscar",
-        "james walsh dies",
-        "tony",
-        "winning broadway producer",
-        "the heidi chronicles",
-        "not rappaport",
-        "james walsh",
-        "broadway",
-        "tony award",
-        "judd hirsch",
-        "pulitzer",
-        "thursday"
-      ],
-      "hook": "وفات جیمز والش، تولیدکننده برتر تئاتر برادوی",
-      "hooks": [
-        "تولیدکننده برادوی، جیمز والش، درگذشت",
-        "جیمز والش، ۸۹ ساله، از عفونت جان باخت"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "جیمز والش تولیدکنندهٔ برندهٔ جایزهٔ تونی «I’m Not Rappaport» و Pulitzer «The Heidi Chronicles»"
-      ],
-      "status": "published",
-      "telegram_message_id": 49,
-      "published_at": "2026-08-28T21:48:29.146101+00:00",
-      "text": "وفات جیمز والش، تولیدکننده برتر تئاتر برادوی\n\n🎬 جیمز والش، تولیدکننده برادوی برنده تونی، درگذشت\n\nجیمز والش، ۸۹ ساله، درگذشت از عفونت خون در نیویورک.\nوالش در دهه‌های ۱۹۸۰ و ۱۹۹۰، تولیدکنندهٔ برتر تئاتر بود؛ او برندهٔ جایزهٔ تونی برای نمایش «I’m Not Rappaport» در سال ۱۹۸۶ و برندهٔ جایزهٔ Pulitzer برای «The Heidi Chronicles» در سال ۱۹۸۹ بود.\n\n📌 نکات مهم:\n• جیمز والش ۸۹ ساله درگذشت از عفونت خون\n• تولیدکنندهٔ برندهٔ جایزهٔ تونی «I’m Not Rappaport» و Pulitzer «The Heidi Chronicles»\n\n#سینما #فیلم\n\n🔗 منبع: Deadline\nhttps://deadline.com/2026/08/james-walsh-dead-1237062176",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "8d79bc2bf6a7b840605160e5",
       "story_id": "14258a9c724fca6a",
       "source": "The Guardian",
@@ -25983,6 +25931,64 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "412593ef71b7a98d50bf7d37",
+      "story_id": "27163ae5892dba95",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Deadline Film",
+        "Variety",
+        "Deadline"
+      ],
+      "multi_source_count": 4,
+      "url": "https://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450",
+      "title": "Thor’s ‘Avengers: Doomsday’ Speech Was Written the ‘Day Before’ Filming, Says Chris Hemsworth: ‘It Was Quite Pivotal’ for ‘My Arc in the Film’",
+      "category": "movie_news",
+      "score": 87.79,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 60.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.95,
+      "is_breaking": false,
+      "entities": [
+        "thor",
+        "avengers",
+        "doomsday",
+        "speech was written",
+        "day before",
+        "filming",
+        "says chris hemsworth",
+        "it was quite",
+        "pivotal",
+        "my arc",
+        "chris hemsworth",
+        "team",
+        "chris hemsworth teases",
+        "speech in",
+        "written the day"
+      ],
+      "hook": "سخن‌گوی تِرور: روز قبل نوشتن، لحظه‌ی کلیدی در 'Avengers: Doomsday'",
+      "hooks": [
+        "سخن‌گوی تِرور: روز قبل نوشتن، لحظه‌ی کلیدی در 'Avengers: Doomsday'",
+        "کرایس هِمسور: سخن‌گوی تِرور در 'Avengers: Doomsday' روز قبل نوشته شد"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "سخن‌گوی تِرور در 'Avengers: Doomsday' روز قبل نوشته شد"
+      ],
+      "status": "published",
+      "telegram_message_id": 550,
+      "published_at": "2026-12-08T05:30:00.285704+00:00",
+      "text": "سخن‌گوی تِرور: روز قبل نوشتن، لحظه‌ی کلیدی در 'Avengers: Doomsday'\n\n🎬 کرایس هِمسور: سخن‌گوی تِرور در 'Avengers: Doomsday' روز قبل نوشته شد\n\nکرایس هِمسور اعلام کرد که سخن‌گوی تِرور در فیلم \"Avengers: Doomsday\" روز قبل از شروع فیلمبرداری نوشته شد. این سخن‌گوی که در تبلیغات قبلی فیلم دیده شد، برای مسیر او در فیلم بسیار کلیدی است.\n\n📌 نکات مهم:\n• سخن‌گوی تِرور در 'Avengers: Doomsday' روز قبل از فیلمبرداری نوشته شد\n• سخن‌گوی تِرور در تبلیغات قبلی فیلم دیده شد\n• کرایس هِمسور گفت این سخن‌گوی برای مسیر او در فیلم کلیدی است\n\n✅ تأیید چندمنبعی: Variety Film, Deadline Film, Variety, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26529,7 +26535,8 @@
     "c600f9b0864502b834546ffe",
     "2826abea7bbbce94a6f072de",
     "e1e4d62914922abad7ffa37b",
-    "a584346e6da417276c07ba39"
+    "a584346e6da417276c07ba39",
+    "412593ef71b7a98d50bf7d37"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27075,11 +27082,12 @@
     "https://variety.com/2026/tv/news/antarctica-romance-shiver-first-look-netflix-1236966479",
     "https://www.theguardian.com/film/2026/dec/07/recherche-medee-review-medea",
     "https://deadline.com/2026/12/love-island-amaya-movie-acting-debut-one-last-bad-decision-1237243265",
-    "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno"
+    "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno",
+    "https://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 273,
+      "published": 274,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27153,7 +27161,7 @@
       "published": 5
     },
     "5": {
-      "published": 24
+      "published": 25
     },
     "19": {
       "published": 26
@@ -27211,64 +27219,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-26T18:48:11.318664+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 409,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-26T22:02:48.056189+00:00",
       "version": 2,
@@ -30226,6 +30176,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-08T05:30:00.285837+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 414,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30771,9 +30779,115 @@
     "d2a36a173cc9b549",
     "459acd8252c7fcbe",
     "f349181ddf01371a",
-    "26186170475be9cc"
+    "26186170475be9cc",
+    "27163ae5892dba95"
   ],
   "entity_memory": {
+    "team": {
+      "count": 2,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "thor": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "avengers": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "doomsday": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "speech was written": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "day before": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "filming": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "says chris hemsworth": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "it was quite": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "pivotal": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "my arc": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "chris hemsworth": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "chris hemsworth teases": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "speech in": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "written the day": {
+      "count": 1,
+      "last_seen": "2026-12-08T05:30:00.285735+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "marlyne barrett": {
       "count": 2,
       "last_seen": "2026-12-08T02:43:22.124616+00:00",
@@ -33025,13 +33139,6 @@
         "movie_news"
       ]
     },
-    "team": {
-      "count": 1,
-      "last_seen": "2026-12-01T03:25:03.954720+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "award": {
       "count": 1,
       "last_seen": "2026-12-01T03:25:03.954720+00:00",
@@ -33499,106 +33606,6 @@
     "the azerbaijani": {
       "count": 1,
       "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "jordan firstman": {
-      "count": 1,
-      "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "new york city": {
-      "count": 1,
-      "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "firstman": {
-      "count": 1,
-      "last_seen": "2026-11-29T17:24:11.347570+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "yogyakarta": {
-      "count": 2,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "market": {
-      "count": 2,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "reza rahadian": {
-      "count": 1,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "gambar gerak unveils": {
-      "count": 1,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "his sophomore directorial": {
-      "count": 1,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "feature": {
-      "count": 1,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "casparina": {
-      "count": 1,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "jangan lupa maghrib": {
-      "count": 1,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "prison island doc": {
-      "count": 1,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "indonesian": {
-      "count": 1,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "gambar gerak": {
-      "count": 1,
-      "last_seen": "2026-11-29T14:00:57.903812+00:00",
       "categories": [
         "actors_directors"
       ]
