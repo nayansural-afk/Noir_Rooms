@@ -2,56 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "91655d6ada3a01a88bf450db",
-      "story_id": "a3fe0cb7154d67a0",
-      "source": "TheWrap",
-      "sources": [
-        "TheWrap"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.thewrap.com/creative-content/movies/anne-hathaway-to-star-days-of-thunder-2-tom-cruise",
-      "title": "Anne Hathaway to Star in ‘Days of Thunder 2’ With Tom Cruise",
-      "category": "actors_directors",
-      "score": 28.01,
-      "freshness": 92.0,
-      "credibility": 84.0,
-      "audience_interest": 76.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.52,
-      "is_breaking": true,
-      "entities": [
-        "tom cruise",
-        "paramount",
-        "anne hathaway",
-        "star",
-        "days",
-        "thunder",
-        "with tom cruise",
-        "june"
-      ],
-      "hook": "آنا هاثاوی و تام کرایس در 'روزهای طوفان ۲'",
-      "hooks": [
-        "سفر هیجان‌انگیز در 'روزهای طوفان ۲' با آنا هاثاوی",
-        "تام کرایس و آنا هاثاوی، دوباره در صحنه‌های مسابقه"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "آنا هاثاوی در 'روزهای طوفان ۲' نقش دارد",
-        "تام کرایس در 'روزهای طوفان ۲' نقش دارد",
-        "پراماون فیلم را در ژوئن ۲۰۲۸ به نمایش می‌گذارد"
-      ],
-      "status": "published",
-      "telegram_message_id": 57,
-      "published_at": "2026-08-29T20:08:53.286736+00:00",
-      "text": "آنا هاثاوی و تام کرایس در 'روزهای طوفان ۲'\n\n🎬 آنا هاثاوی و تام کرایس در 'روزهای طوفان ۲'، در ژوئن ۲۰۲۸ به سینما می‌آیند\n\nپراماون فیلم 'روزهای طوفان ۲' را به نمایش می‌گذارد. در این نسخه جدید، آنا هاثاوی و تام کرایس در نقش‌های اصلی حضور دارند.\nسینماهای بزرگ در ژوئن ۲۰۲۸ این فیلم را به نمایش خواهند گذاشت. این ادامهٔ سریال کلاسیک، انتظار زیادی را برانگیخته است.\n\n📌 نکات مهم:\n• آنا هاثاوی در 'روزهای طوفان ۲' نقش دارد\n• تام کرایس در 'روزهای طوفان ۲' نقش دارد\n• پراماون فیلم را در ژوئن ۲۰۲۸ به نمایش می‌گذارد\n\n#سینما #فیلم\n\n🔗 منبع: TheWrap\nhttps://www.thewrap.com/creative-content/movies/anne-hathaway-to-star-days-of-thunder-2-tom-cruise",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "abc7315c09bbf9a963515388",
       "story_id": "ae008ddb3a26e860",
       "source": "The Guardian",
@@ -25994,6 +25944,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "f6741ecfa538059300977c61",
+      "story_id": "120cbb9706182816",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film",
+        "Deadline"
+      ],
+      "multi_source_count": 2,
+      "url": "https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117",
+      "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+      "category": "movie_news",
+      "score": 90.81,
+      "freshness": 100.0,
+      "credibility": 96.0,
+      "audience_interest": 73.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "james bond",
+        "denis villeneuve",
+        "dune",
+        "robert pattinson on",
+        "landing james bond",
+        "role",
+        "beyond my imagination",
+        "robert pattinson",
+        "while",
+        "london",
+        "part three",
+        "villeneuve"
+      ],
+      "hook": "روبرت پتینسون، جیمز باند: فراتر از تصور",
+      "hooks": [
+        "روبرت پتینسون: نقش 007، شگفتی جدید",
+        "پتینسون در نقش جیمز باند، واکنش شگفت‌انگیز"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "روبرت پتینسون نقش جیمز باند را بر عهده گرفته است"
+      ],
+      "status": "published",
+      "telegram_message_id": 558,
+      "published_at": "2026-12-09T23:51:48.365855+00:00",
+      "text": "روبرت پتینسون، جیمز باند: فراتر از تصور\n\n🎬 روبرت پتینسون: نقش جیمز باند در فیلم دنیس وینلنف، فراتر از تصور\n\nروبرت پتینسون در حفل رونمایی لندن از فیلم «دون: بخش سوم»، که توسط دنیس وینلنف کارگردانی شده، اعلام کرد که نقش جیمز باند برای او فراتر از تصور است.\nپتینسون با اشتیاق گفت که در نقش 007، تجربه‌ای جدید و هیجان‌انگیز در انتظار اوست و هنوز درک کامل از این فرصت را ندارد.\n\n📌 نکات مهم:\n• روبرت پتینسون نقش جیمز باند را در فیلمی کارگردانی دنیس وینلنف بر عهده گرفته است\n• او در حفل رونمایی لندن از فیلم «دون: بخش سوم» حضور داشت\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26548,7 +26551,8 @@
     "6efb80afa7e93345598fd259",
     "117717efbf8af174e58a1a24",
     "0c7fad235a77bb6a33cc3edb",
-    "82185f86cfe91063545886ab"
+    "82185f86cfe91063545886ab",
+    "f6741ecfa538059300977c61"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27102,11 +27106,12 @@
     "https://deadline.com/2026/12/abigail-cowen-ryan-bown-cast-rom-com-stranded-with-you-1237244593",
     "https://deadline.com/2026/12/comparsa-executive-producers-v-soledad-obrien-rose-arce-1237244973",
     "https://variety.com/2026/film/people-news/jeremy-leven-dead-the-notebook-screenwriter-1236969685",
-    "https://www.hollywoodreporter.com/tv/tv-news/kristen-wiig-netflix-cia-comedy-cover-1236773005"
+    "https://www.hollywoodreporter.com/tv/tv-news/kristen-wiig-netflix-cia-comedy-cover-1236773005",
+    "https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 277,
+      "published": 278,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27174,7 +27179,7 @@
       "published": 38
     },
     "23": {
-      "published": 42
+      "published": 43
     },
     "3": {
       "published": 5
@@ -27238,64 +27243,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-28T02:34:34.022091+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 408,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-28T13:58:48.884455+00:00",
       "version": 2,
@@ -30253,6 +30200,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-09T23:51:48.365957+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
+          "category": "movie_news",
+          "score": 95.05,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 407,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30806,9 +30811,99 @@
     "a1594cc56b79ea06",
     "a2b592d4348e00ce",
     "328ff7531ae0f310",
-    "1154c510c4fc1276"
+    "1154c510c4fc1276",
+    "120cbb9706182816"
   ],
   "entity_memory": {
+    "denis villeneuve": {
+      "count": 5,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "dune": {
+      "count": 3,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "part three": {
+      "count": 3,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "james bond": {
+      "count": 2,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "robert pattinson": {
+      "count": 2,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "robert pattinson on": {
+      "count": 1,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "landing james bond": {
+      "count": 1,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "role": {
+      "count": 1,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "beyond my imagination": {
+      "count": 1,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "while": {
+      "count": 1,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "london": {
+      "count": 1,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "villeneuve": {
+      "count": 1,
+      "last_seen": "2026-12-09T23:51:48.365885+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "netflix": {
       "count": 6,
       "last_seen": "2026-12-09T18:45:07.141456+00:00",
@@ -32761,37 +32856,6 @@
         "movie_news"
       ]
     },
-    "denis villeneuve": {
-      "count": 4,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
-    "dune": {
-      "count": 2,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "part three": {
-      "count": 2,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "james bond": {
-      "count": 1,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "director calls robert": {
       "count": 1,
       "last_seen": "2026-12-04T05:48:43.318976+00:00",
@@ -32835,13 +32899,6 @@
       ]
     },
     "an actor": {
-      "count": 1,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "robert pattinson": {
       "count": 1,
       "last_seen": "2026-12-04T05:48:43.318976+00:00",
       "categories": [
@@ -33587,55 +33644,6 @@
       "last_seen": "2026-12-01T09:20:24.704754+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "matt smith moviegoers": {
-      "count": 1,
-      "last_seen": "2026-12-01T09:20:24.704754+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "starfighter": {
-      "count": 1,
-      "last_seen": "2026-12-01T09:20:24.704754+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "shawn levy": {
-      "count": 1,
-      "last_seen": "2026-12-01T09:20:24.704754+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "kade auberon": {
-      "count": 1,
-      "last_seen": "2026-12-01T09:20:24.704754+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "force": {
-      "count": 1,
-      "last_seen": "2026-12-01T09:20:24.704754+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "premiere red carpet": {
-      "count": 1,
-      "last_seen": "2026-12-01T07:27:20.481440+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "photos": {
-      "count": 1,
-      "last_seen": "2026-12-01T07:27:20.481440+00:00",
-      "categories": [
-        "movie_news"
       ]
     }
   },
