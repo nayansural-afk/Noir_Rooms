@@ -2,56 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "534a81e58612ef8791bbcdda",
-      "story_id": "40859b9dfba3c8ff",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film",
-        "Deadline"
-      ],
-      "multi_source_count": 2,
-      "url": "https://deadline.com/2026/08/ali-g-who-iz-i-trailer-theater-boycott-racist-caricature-1237062699",
-      "title": "‘Ali G: Who Iz I?’ Sparks Calls For Theater Boycott, Trailer Slammed Over Racist Stereotypes",
-      "category": "movie_news",
-      "score": 77.6,
-      "freshness": 82.0,
-      "credibility": 96.0,
-      "audience_interest": 60.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": false,
-      "entities": [
-        "who iz",
-        "sparks calls for",
-        "theater boycott",
-        "trailer slammed over",
-        "racist stereotypes sacha",
-        "baron cohen",
-        "following",
-        "amazon",
-        "studios"
-      ],
-      "hook": "سکانس‌های ناپسند در تریلر 'Ali G: Who Iz I?' باعث بایوک سینما شد",
-      "hooks": [
-        "تلاش ساشا بارون کوهن برای بازگرداندن علی گ، با واکنش‌های شدید مواجه شد",
-        "ایمیل‌های 40,000 نفره از NewsCord به سینماها، بایوک فیلم را تحریک می‌کند"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "سایت NewsCord ارسال بیش از 40,000 ایمیل به سینماها برای بایوک فیلم"
-      ],
-      "status": "published",
-      "telegram_message_id": 59,
-      "published_at": "2026-08-30T09:04:47.190257+00:00",
-      "text": "سکانس‌های ناپسند در تریلر 'Ali G: Who Iz I?' باعث بایوک سینما شد\n\n🎬 تریلر 'Ali G: Who Iz I?' با تصاویر نژادپرستانه، بایوک سینما را برانگیخت\n\nساشا بارون کوهن با تریلر جدید 'Ali G: Who Iz I?'، که توسط استودیوهای Amazon MGM ساخته شده، تلاش می‌کند شخصیت قدیمی علی گ را بازگرداند. اما تصاویر و دیالوگ‌های تریلر، به‌نظر می‌رسد که به‌صورت نژادپرستانه و استریوتیپیک هستند.\nدر پاسخ، سایت نظارتی NewsCord یک کمپین ایمیلی آغاز کرد که بیش از 40,000 ایمیل به سینماها ارسال شد و درخواست کرد فیلم را از نمایشگاه‌های سینمایی حذف کنند. این اقدام باعث بروز بحث‌های گسترده‌ای در میان منتقدان و مخاطبان شد.\n\n📌 نکات مهم:\n• تریلر برای ادامهٔ سریالی Amazon MGM Studios به نام 'Ali G: Who Iz I?' منتشر شد\n• تریلر حاوی تصاویر و دیالوگ‌های نژادپرستانه است\n• سایت NewsCord بیش از 40,000 ایمیل به سینماها ارسال کرد و از بایوک فیلم خواست\n• ساشا بارون کوهن تلاش می‌کند شخصیت علی گ را بازگرداند\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/08/ali-g-who-iz-i-trailer-theater-boycott-racist-caricature-1237062699",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "89c4c6411c052c9645f08a5f",
       "story_id": "0f22b10a108ff21e",
       "source": "Variety Film",
@@ -25996,6 +25946,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "f58d81c3380c54c3df84b50a",
+      "story_id": "57a9e6f5172b3bc0",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/news/robert-downey-jr-iron-man-script-yell-gwyneth-paltrow-1236970977",
+      "title": "Robert Downey Jr. Would ‘Rip’ Up ‘Iron Man’ Script Pages and Shout ‘This Is S—,’ Recalls Gwyneth Paltrow: We ‘Did a Lot of Improvising’",
+      "category": "actors_directors",
+      "score": 74.74,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 73.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": false,
+      "entities": [
+        "marvel",
+        "dc",
+        "robert downey jr",
+        "would",
+        "iron man",
+        "script pages",
+        "shout",
+        "this is",
+        "recalls gwyneth paltrow",
+        "improvising",
+        "gwyneth paltrow",
+        "goop guide"
+      ],
+      "hook": "روبرت داونی: ریزش اسکریپت آیرون مان، گفتن «این S است»",
+      "hooks": [
+        "پالتو و داونی: ریزش اسکریپت و شوط‌های غیرمنتظره",
+        "گفتن «این S است» در پادکست گوب گاید"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "روبرت داونی گفت که در طول فیلم‌سازی صفحات اسکریپت آیرون مان را ریز می‌کرد"
+      ],
+      "status": "published",
+      "telegram_message_id": 560,
+      "published_at": "2026-12-10T06:30:06.743829+00:00",
+      "text": "روبرت داونی: ریزش اسکریپت آیرون مان، گفتن «این S است»\n\n🎬 روبرت داونی: ریزش اسکریپت آیرون مان و گفتن «این S است»\n\nدر پادکست «Goop Guide»، روبرت داونی و گونیت پالتو دربارهٔ ۳۰ سال دوستی و بازی‌هایشان در فیلم‌های آیرون مان و Avengers: Doomsday صحبت کردند. داونی به یاد می‌آورد که در طول فیلم‌سازی، صفحات اسکریپت را ریز می‌کرد و با صدای بلند می‌گفت «این S است»، و آن‌ها دربارهٔ improvisation و لحظات خنده‌دار بحث کردند.\n\n📌 نکات مهم:\n• روبرت داونی گفت که در طول فیلم‌سازی صفحات اسکریپت آیرون مان را ریز می‌کرد\n• آن‌ها در پادکست Goop Guide دربارهٔ improvisation در فیلم‌های آیرون مان و Avengers: Doomsday گفت‌وگو کردند\n• آن‌ها ۳۰ سال دوستی داشتند\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/news/robert-downey-jr-iron-man-script-yell-gwyneth-paltrow-1236970977",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26552,7 +26555,8 @@
     "0c7fad235a77bb6a33cc3edb",
     "82185f86cfe91063545886ab",
     "f6741ecfa538059300977c61",
-    "0caeb5be9c3c5c99070418ba"
+    "0caeb5be9c3c5c99070418ba",
+    "f58d81c3380c54c3df84b50a"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27108,7 +27112,8 @@
     "https://variety.com/2026/film/people-news/jeremy-leven-dead-the-notebook-screenwriter-1236969685",
     "https://www.hollywoodreporter.com/tv/tv-news/kristen-wiig-netflix-cia-comedy-cover-1236773005",
     "https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117",
-    "https://deadline.com/2026/12/theydream-interview-director-william-d-caballero-1237246249"
+    "https://deadline.com/2026/12/theydream-interview-director-william-d-caballero-1237246249",
+    "https://variety.com/2026/film/news/robert-downey-jr-iron-man-script-yell-gwyneth-paltrow-1236970977"
   ],
   "category_stats": {
     "movie_news": {
@@ -27118,7 +27123,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 231,
+      "published": 232,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27201,7 +27206,7 @@
       "published": 39
     },
     "6": {
-      "published": 3
+      "published": 4
     },
     "15": {
       "published": 24
@@ -27244,64 +27249,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-28T17:20:25.079727+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 410,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-28T20:40:49.682951+00:00",
       "version": 2,
@@ -30259,6 +30206,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-10T06:30:06.743936+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 410,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30814,9 +30819,95 @@
     "328ff7531ae0f310",
     "1154c510c4fc1276",
     "120cbb9706182816",
-    "9c7391842368a427"
+    "9c7391842368a427",
+    "57a9e6f5172b3bc0"
   ],
   "entity_memory": {
+    "would": {
+      "count": 2,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "dc": {
+      "count": 2,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "marvel": {
+      "count": 1,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "robert downey jr": {
+      "count": 1,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "iron man": {
+      "count": 1,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "script pages": {
+      "count": 1,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "shout": {
+      "count": 1,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "this is": {
+      "count": 1,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "recalls gwyneth paltrow": {
+      "count": 1,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "improvising": {
+      "count": 1,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "gwyneth paltrow": {
+      "count": 1,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "goop guide": {
+      "count": 1,
+      "last_seen": "2026-12-10T06:30:06.743862+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "oscar": {
       "count": 56,
       "last_seen": "2026-12-10T03:51:31.140428+00:00",
@@ -32162,13 +32253,6 @@
         "actors_directors"
       ]
     },
-    "would": {
-      "count": 1,
-      "last_seen": "2026-12-06T17:37:41.535627+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "have": {
       "count": 1,
       "last_seen": "2026-12-06T17:37:41.535627+00:00",
@@ -32970,13 +33054,6 @@
         "actors_directors"
       ]
     },
-    "dc": {
-      "count": 1,
-      "last_seen": "2026-12-03T20:29:43.323598+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "the pitt": {
       "count": 1,
       "last_seen": "2026-12-03T20:29:43.323598+00:00",
@@ -33575,76 +33652,6 @@
       "last_seen": "2026-12-02T06:29:38.486441+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "share": {
-      "count": 1,
-      "last_seen": "2026-12-02T06:29:38.486441+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "michael caine succession": {
-      "count": 1,
-      "last_seen": "2026-12-02T06:29:38.486441+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "brian cox": {
-      "count": 1,
-      "last_seen": "2026-12-02T06:29:38.486441+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "christopher nolan": {
-      "count": 2,
-      "last_seen": "2026-12-01T23:37:09.858324+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "nolan": {
-      "count": 2,
-      "last_seen": "2026-12-01T23:37:09.858324+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "britain": {
-      "count": 1,
-      "last_seen": "2026-12-01T23:37:09.858324+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "alfie": {
-      "count": 1,
-      "last_seen": "2026-12-01T23:37:09.858324+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "latest": {
-      "count": 1,
-      "last_seen": "2026-12-01T23:37:09.858324+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "warhol": {
-      "count": 1,
-      "last_seen": "2026-12-01T23:37:09.858324+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "what jean gabin": {
-      "count": 1,
-      "last_seen": "2026-12-01T23:37:09.858324+00:00",
-      "categories": [
-        "movie_news"
       ]
     }
   },
