@@ -2,53 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "f0cb417d745b4ff23ba8a224",
-      "story_id": "d417b13b4e466f44",
-      "source": "IndieWire",
-      "sources": [
-        "IndieWire"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.indiewire.com/news/general-news/kane-parsons-alex-ullom-discuss-liminal-horror-watch-1235213008",
-      "title": "‘The World Is a Lot Right Now’: Watch Kane Parsons and ‘It Ends’ Director Alex Ullom Try to Explain the Liminal Horror Craze",
-      "category": "actors_directors",
-      "score": 56.65,
-      "freshness": 65.0,
-      "credibility": 90.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.55,
-      "is_breaking": false,
-      "entities": [
-        "the world is",
-        "lot right now",
-        "watch kane parsons",
-        "it ends",
-        "director alex ullom",
-        "explain",
-        "liminal horror craze"
-      ],
-      "hook": "دنیای امروز، ترس‌های جوانان را می‌پرسد",
-      "hooks": [
-        "کین پارسونز و الکس اولوم، راز ترس‌های جوانان را فاش می‌کنند",
-        "ترس‌های لیمینال: چرا جوانان به هارر می‌چسبند"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "جوانان به هارر لیمینال می‌چسبند تا دنیای فراواقعی را توضیح دهند."
-      ],
-      "status": "published",
-      "telegram_message_id": 61,
-      "published_at": "2026-08-30T17:03:04.803770+00:00",
-      "text": "دنیای امروز، ترس‌های جوانان را می‌پرسد\n\n🎬 کین پارسونز و الکس اولوم: چرا هارر لیمینال برای جوانان جذاب است\n\nدر این ویدئو، کین پارسونز و الکس اولوم، دو کارگردان هارر نسل Z، به بررسی دلایل علاقه‌ی جوانان به این ژانر می‌پردازند.\nآنها توضیح می‌دهند که هارر لیمینال به عنوان وسیله‌ای برای توضیح دنیای فراواقعی و پیچیده‌ی امروز، برای مخاطبان جوان جذاب است.\n\n📌 نکات مهم:\n• کین پارسونز و الکس اولوم، دو کارگردان هارر نسل Z، در ویدئو بحث می‌کنند.\n• آنها توضیح می‌دهند که هارر لیمینال به عنوان وسیله‌ای برای توضیح دنیای فراواقعی، برای جوانان جذاب است.\n\n#سینما #فیلم\n\n🔗 منبع: IndieWire\nhttps://www.indiewire.com/news/general-news/kane-parsons-alex-ullom-discuss-liminal-horror-watch-1235213008",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "55315619cdbc026c857eb3f3",
       "story_id": "16db7b17cfdc329c",
       "source": "Variety Film",
@@ -26000,6 +25953,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "623ad277d36be33671d359f7",
+      "story_id": "66be54635aa505eb",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film"
+      ],
+      "multi_source_count": 1,
+      "url": "https://deadline.com/2026/12/clarissa-directors-chuko-and-arie-esiri-sophie-okonedo-1237246661",
+      "title": "‘Clarissa’ Directors Chuko And Arie Esiri On Adapting Virginia Woolf For Nigeria To Create “African Modernistic Cinema”",
+      "category": "movie_news",
+      "score": 76.48,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.58,
+      "is_breaking": true,
+      "entities": [
+        "clarissa",
+        "directors chuko and",
+        "arie esiri on",
+        "adapting virginia woolf",
+        "for nigeria to",
+        "create",
+        "african modernistic cinema",
+        "written",
+        "nigerian",
+        "chuko esiri",
+        "arie esiri",
+        "adapted"
+      ],
+      "hook": "وولف در نایجریه: دو برادر، یک فیلم جدید",
+      "hooks": [
+        "نایجریه و وولف: ادبیات به سینمایی جدید",
+        "دو برادر، یک رویا: Clarissa در نایجریه"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "Clarissa is an adaptation of Virginia Woolf's 1925 novel by Nigerian twin brothers Chuko and Arie Esiri."
+      ],
+      "status": "published",
+      "telegram_message_id": 562,
+      "published_at": "2026-12-10T20:41:21.703931+00:00",
+      "text": "وولف در نایجریه: دو برادر، یک فیلم جدید\n\n🎬 Clarissa: دو برادر نایجریه، ادبیات وولف را به سینمایی مدرن آفریقایی تبدیل کردند\n\nنویسنده و کارگردان: برادران جُکو و آری ای‌سری، فیلم Clarissa را در نایجریه به تصویر کشیدند. این اثر، اقتباسی از رمان 1925 وولف است که در دل نایجریه جای گرفته و یکی از جواهرات کمتر شناخته‌شده سال است.\nClarissa به عنوان یک اثر ادبی-سینمایی، ساختار جملات پیچیده و نگرش بی‌تردیدی به روایت را به سبک مدرن آفریقایی منتقل کرده و به‌عنوان یک گنجینهٔ نادیده در سینمای نایجریه مطرح می‌شود.\n\n📌 نکات مهم:\n• نویسنده و کارگردان: برادران جُکو و آری ای‌سری\n• سینمایی: ادبیات وولف 1925 به نایجریه منتقل شد\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/clarissa-directors-chuko-and-arie-esiri-sophie-okonedo-1237246661",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26558,7 +26563,8 @@
     "f6741ecfa538059300977c61",
     "0caeb5be9c3c5c99070418ba",
     "f58d81c3380c54c3df84b50a",
-    "3f3bc9089690a806840894c8"
+    "3f3bc9089690a806840894c8",
+    "623ad277d36be33671d359f7"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27116,11 +27122,12 @@
     "https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117",
     "https://deadline.com/2026/12/theydream-interview-director-william-d-caballero-1237246249",
     "https://variety.com/2026/film/news/robert-downey-jr-iron-man-script-yell-gwyneth-paltrow-1236970977",
-    "https://variety.com/2026/film/news/makkal-kaavalan-star-india-censor-board-restoring-ambedkar-name-1236971080"
+    "https://variety.com/2026/film/news/makkal-kaavalan-star-india-censor-board-restoring-ambedkar-name-1236971080",
+    "https://deadline.com/2026/12/clarissa-directors-chuko-and-arie-esiri-sophie-okonedo-1237246661"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 279,
+      "published": 280,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27182,7 +27189,7 @@
       "published": 28
     },
     "20": {
-      "published": 48
+      "published": 49
     },
     "21": {
       "published": 38
@@ -27252,64 +27259,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-28T22:39:03.938628+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "XTR Joins Oscar Contender ‘Y Vân: The Lost Sounds of Saigon,’ Award-Winning Documentary About “The Quincy Jones of Saigon”",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "It’s Christopher Briney Vs. Michelle Randolph In Prime Video’s ‘Clashing Through The Snow’ Trailer Featuring Olivia Rodrigo’s Christmas Single",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-11-29T01:10:36.994379+00:00",
       "version": 2,
@@ -30267,6 +30216,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-10T20:41:21.704060+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 411,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30824,9 +30831,94 @@
     "120cbb9706182816",
     "9c7391842368a427",
     "57a9e6f5172b3bc0",
-    "6074ade08fd1397b"
+    "6074ade08fd1397b",
+    "66be54635aa505eb"
   ],
   "entity_memory": {
+    "written": {
+      "count": 2,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "clarissa": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "directors chuko and": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "arie esiri on": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "adapting virginia woolf": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "for nigeria to": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "create": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "african modernistic cinema": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "nigerian": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "chuko esiri": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "arie esiri": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "adapted": {
+      "count": 1,
+      "last_seen": "2026-12-10T20:41:21.703967+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "makkal kaavalan": {
       "count": 1,
       "last_seen": "2026-12-10T08:46:44.610143+00:00",
@@ -33296,13 +33388,6 @@
         "movie_news"
       ]
     },
-    "written": {
-      "count": 1,
-      "last_seen": "2026-12-03T15:28:20.615868+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "holmes": {
       "count": 1,
       "last_seen": "2026-12-03T15:28:20.615868+00:00",
@@ -33574,85 +33659,6 @@
       "count": 1,
       "last_seen": "2026-12-02T14:15:22.538003+00:00",
       "categories": [
-        "movie_news"
-      ]
-    },
-    "tigresa": {
-      "count": 1,
-      "last_seen": "2026-12-02T14:15:22.538003+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "biopic": {
-      "count": 1,
-      "last_seen": "2026-12-02T14:15:22.538003+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "wake": {
-      "count": 1,
-      "last_seen": "2026-12-02T14:15:22.538003+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "la gran sangre": {
-      "count": 1,
-      "last_seen": "2026-12-02T14:15:22.538003+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "box office success": {
-      "count": 1,
-      "last_seen": "2026-12-02T14:15:22.538003+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "austin powers": {
-      "count": 1,
-      "last_seen": "2026-12-02T14:15:22.538003+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "tondero": {
-      "count": 1,
-      "last_seen": "2026-12-02T14:15:22.538003+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "back": {
-      "count": 1,
-      "last_seen": "2026-12-02T14:15:22.538003+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "baby": {
-      "count": 1,
-      "last_seen": "2026-12-02T14:15:22.538003+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "that": {
-      "count": 3,
-      "last_seen": "2026-12-02T11:29:17.986020+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
-    "there": {
-      "count": 2,
-      "last_seen": "2026-12-02T11:29:17.986020+00:00",
-      "categories": [
-        "actors_directors",
         "movie_news"
       ]
     }
