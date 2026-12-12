@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "31a63869355a70c5300a7b49",
-      "story_id": "4b76dee561768e6f",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film"
-      ],
-      "multi_source_count": 1,
-      "url": "https://deadline.com/2026/08/deadlocked-movie-adds-kiki-layne-luke-hemsworth-1237063323",
-      "title": "KiKi Layne & Luke Hemsworth Join Amazon MGM Actioner ‘Deadlocked’",
-      "category": "movie_news",
-      "score": 75.53,
-      "freshness": 82.0,
-      "credibility": 96.0,
-      "audience_interest": 63.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.58,
-      "is_breaking": true,
-      "entities": [
-        "layne",
-        "luke hemsworth join",
-        "amazon",
-        "actioner",
-        "deadlocked",
-        "vought rising",
-        "luke hemsworth",
-        "westworld",
-        "studios",
-        "deadline",
-        "character",
-        "jamie foxx"
-      ],
-      "hook": "KiKi Layne و Luke Hemsworth در فیلم Deadlocked شرکت می‌کنند",
-      "hooks": [
-        "KiKi Layne و Luke Hemsworth در Deadlocked، فیلم اکشن جدید Amazon MGM",
-        "Jamie Foxx و Sasha Calle هم در Deadlocked حضور دارند"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "Deadlocked is an action film featuring KiKi Layne and Luke Hemsworth"
-      ],
-      "status": "published",
-      "telegram_message_id": 69,
-      "published_at": "2026-09-01T09:08:23.087216+00:00",
-      "text": "KiKi Layne و Luke Hemsworth در فیلم Deadlocked شرکت می‌کنند\n\n🎬 KiKi Layne و Luke Hemsworth در Deadlocked حضور پیدا می‌کنند\n\nفیلم Deadlocked، یک اکشن جدید از Amazon MGM Studios، با حضور KiKi Layne و Luke Hemsworth به صحنه می‌آید. این دو بازیگر، که در سری‌های Vought Rising و Westworld شناخته شده‌اند، در کنار Jamie Foxx و Sasha Calle نقش‌های خود را ایفا می‌کنند.\nسینمای Deadlocked، که توسط Nikhil Bhat کارگردانی می‌شود، داستان یک سرباز سابق متألم را دنبال می‌کند که در حین خدمت به عنوان هیئت‌جمهور، مجبور به مواجهه با گذشته‌اش می‌شود. جزئیات شخصیت‌ها هنوز در اسرار نگه داشته شده است.\n\n📌 نکات مهم:\n• KiKi Layne و Luke Hemsworth در فیلم Deadlocked شرکت می‌کنند\n• فیلم Deadlocked توسط Nikhil Bhat کارگردانی می‌شود\n• Deadlocked در Amazon MGM Studios تولید می‌شود\n• Jamie Foxx و Sasha Calle نیز در فیلم حضور دارند\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/08/deadlocked-movie-adds-kiki-layne-luke-hemsworth-1237063323",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "3512a27549a4b92e9e4d6a1a",
       "story_id": "f8586274b951fccd",
       "source": "Variety",
@@ -25993,6 +25941,54 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "504ec811f998d85dafd08115",
+      "story_id": "1cd652be3a53c2ca",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993",
+      "title": "‘Bad Day’ Review: Cameron Diaz Misses the Mark in a Chaotic Netflix Comedy",
+      "category": "actors_directors",
+      "score": 72.49,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": false,
+      "entities": [
+        "netflix",
+        "bad day",
+        "review",
+        "cameron diaz misses",
+        "mark",
+        "chaotic netflix comedy",
+        "almost"
+      ],
+      "hook": "کامرون دیاز در کمیک ناتمام نِت‌فلیکس، چرا شکست خورد؟",
+      "hooks": [
+        "کامرون دیاز در 'Bad Day' کمیک ناکام",
+        "فیلم 'Bad Day' نِت‌فلیکس، چرا کمیک ناکام؟"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "کامرون دیاز در 'Bad Day' به‌طور واضح در کمیک نِت‌فلیکس شکست خورد."
+      ],
+      "status": "published",
+      "telegram_message_id": 570,
+      "published_at": "2026-12-12T08:31:28.847961+00:00",
+      "text": "کامرون دیاز در کمیک ناتمام نِت‌فلیکس، چرا شکست خورد؟\n\n🎬 کامرون دیاز در کمیک نِت‌فلیکس 'Bad Day' شکست خورد\n\nفیلم 'Bad Day' یک کمیک نِت‌فلیکس است که در آن کامرون دیاز نقش اصلی را بازی می‌کند.\nبا وجود نویسنده و کارگردان برجسته، بازیگر جانشین، و بازیگرهای جانبی قوی، فیلم به دلیل عدم هماهنگی در اجرای دیاز به کمکی ناکام تبدیل شد.\n\n📌 نکات مهم:\n• فیلم 'Bad Day' یک کمیک نِت‌فلیکس است که در آن کامرون دیاز نقش اصلی را بازی می‌کند.\n• فیلم دارای نویسنده و کارگردان برجسته، بازیگر جانشین، و بازیگرهای جانبی قوی است.\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26559,7 +26555,8 @@
     "bbd378d592d5f5c4bdf36ee6",
     "892625c9d943a4162e9b1070",
     "cf566925aaf5a770d1c2295a",
-    "bc0deca0223f5cb3c7a2fa70"
+    "bc0deca0223f5cb3c7a2fa70",
+    "504ec811f998d85dafd08115"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27125,7 +27122,8 @@
     "https://www.theguardian.com/film/2026/dec/10/robert-pattinson-next-james-bond-dune-part-three",
     "https://deadline.com/lists/playing-in-movie-theaters-this-weekend-reviews",
     "https://deadline.com/gallery/the-angry-birds-movie-3-red-carpet-photos-paramount",
-    "https://www.theguardian.com/film/video/2026/dec/10/i-didnt-take-that-many-robert-pattinson-reacts-to-job-theft-memes-after-bond-reveal-video"
+    "https://www.theguardian.com/film/video/2026/dec/10/i-didnt-take-that-many-robert-pattinson-reacts-to-job-theft-memes-after-bond-reveal-video",
+    "https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993"
   ],
   "category_stats": {
     "movie_news": {
@@ -27135,7 +27133,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 234,
+      "published": 235,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27173,7 +27171,7 @@
   },
   "time_stats": {
     "8": {
-      "published": 5
+      "published": 6
     },
     "10": {
       "published": 14
@@ -27261,64 +27259,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-11-30T21:55:35.012411+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Will Yun Lee Boards John Hensley’s ‘White Lightning Lullaby’",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Britt Robertson Joins Kellan Lutz In Faith-Based Survival Thriller ‘The Rescue’ — AFM",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 410,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-01T03:25:03.954796+00:00",
       "version": 2,
@@ -30276,6 +30216,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-12T08:31:28.848051+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 406,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30841,9 +30839,60 @@
     "01c1d2a33ca07b8f",
     "ca265dece56e4834",
     "e9714106ed951647",
-    "eab65b430e92e58d"
+    "eab65b430e92e58d",
+    "1cd652be3a53c2ca"
   ],
   "entity_memory": {
+    "netflix": {
+      "count": 7,
+      "last_seen": "2026-12-12T08:31:28.847985+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "bad day": {
+      "count": 1,
+      "last_seen": "2026-12-12T08:31:28.847985+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "review": {
+      "count": 1,
+      "last_seen": "2026-12-12T08:31:28.847985+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "cameron diaz misses": {
+      "count": 1,
+      "last_seen": "2026-12-12T08:31:28.847985+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "mark": {
+      "count": 1,
+      "last_seen": "2026-12-12T08:31:28.847985+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "chaotic netflix comedy": {
+      "count": 1,
+      "last_seen": "2026-12-12T08:31:28.847985+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "almost": {
+      "count": 1,
+      "last_seen": "2026-12-12T08:31:28.847985+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "dune": {
       "count": 5,
       "last_seen": "2026-12-12T06:17:01.497848+00:00",
@@ -31699,14 +31748,6 @@
       "count": 1,
       "last_seen": "2026-12-09T23:51:48.365885+00:00",
       "categories": [
-        "movie_news"
-      ]
-    },
-    "netflix": {
-      "count": 6,
-      "last_seen": "2026-12-09T18:45:07.141456+00:00",
-      "categories": [
-        "actors_directors",
         "movie_news"
       ]
     },
@@ -33631,48 +33672,6 @@
       "last_seen": "2026-12-04T05:48:43.318976+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "an actor": {
-      "count": 1,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "the pitt": {
-      "count": 1,
-      "last_seen": "2026-12-03T20:29:43.323598+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "louis": {
-      "count": 1,
-      "last_seen": "2026-12-03T20:29:43.323598+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "among honorees the": {
-      "count": 1,
-      "last_seen": "2026-12-03T20:29:43.323598+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "american film institute": {
-      "count": 1,
-      "last_seen": "2026-12-03T20:29:43.323598+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "lucy hale": {
-      "count": 1,
-      "last_seen": "2026-12-03T18:34:27.439675+00:00",
-      "categories": [
-        "movie_news"
       ]
     }
   },
