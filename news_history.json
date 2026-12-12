@@ -2,56 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "3512a27549a4b92e9e4d6a1a",
-      "story_id": "f8586274b951fccd",
-      "source": "Variety",
-      "sources": [
-        "Variety"
-      ],
-      "multi_source_count": 1,
-      "url": "https://variety.com/2026/gaming/news/zynga-poker-ads-keegan-michael-key-righteous-gemstones-director-1236847722",
-      "title": "‘Zynga Poker’ Teams With Keegan-Michael Key, ‘Righteous Gemstones’ Director Jody Hill for New ‘Inner Winner’ Ad Spots (EXCLUSIVE)",
-      "category": "actors_directors",
-      "score": 72.62,
-      "freshness": 100.0,
-      "credibility": 93.0,
-      "audience_interest": 71.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.565,
-      "is_breaking": true,
-      "entities": [
-        "zynga poker",
-        "teams with keegan",
-        "michael key",
-        "righteous gemstones",
-        "director jody hill",
-        "inner winner",
-        "ad spots",
-        "keegan",
-        "jody hill",
-        "the righteous gemstones"
-      ],
-      "hook": "پیشنهاد جدید زینگا پوکر با کیگان-مایکل کی",
-      "hooks": [
-        "آواز درون خود را در بازی پوکر بشنوید",
-        "کیگان-مایکل کی، صدا درون شما، در زینگا پوکر"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "زینگا پوکر کمپین تبلیغاتی جدیدی با حضور کیگان-مایکل کی و کارگردانی جودی هیل راه‌اندازی کرده است."
-      ],
-      "status": "published",
-      "telegram_message_id": 70,
-      "published_at": "2026-09-01T13:05:45.982327+00:00",
-      "text": "پیشنهاد جدید زینگا پوکر با کیگان-مایکل کی\n\n🎬 زینگا پوکر با همکاری کیگان-مایکل کی و جودی هیل، تبلیغ جدید «Inner Winner» را رونمایی می‌کند\n\nزینگا پوکر، بازی موبایل رایگان پوکر، کمپین تبلیغاتی تازه‌ای را معرفی کرده است که در آن کیگان-مایکل کی نقش «Inner Winner» را ایفا می‌کند.\nاین تبلیغات توسط جودی هیل، کارگردان سریال «Righteous Gemstones»، ساخته شده و صدای مطمئن درون شما را به‌عنوان راهنمایی برای گرفتن شانس در بازی نشان می‌دهد.\n\n📌 نکات مهم:\n• زینگا پوکر\n• کیگان-مایکل کی در نقش Inner Winner\n• جودی هیل کارگردان تبلیغات\n• کمپین تبلیغاتی جدید\n\n#سینما #فیلم\n\n🔗 منبع: Variety\nhttps://variety.com/2026/gaming/news/zynga-poker-ads-keegan-michael-key-righteous-gemstones-director-1236847722",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "0af2e11ef06cedea095ac64d",
       "story_id": "4502ec0c68d1778d",
       "source": "Deadline Film",
@@ -25989,6 +25939,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "50bf20ddee9915a88a420b2d",
+      "story_id": "604b83563866f727",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film",
+        "Deadline"
+      ],
+      "multi_source_count": 2,
+      "url": "https://deadline.com/2026/12/david-harbour-kristen-bell-violent-night-2-broadway-kids-1237248756",
+      "title": "David Harbour On Reuniting With Kristen Bell In ‘Violent Night 2’ After They Were “Broadway Kids Together”",
+      "category": "actors_directors",
+      "score": 71.64,
+      "freshness": 82.0,
+      "credibility": 96.0,
+      "audience_interest": 68.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": false,
+      "entities": [
+        "david harbour on",
+        "reuniting with kristen",
+        "bell in",
+        "violent night",
+        "after they were",
+        "broadway kids together",
+        "when",
+        "claus",
+        "david harbour",
+        "golden globe",
+        "kristen bell",
+        "christmas"
+      ],
+      "hook": "دیوید هاربر و کرستین بال، دوباره در 'نائیت خشونت ۲'",
+      "hooks": [
+        "تلاقی دوباره هاربر و بال در فیلم کریسمس",
+        "نائیت خشونت ۲: بازیگری و تاریخ مشترک"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "دیوید هاربر گفت او و کرستین بال برای مدت طولانی یکدیگر را می‌شناسند"
+      ],
+      "status": "published",
+      "telegram_message_id": 571,
+      "published_at": "2026-12-12T10:28:52.921066+00:00",
+      "text": "دیوید هاربر و کرستین بال، دوباره در 'نائیت خشونت ۲'\n\n🎬 دیوید هاربر و کرستین بال، دوباره در 'نائیت خشونت ۲' به هم می‌پیوندند\n\nدیوید هاربر، بازیگر دو بار برنده جایزه گلدن گلوب، در انتخاب همسرِ کرسمسِ فیلم 'نائیت خشونت ۲' به کرستین بال، که با او سابقه‌ی مشترک دارد، روی آورد.\nاین فیلم اکشن کمدی کریسمس در ۴ دسامبر در سینماها به نمایش در می‌آید و هاربر اشاره کرد که او و بال برای مدت طولانی یکدیگر را می‌شناسند.\n\n📌 نکات مهم:\n• دیوید هاربر با کرستین بال در 'نائیت خشونت ۲' همکاری می‌کند\n• فیلم در ۴ دسامبر در سینماها عرضه می‌شود\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/david-harbour-kristen-bell-violent-night-2-broadway-kids-1237248756",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26556,7 +26559,8 @@
     "892625c9d943a4162e9b1070",
     "cf566925aaf5a770d1c2295a",
     "bc0deca0223f5cb3c7a2fa70",
-    "504ec811f998d85dafd08115"
+    "504ec811f998d85dafd08115",
+    "50bf20ddee9915a88a420b2d"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27123,7 +27127,8 @@
     "https://deadline.com/lists/playing-in-movie-theaters-this-weekend-reviews",
     "https://deadline.com/gallery/the-angry-birds-movie-3-red-carpet-photos-paramount",
     "https://www.theguardian.com/film/video/2026/dec/10/i-didnt-take-that-many-robert-pattinson-reacts-to-job-theft-memes-after-bond-reveal-video",
-    "https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993"
+    "https://variety.com/2026/film/reviews/bad-day-review-cameron-diaz-1236972993",
+    "https://deadline.com/2026/12/david-harbour-kristen-bell-violent-night-2-broadway-kids-1237248756"
   ],
   "category_stats": {
     "movie_news": {
@@ -27133,7 +27138,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 235,
+      "published": 236,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27174,7 +27179,7 @@
       "published": 6
     },
     "10": {
-      "published": 14
+      "published": 15
     },
     "11": {
       "published": 25
@@ -27259,64 +27264,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-01T03:25:03.954796+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Will Yun Lee Boards John Hensley’s ‘White Lightning Lullaby’",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Britt Robertson Joins Kellan Lutz In Faith-Based Survival Thriller ‘The Rescue’ — AFM",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-01T07:27:20.481553+00:00",
       "version": 2,
@@ -30274,6 +30221,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-12T10:28:52.921188+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 410,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30840,9 +30845,96 @@
     "ca265dece56e4834",
     "e9714106ed951647",
     "eab65b430e92e58d",
-    "1cd652be3a53c2ca"
+    "1cd652be3a53c2ca",
+    "604b83563866f727"
   ],
   "entity_memory": {
+    "violent night": {
+      "count": 3,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "christmas": {
+      "count": 3,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "david harbour on": {
+      "count": 1,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "reuniting with kristen": {
+      "count": 1,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "bell in": {
+      "count": 1,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "after they were": {
+      "count": 1,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "broadway kids together": {
+      "count": 1,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "when": {
+      "count": 1,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "claus": {
+      "count": 1,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "david harbour": {
+      "count": 1,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "golden globe": {
+      "count": 1,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "kristen bell": {
+      "count": 1,
+      "last_seen": "2026-12-12T10:28:52.921115+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "netflix": {
       "count": 7,
       "last_seen": "2026-12-12T08:31:28.847985+00:00",
@@ -33197,20 +33289,6 @@
         "actors_directors"
       ]
     },
-    "violent night": {
-      "count": 2,
-      "last_seen": "2026-12-05T17:43:02.982521+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "christmas": {
-      "count": 2,
-      "last_seen": "2026-12-05T17:43:02.982521+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "friday": {
       "count": 2,
       "last_seen": "2026-12-05T17:43:02.982521+00:00",
@@ -33602,76 +33680,6 @@
       "last_seen": "2026-12-04T17:41:30.217359+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "singaporean": {
-      "count": 1,
-      "last_seen": "2026-12-04T17:41:30.217359+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "raakh": {
-      "count": 1,
-      "last_seen": "2026-12-04T17:41:30.217359+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "ervin han": {
-      "count": 1,
-      "last_seen": "2026-12-04T17:41:30.217359+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "best feature film": {
-      "count": 1,
-      "last_seen": "2026-12-04T17:41:30.217359+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "best animation": {
-      "count": 1,
-      "last_seen": "2026-12-04T17:41:30.217359+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "director calls robert": {
-      "count": 1,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "chameleon": {
-      "count": 1,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ahead of james": {
-      "count": 1,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "bond filming": {
-      "count": 1,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "an acrobat as": {
-      "count": 1,
-      "last_seen": "2026-12-04T05:48:43.318976+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
