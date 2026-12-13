@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "ed4e8c04860c15f0d3b84729",
-      "story_id": "f7478d0117605db4",
-      "source": "Variety Film",
-      "sources": [
-        "Variety Film",
-        "Variety"
-      ],
-      "multi_source_count": 2,
-      "url": "https://variety.com/2026/film/box-office/spider-man-brand-new-day-odyssey-coyote-acme-uk-ireland-box-office-1236849104",
-      "title": "‘Spider-Man: Brand New Day’ Stays in Full Swing Atop U.K., Ireland Box Office as ‘The Odyssey’ Continues Voyage",
-      "category": "box_office",
-      "score": 73.84,
-      "freshness": 92.0,
-      "credibility": 96.0,
-      "audience_interest": 86.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": true,
-      "entities": [
-        "christopher nolan",
-        "nolan",
-        "spider-man",
-        "universal",
-        "spider",
-        "brand new day",
-        "stays",
-        "full swing atop",
-        "ireland box office",
-        "the odyssey",
-        "continues voyage sony",
-        "ireland"
-      ],
-      "hook": "اسپایدرمن برتر بازارهای بریتانیا و ایرلند",
-      "hooks": [
-        "سینمای سوپر هیرو در صدر فروش",
-        "سفر نیاکان در صدر بازار"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فروش 125.5 میلیون دلار پس از 27 روز"
-      ],
-      "status": "published",
-      "telegram_message_id": 75,
-      "published_at": "2026-09-02T13:05:45.232986+00:00",
-      "text": "اسپایدرمن برتر بازارهای بریتانیا و ایرلند\n\n🎬 اسپایدرمن: روز نو، برتر بازارهای بریتانیا و ایرلند\n\nسینمای سوپر هیرو اسپایدرمن: روز نو، در پنج هفتهٔ متوالی در صدر فروش‌های بریتانیا و ایرلند باقی مانده است. در 27 روز پس از انتشار، مجموع فروش فیلم 125.5 میلیون دلار رسید و در کنار آن، فیلم اودیسهٔ نیکولن در جای دوم باقی ماند.\n\n📌 نکات مهم:\n• اسپایدرمن: روز نو در صدر فروش‌های بریتانیا و ایرلند برای هفتهٔ پنجم\n• فروش 125.5 میلیون دلار پس از 27 روز\n• فیلمنامهٔ اودیسه در جای دوم در هفت‌امین هفته\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/box-office/spider-man-brand-new-day-odyssey-coyote-acme-uk-ireland-box-office-1236849104",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "4e78306dd8154d4c868678b0",
       "story_id": "ff24348ba6cea024",
       "source": "Deadline Film",
@@ -25987,6 +25934,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "314ceba85bc2389a487267ee",
+      "story_id": "d1b1a7a033f1b58b",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
+      "title": "The Russos are begging fans not to give away spoilers for Avengers: Doomsday. But it’s Marvel who are really to blame",
+      "category": "movie_news",
+      "score": 65.76,
+      "freshness": 65.0,
+      "credibility": 94.0,
+      "audience_interest": 65.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": false,
+      "entities": [
+        "marvel",
+        "tarantino",
+        "cannes",
+        "the russos",
+        "avengers",
+        "doomsday",
+        "imagine marvel",
+        "actually",
+        "anthony russo",
+        "fair",
+        "robert downey jr",
+        "iron man"
+      ],
+      "hook": "روسی‌ها از طرفداران می‌خواهند از اسپایلرهای اواجینس: دومسایید دوری کنند",
+      "hooks": [
+        "آیندهٔ اواجینس: دومسایید بدون اسپایلر",
+        "مارول درگیر اسپایلرهای بی‌پایان"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "دوران روسو در پیام خود از طرفداران درخواست می‌کند که اسپایلر ندهند"
+      ],
+      "status": "published",
+      "telegram_message_id": 576,
+      "published_at": "2026-12-13T08:27:12.834429+00:00",
+      "text": "روسی‌ها از طرفداران می‌خواهند از اسپایلرهای اواجینس: دومسایید دوری کنند\n\n🎬 روسی‌ها درخواست می‌کنند اسپایلرهای اواجینس: دومسایید را کنار بگذارید\n\nدوران روسو، جو و آنتونی، در یک پیام صمیمانه از طرفداران می‌خواهند که دربارهٔ فیلم اواجینس: دومسایید اسپایلر ندهند.\nاما مارول با نمایش صحنه‌های پس از پایان، هدایای تریلر و نکات کوچک، باعث می‌شود که این درخواست بی‌فایده باشد.\n\n📌 نکات مهم:\n• دوران روسو، جو و آنتونی، از طرفداران می‌خواهند اسپایلرهای اواجینس: دومسایید را ندهند\n• مارول با صحنه‌های پس از پایان، هدایای تریلر و نکات کوچک، اسپایلرهای زیادی ایجاد می‌کند\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26559,7 +26558,8 @@
     "71d3090f9a6a0ca87f1caf21",
     "517bc801fd67879938943e35",
     "9dbaaf73f8f3f5a17c16df4f",
-    "50e53292cfeab918fa53b2f6"
+    "50e53292cfeab918fa53b2f6",
+    "314ceba85bc2389a487267ee"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27131,11 +27131,12 @@
     "https://deadline.com/2026/12/al-leong-dead-1237248926",
     "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206",
     "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235",
-    "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423"
+    "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423",
+    "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 287,
+      "published": 288,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27179,7 +27180,7 @@
   },
   "time_stats": {
     "8": {
-      "published": 6
+      "published": 7
     },
     "10": {
       "published": 15
@@ -27267,64 +27268,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-02T11:29:17.986106+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "upcoming_movies",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Gkids Acquires U.S. Rights to Cartoon Saloon’s Animated Film ‘Julián,’ Directed by Louise Bagnall and Executive Produced by Zoe Saldaña (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Rick Cosnett, Richard Kind & Tammy Blanchard Join Alice Eve In Indie ‘The Long Run’",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 409,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-02T14:15:22.538091+00:00",
       "version": 2,
@@ -30282,6 +30225,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-13T08:27:12.834534+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 406,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30853,9 +30854,97 @@
     "c940d70ccf99aa2b",
     "db193bc30d817eaf",
     "2cce3e1b0ab82069",
-    "b1552d2aa5f8e32c"
+    "b1552d2aa5f8e32c",
+    "d1b1a7a033f1b58b"
   ],
   "entity_memory": {
+    "marvel": {
+      "count": 2,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "robert downey jr": {
+      "count": 2,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "iron man": {
+      "count": 2,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "avengers": {
+      "count": 2,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "doomsday": {
+      "count": 2,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "tarantino": {
+      "count": 2,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "cannes": {
+      "count": 1,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the russos": {
+      "count": 1,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "imagine marvel": {
+      "count": 1,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "actually": {
+      "count": 1,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "anthony russo": {
+      "count": 1,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "fair": {
+      "count": 1,
+      "last_seen": "2026-12-13T08:27:12.834461+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "disney": {
       "count": 1,
       "last_seen": "2026-12-13T06:41:03.861815+00:00",
@@ -31928,27 +32017,6 @@
         "actors_directors"
       ]
     },
-    "marvel": {
-      "count": 1,
-      "last_seen": "2026-12-10T06:30:06.743862+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "robert downey jr": {
-      "count": 1,
-      "last_seen": "2026-12-10T06:30:06.743862+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "iron man": {
-      "count": 1,
-      "last_seen": "2026-12-10T06:30:06.743862+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "script pages": {
       "count": 1,
       "last_seen": "2026-12-10T06:30:06.743862+00:00",
@@ -32690,20 +32758,6 @@
         "movie_news"
       ]
     },
-    "avengers": {
-      "count": 1,
-      "last_seen": "2026-12-08T05:30:00.285735+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "doomsday": {
-      "count": 1,
-      "last_seen": "2026-12-08T05:30:00.285735+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "speech was written": {
       "count": 1,
       "last_seen": "2026-12-08T05:30:00.285735+00:00",
@@ -33141,13 +33195,6 @@
       ]
     },
     "scorsese": {
-      "count": 1,
-      "last_seen": "2026-12-06T21:01:42.750211+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "tarantino": {
       "count": 1,
       "last_seen": "2026-12-06T21:01:42.750211+00:00",
       "categories": [
@@ -33650,48 +33697,6 @@
     "rehearsals for": {
       "count": 1,
       "last_seen": "2026-12-05T14:06:35.120550+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "revolution": {
-      "count": 1,
-      "last_seen": "2026-12-05T14:06:35.120550+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "claim prizes concrete": {
-      "count": 1,
-      "last_seen": "2026-12-05T14:06:35.120550+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "land": {
-      "count": 1,
-      "last_seen": "2026-12-05T14:06:35.120550+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "documentary awards friday": {
-      "count": 1,
-      "last_seen": "2026-12-05T14:06:35.120550+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "best documentary feature": {
-      "count": 1,
-      "last_seen": "2026-12-05T14:06:35.120550+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "spider-man": {
-      "count": 1,
-      "last_seen": "2026-12-05T02:22:46.185709+00:00",
       "categories": [
         "movie_news"
       ]
