@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "0126beacd3c6f5bb1278d3f8",
-      "story_id": "54139978a8bab0e8",
-      "source": "Variety Film",
-      "sources": [
-        "Variety Film",
-        "Variety"
-      ],
-      "multi_source_count": 2,
-      "url": "https://variety.com/2026/film/festivals/margot-robbie-galapagos-last-eden-trailer-venice-immersive-1236849584",
-      "title": "Margot Robbie-Narrated ‘Galapagos: The Last Eden’ Trailer Unveiled Ahead of Venice Immersive Bow (EXCLUSIVE)",
-      "category": "movie_news",
-      "score": 58.21,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 68.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": true,
-      "entities": [
-        "venice",
-        "margot robbie",
-        "narrated",
-        "galapagos",
-        "the last eden",
-        "trailer unveiled ahead",
-        "venice immersive bow",
-        "venice film festival",
-        "immersive",
-        "directed",
-        "anthony geffen",
-        "atlantic studios"
-      ],
-      "hook": "مارتو رابینز در تریلر گالاپاکوس، آخرین بهشت",
-      "hooks": [
-        "نقاب آخرین بهشت در گالاپاکوس با مارتو رابینز",
-        "تجربه غوطه‌ور در گالاپاکوس، روایت مارتو رابینز"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "ریلر گالاپاکوس: آخرین بهشت پیش از نمایش در جشنواره ونیز منتشر شد"
-      ],
-      "status": "published",
-      "telegram_message_id": 77,
-      "published_at": "2026-09-02T20:17:12.426188+00:00",
-      "text": "مارتو رابینز در تریلر گالاپاکوس، آخرین بهشت\n\n🎬 ریلر گالاپاکوس: آخرین بهشت، با روایت مارتو رابینز، در جشنواره ونیز معرفی شد\n\nریلر جدید فیلم غوطه‌ور گالاپاکوس: آخرین بهشت، که توسط مارتو رابینز روایت می‌شود، پیش از نمایش در بخش Immersive جشنواره ونیز منتشر شد.\nاین اثر، کارگردان آن آنتونی گفِن و تولیدکننده آتلانتیك استودیوز است و در انگلستان ساخته شده و به زبان انگلیسی ارائه می‌شود.\n\n📌 نکات مهم:\n• ریلر گالاپاکوس: آخرین بهشت توسط مارتو رابینز روایت شد\n• کارگردان آنتونی گفِن و تولیدکننده آتلانتیك استودیوز\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/festivals/margot-robbie-galapagos-last-eden-trailer-venice-immersive-1236849584",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "50d5f5ece4d8fac721cbfbda",
       "story_id": "5c00ead07a4a1f8c",
       "source": "The Hollywood Reporter",
@@ -25985,6 +25932,57 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "68370de0b3f22b332a42a0e6",
+      "story_id": "de3a66bace76cb5a",
+      "source": "IndieWire",
+      "sources": [
+        "IndieWire"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143",
+      "title": "Box Office: ‘The Debut’ Opens to $538,867 in Limited Release, Scoring A24’s Second Best Per-Screen Average",
+      "category": "box_office",
+      "score": 60.75,
+      "freshness": 82.0,
+      "credibility": 90.0,
+      "audience_interest": 71.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.55,
+      "is_breaking": true,
+      "entities": [
+        "a24",
+        "box office",
+        "the debut",
+        "opens",
+        "limited release",
+        "scoring",
+        "second best per",
+        "screen average jesse",
+        "eisenberg",
+        "uncut gems",
+        "marty supreme"
+      ],
+      "hook": "‘The Debut’ با بهترین میانگین در A24، در صدر فروش محدود",
+      "hooks": [
+        "جیسه ایزنبرگ در تئاتر جامعه، با فروش شگفت‌انگیز",
+        "فروش محدود ‘The Debut’، بهترین در A24"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "‘The Debut’ opened to $538,867 in limited release."
+      ],
+      "status": "published",
+      "telegram_message_id": 578,
+      "published_at": "2026-12-14T00:28:29.741606+00:00",
+      "text": "‘The Debut’ با بهترین میانگین در A24، در صدر فروش محدود\n\n🎬 ‘The Debut’ با $538,867 در محدود، بهترین میانگین A24\n\nفیلم ‘The Debut’ در نسخه محدود به مبلغ 538,867 دلار رسید و بهترین میانگین در A24 شد.\nاین اثر، که توسط جیسه ایزنبرگ به عنوان تحسین تئاتر جامعه ساخته شده، از ‘Uncut Gems’ پیشی گرفته و فقط در پشت ‘Marty Supreme’ قرار دارد.\n\n📌 نکات مهم:\n• ‘The Debut’ به 538,867 دلار رسید\n• بهترین میانگین در A24 (دومین)\n\n#سینما #فیلم\n\n🔗 منبع: IndieWire\nhttps://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26559,7 +26557,8 @@
     "9dbaaf73f8f3f5a17c16df4f",
     "50e53292cfeab918fa53b2f6",
     "314ceba85bc2389a487267ee",
-    "46484581191295541a682b75"
+    "46484581191295541a682b75",
+    "68370de0b3f22b332a42a0e6"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27133,7 +27132,8 @@
     "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235",
     "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423",
     "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
-    "https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099"
+    "https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099",
+    "https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143"
   ],
   "category_stats": {
     "movie_news": {
@@ -27161,7 +27161,7 @@
       "samples_with_metrics": 0
     },
     "box_office": {
-      "published": 15,
+      "published": 16,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27247,7 +27247,7 @@
       "published": 13
     },
     "0": {
-      "published": 19
+      "published": 20
     },
     "4": {
       "published": 4
@@ -27269,64 +27269,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-02T16:00:25.649988+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "‘Low Lies the Land,’ From Producer of Oscar-Nominated ‘The Cave,’ Sells to Several Territories (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Gkids Acquires U.S. Rights to Cartoon Saloon’s Animated Film ‘Julián,’ Directed by Louise Bagnall and Executive Produced by Zoe Saldaña (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Rick Cosnett, Richard Kind & Tammy Blanchard Join Alice Eve In Indie ‘The Long Run’",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-03T04:45:26.167467+00:00",
       "version": 2,
@@ -30284,6 +30226,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-14T00:28:29.741718+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 407,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30857,9 +30857,92 @@
     "2cce3e1b0ab82069",
     "b1552d2aa5f8e32c",
     "d1b1a7a033f1b58b",
-    "c3c0dcf6bd366972"
+    "c3c0dcf6bd366972",
+    "de3a66bace76cb5a"
   ],
   "entity_memory": {
+    "the debut": {
+      "count": 2,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "eisenberg": {
+      "count": 2,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "a24": {
+      "count": 7,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "box office": {
+      "count": 2,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "opens": {
+      "count": 1,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "limited release": {
+      "count": 1,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "scoring": {
+      "count": 1,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "second best per": {
+      "count": 1,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "screen average jesse": {
+      "count": 1,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "uncut gems": {
+      "count": 1,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "marty supreme": {
+      "count": 1,
+      "last_seen": "2026-12-14T00:28:29.741639+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
     "december": {
       "count": 2,
       "last_seen": "2026-12-13T19:47:49.109686+00:00",
@@ -31626,13 +31709,6 @@
         "movie_news"
       ]
     },
-    "the debut": {
-      "count": 1,
-      "last_seen": "2026-12-11T21:48:55.592176+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "more this": {
       "count": 1,
       "last_seen": "2026-12-11T21:48:55.592176+00:00",
@@ -31655,13 +31731,6 @@
       ]
     },
     "jessie eisenberg": {
-      "count": 1,
-      "last_seen": "2026-12-11T21:48:55.592176+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "eisenberg": {
       "count": 1,
       "last_seen": "2026-12-11T21:48:55.592176+00:00",
       "categories": [
@@ -32256,14 +32325,6 @@
       "last_seen": "2026-12-09T23:51:48.365885+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "a24": {
-      "count": 6,
-      "last_seen": "2026-12-09T18:45:07.141456+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
       ]
     },
     "widow": {
@@ -33644,63 +33705,6 @@
       "last_seen": "2026-12-05T21:03:30.042088+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "marlyne": {
-      "count": 1,
-      "last_seen": "2026-12-05T21:03:30.042088+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "star marlyne barrett": {
-      "count": 1,
-      "last_seen": "2026-12-05T21:03:30.042088+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "friday": {
-      "count": 2,
-      "last_seen": "2026-12-05T17:43:02.982521+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
-    "box office": {
-      "count": 1,
-      "last_seen": "2026-12-05T17:43:02.982521+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "hunger games": {
-      "count": 1,
-      "last_seen": "2026-12-05T17:43:02.982521+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "sunrise": {
-      "count": 1,
-      "last_seen": "2026-12-05T17:43:02.982521+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "reaping": {
-      "count": 1,
-      "last_seen": "2026-12-05T17:43:02.982521+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "remains no": {
-      "count": 1,
-      "last_seen": "2026-12-05T17:43:02.982521+00:00",
-      "categories": [
-        "movie_news"
       ]
     }
   },
