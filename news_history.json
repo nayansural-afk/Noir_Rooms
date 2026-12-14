@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "5e93a6e7b0492f39e575ed99",
-      "story_id": "d6e696d75105e7e6",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film",
-        "Deadline"
-      ],
-      "multi_source_count": 2,
-      "url": "https://deadline.com/2026/09/zero-intention-of-living-quietly-exclusive-clip-telluride-1237066492",
-      "title": "Telluride First Look: In Documentary ‘Zero Intention Of Living Quietly,’ Actor Adam Pearson Claims His Space",
-      "category": "actors_directors",
-      "score": 81.28,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 71.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": true,
-      "entities": [
-        "telluride first look",
-        "in documentary",
-        "zero intention of",
-        "living quietly",
-        "actor adam pearson",
-        "claims his space",
-        "british",
-        "adam pearson",
-        "telluride film festival",
-        "edward lovelace",
-        "antiheroine",
-        "name me lawand"
-      ],
-      "hook": "دستاوردی بی‌سکوت در تیلوراید",
-      "hooks": [
-        "آدم پیرسون در مستند بی‌نظیر خود",
-        "فیلمی که در تیلوراید رونمایی می‌شود"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "آدم پیرسون ادعا می‌کند که فضای خود را در مستند نشان می‌دهد"
-      ],
-      "status": "published",
-      "telegram_message_id": 81,
-      "published_at": "2026-09-03T17:05:06.406948+00:00",
-      "text": "دستاوردی بی‌سکوت در تیلوراید\n\n🎬 مستند 'عدم قصد زندگی آرام' با آدم پیرسون در تیلوراید رونمایی می‌شود\n\nدر مستند تازه معرفی شده، بازیگر بریتانیایی آدم پیرسون به صراحت می‌گوید که هیچ قصدی برای زندگی آرام ندارد. عنوان فیلم، 'عدم قصد زندگی آرام'، همان پیام بی‌تردیدی اوست.\n\nدر هفته‌ی آینده در تیلوراید، در دل کوهستان، فیلم توسط ادورڈ لوفلنس، کارگردان سابق 'آنتی هیرون' و 'نام من قانون'، رونمایی می‌شود.\n\n📌 نکات مهم:\n• آدم پیرسون بازیگر بریتانیایی است\n• مستند 'عدم قصد زندگی آرام' درباره اوست\n• کارگردان ادورڈ لوفلنس است\n• فیلم در تیلوراید رونمایی می‌شود\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/09/zero-intention-of-living-quietly-exclusive-clip-telluride-1237066492",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "ba0e76a90a48144e430c4e42",
       "story_id": "37088d86ec308156",
       "source": "Deadline Film",
@@ -25970,6 +25917,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "dc0e8ee5544c46d5b9fe7179",
+      "story_id": "3c471ab750132ce7",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film"
+      ],
+      "multi_source_count": 1,
+      "url": "https://deadline.com/2026/12/artists-equity-partnership-cine-vaquero-films-1237249821",
+      "title": "Artists Equity Partners With Luis Gerardo And Gerardo Gatica’s Cine Vaquero To Develop Two Original Films",
+      "category": "movie_news",
+      "score": 77.73,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.58,
+      "is_breaking": true,
+      "entities": [
+        "artists equity partners",
+        "with luis gerardo",
+        "and gerardo gatica",
+        "cine vaquero to",
+        "develop two original",
+        "films",
+        "ben affleck",
+        "matt damon",
+        "artists equity",
+        "cine vaquero",
+        "mexican",
+        "luis gerardo"
+      ],
+      "hook": "همکاری هنرمندان: استودیو مستقل با شرکت سینمایی مکزیکی",
+      "hooks": [
+        "استودیو مستقل با شرکت سینمایی مکزیکی همکاری می‌کند",
+        "دوتا فیلم جدید در راه است"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "Artists Equity با Cine Vaquero همکاری می‌کند"
+      ],
+      "status": "published",
+      "telegram_message_id": 582,
+      "published_at": "2026-12-14T22:10:35.079968+00:00",
+      "text": "همکاری هنرمندان: استودیو مستقل با شرکت سینمایی مکزیکی\n\n🎬 استودیو Artists Equity با Cine Vaquero برای تولید دو فیلم اصلی همکاری می‌کند\n\nاستودیو مستقل بنیان‌گذاری‌شده توسط بن آفلک و مت دامون، Artists Equity، با شرکت سینمایی Cine Vaquero که توسط لوئیس گاردو ماندز و گاردو گاتیکا هدایت می‌شود، به منظور توسعه دو فیلم اصلی همکاری کرده است. یکی از این پروژه‌ها، فیلمی بدون عنوان است که توسط گاز آلازراکی نوشته و کارگردانی می‌شود.\n\nاین همکاری نشان‌دهنده تلاش برای گسترش تنوع در تولیدات سینمایی و ایجاد فرصت‌های جدید برای کارگردانان و نویسندگان است.\n\n📌 نکات مهم:\n• Artists Equity با Cine Vaquero همکاری می‌کند\n• گاز آلازراکی برای یک پروژه بدون عنوان نقش نویسنده و کارگردان را بر عهده دارد\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/artists-equity-partnership-cine-vaquero-films-1237249821",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26548,7 +26547,8 @@
     "68370de0b3f22b332a42a0e6",
     "e1017d27cd2956e1b0b852e6",
     "8ebbfc28b0f05c822ac96e0a",
-    "832351a4db18a68b92735ea6"
+    "832351a4db18a68b92735ea6",
+    "dc0e8ee5544c46d5b9fe7179"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27126,11 +27126,12 @@
     "https://www.indiewire.com/news/box-office/the-debut-limited-release-a24-second-best-per-screen-average-1235236143",
     "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531",
     "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o",
-    "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films"
+    "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
+    "https://deadline.com/2026/12/artists-equity-partnership-cine-vaquero-films-1237249821"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 288,
+      "published": 289,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27210,7 +27211,7 @@
       "published": 27
     },
     "22": {
-      "published": 35
+      "published": 36
     },
     "7": {
       "published": 3
@@ -27262,64 +27263,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-03T18:34:27.439744+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Rick Cosnett, Richard Kind & Tammy Blanchard Join Alice Eve In Indie ‘The Long Run’",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Kai Cech to Voice Lead in Himalayan Animated Feature ‘Lost in Mandala’ (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Margot Robbie & Kristoffer Borgli Team On ‘The Week Of Pain’ From A24 And Square Peg",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-03T20:29:43.323669+00:00",
       "version": 2,
@@ -30277,6 +30220,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-14T22:10:35.080063+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 412,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30854,9 +30855,94 @@
     "de3a66bace76cb5a",
     "274d1a5db9b47d70",
     "f718ecb9637150a6",
-    "b0b13654433a8d69"
+    "b0b13654433a8d69",
+    "3c471ab750132ce7"
   ],
   "entity_memory": {
+    "artists equity partners": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "with luis gerardo": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "and gerardo gatica": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "cine vaquero to": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "develop two original": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "films": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "ben affleck": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "matt damon": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "artists equity": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "cine vaquero": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "mexican": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "luis gerardo": {
+      "count": 1,
+      "last_seen": "2026-12-14T22:10:35.079994+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "lethal weapon": {
       "count": 3,
       "last_seen": "2026-12-14T08:57:16.186530+00:00",
@@ -33616,91 +33702,6 @@
       "last_seen": "2026-12-06T14:15:43.689916+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "prime video": {
-      "count": 2,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "movie_news",
-        "trailers_first_look"
-      ]
-    },
-    "road house": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "gets release date": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "ahead of teaser": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "plus first look": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "at jake gyllenhaal": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "bloody": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "shirtless return": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "brazil jake gyllenhaal": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "elwood dalton": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "on saturday": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "brazil": {
-      "count": 1,
-      "last_seen": "2026-12-06T01:35:15.463324+00:00",
-      "categories": [
-        "trailers_first_look"
       ]
     }
   },
