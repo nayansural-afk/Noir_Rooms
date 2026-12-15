@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "92dd8fe8ac7dcd02ceb3a548",
-      "story_id": "a63c4cb81d4dad18",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film",
-        "Deadline"
-      ],
-      "multi_source_count": 2,
-      "url": "https://deadline.com/2026/09/nicole-kidman-wanted-star-dune-film-1237067699",
-      "title": "Nicole Kidman Wanted To Star In A ‘Dune’ Film But Denis Villeneuve “Never Asks” To Work Together: “I’m Obsessed”",
-      "category": "actors_directors",
-      "score": 81.94,
-      "freshness": 92.0,
-      "credibility": 96.0,
-      "audience_interest": 81.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": true,
-      "entities": [
-        "denis villeneuve",
-        "dune",
-        "oscar",
-        "nicole kidman wanted",
-        "to star in",
-        "film but denis",
-        "villeneuve",
-        "never asks",
-        "to work together",
-        "obsessed",
-        "although nicole kidman",
-        "the oscar"
-      ],
-      "hook": "نیکول کِدمان: آرزو داشت در دُن ایفای نقش کند، ولی ویلنویو درخواست نکرد.",
-      "hooks": [
-        "ویلنویو هیچ‌وقت از نیکول کِدمان درخواست نکرد، او فقط می‌خواست تماشا کند.",
-        "نیکول کِدمان در دُن نقش نداشت؛ او فقط می‌خواست فیلم را ببیند."
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "نیکول کِدمان اظهار ناراحتی کرد که ویلنویو هرگز او را برای نقش در دُن دعوت نکرد"
-      ],
-      "status": "published",
-      "telegram_message_id": 83,
-      "published_at": "2026-09-04T05:13:51.921670+00:00",
-      "text": "نیکول کِدمان: آرزو داشت در دُن ایفای نقش کند، ولی ویلنویو درخواست نکرد.\n\n🎬 نیکول کِدمان: چرا در دُن نقش نداشت و فقط می‌خواست تماشا کند\n\nنیکول کِدمان، برنده جایزه اسکار، اعلام کرد که آرزو داشت در سه‌تایی دُن بازی کند، اما هیچ‌وقت از او درخواست نکرد.\nاو گفت که به جای بازی، فقط می‌خواهد فیلم را تماشا کند و از این فرصت غیبتش ناراضی است.\n\n📌 نکات مهم:\n• نیکول کِدمان می‌خواست در دُن بازی کند\n• ویلنویو هیچ‌وقت او را دعوت نکرد\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/09/nicole-kidman-wanted-star-dune-film-1237067699",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "26576c88b6fd6c7289612c36",
       "story_id": "04baf3411cb172cb",
       "source": "Variety Film",
@@ -25968,6 +25915,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "0bbc3fffb6d3a52d1550bda6",
+      "story_id": "056c3f1d8faaaf56",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956",
+      "title": "‘The Hunger Games: Sunrise on the Reaping’ Leads U.K., Ireland Box Office as ‘Avengers: Doomsday’ and ‘Dune: Part Three’ Loom",
+      "category": "box_office",
+      "score": 72.84,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 81.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "paramount",
+        "dune",
+        "the hunger games",
+        "sunrise",
+        "reaping",
+        "leads",
+        "ireland box office",
+        "avengers",
+        "doomsday",
+        "part three",
+        "loom lionsgate",
+        "ireland"
+      ],
+      "hook": "سینمای 'The Hunger Games' در صدر بکس آفیس بریتانیا و ایرلند",
+      "hooks": [
+        "سینمای 'The Hunger Games' برتری خود را در هفته چهارم حفظ کرد",
+        "فلم 'The Hunger Games' با 1.5 میلیون پوند، صدر بکس آفیس"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "فلم 'The Hunger Games: Sunrise on the Reaping' در صدر بکس آفیس بریتانیا و ایرلند برای هفته چهارم چهارمین باقی ماند"
+      ],
+      "status": "published",
+      "telegram_message_id": 584,
+      "published_at": "2026-12-15T10:28:00.627707+00:00",
+      "text": "سینمای 'The Hunger Games' در صدر بکس آفیس بریتانیا و ایرلند\n\n🎬 سینمای 'The Hunger Games: Sunrise on the Reaping' در صدر بکس آفیس بریتانیا و ایرلند\n\nفلم پیش‌سری دیکتاتوری 'The Hunger Games: Sunrise on the Reaping' در هفته چهارم چهارمین، در صدر بکس آفیس بریتانیا و ایرلند باقی ماند و 1.5 میلیون پوند اضافه کرد. جمع کل فروش این فیلم 28.6 میلیون پوند (36.7 میلیون دلار) شد و در حالی که فیلم‌های 'Avengers: Doomsday' و 'Dune: Part Three' در انتظار حضور در صحنه هستند، فیلم 'Ebenezer' از Paramount به جایگاه دوم رسید.\n\n📌 نکات مهم:\n• فلم 'The Hunger Games: Sunrise on the Reaping' در صدر بکس آفیس بریتانیا و ایرلند برای هفته چهارم چهارمین باقی ماند\n• افزایش 1.5 میلیون پوند و جمع کل 28.6 میلیون پوند\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26548,7 +26548,8 @@
     "8ebbfc28b0f05c822ac96e0a",
     "832351a4db18a68b92735ea6",
     "dc0e8ee5544c46d5b9fe7179",
-    "38d6e4fd579ccd749ca3faaa"
+    "38d6e4fd579ccd749ca3faaa",
+    "0bbc3fffb6d3a52d1550bda6"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27128,7 +27129,8 @@
     "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o",
     "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
     "https://deadline.com/2026/12/artists-equity-partnership-cine-vaquero-films-1237249821",
-    "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213"
+    "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213",
+    "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956"
   ],
   "category_stats": {
     "movie_news": {
@@ -27156,7 +27158,7 @@
       "samples_with_metrics": 0
     },
     "box_office": {
-      "published": 16,
+      "published": 17,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27179,7 +27181,7 @@
       "published": 8
     },
     "10": {
-      "published": 15
+      "published": 16
     },
     "11": {
       "published": 25
@@ -27264,64 +27266,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-04T05:48:43.319055+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Kai Cech to Voice Lead in Himalayan Animated Feature ‘Lost in Mandala’ (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Margot Robbie & Kristoffer Borgli Team On ‘The Week Of Pain’ From A24 And Square Peg",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 409,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-04T17:41:30.217450+00:00",
       "version": 2,
@@ -30279,6 +30223,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-15T10:28:00.627816+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 407,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30858,9 +30860,101 @@
     "f718ecb9637150a6",
     "b0b13654433a8d69",
     "3c471ab750132ce7",
-    "e2a94cb7d8af2e20"
+    "e2a94cb7d8af2e20",
+    "056c3f1d8faaaf56"
   ],
   "entity_memory": {
+    "avengers": {
+      "count": 3,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "doomsday": {
+      "count": 3,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "dune": {
+      "count": 6,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "part three": {
+      "count": 6,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "paramount": {
+      "count": 2,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "the hunger games": {
+      "count": 1,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "sunrise": {
+      "count": 1,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "reaping": {
+      "count": 1,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "leads": {
+      "count": 1,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "ireland box office": {
+      "count": 1,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "loom lionsgate": {
+      "count": 1,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "ireland": {
+      "count": 1,
+      "last_seen": "2026-12-15T10:28:00.627741+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
     "variety": {
       "count": 3,
       "last_seen": "2026-12-15T06:03:50.536326+00:00",
@@ -31391,20 +31485,6 @@
         "movie_news"
       ]
     },
-    "avengers": {
-      "count": 2,
-      "last_seen": "2026-12-13T08:27:12.834461+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "doomsday": {
-      "count": 2,
-      "last_seen": "2026-12-13T08:27:12.834461+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "tarantino": {
       "count": 2,
       "last_seen": "2026-12-13T08:27:12.834461+00:00",
@@ -31783,22 +31863,6 @@
         "actors_directors"
       ]
     },
-    "dune": {
-      "count": 5,
-      "last_seen": "2026-12-12T06:17:01.497848+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "part three": {
-      "count": 5,
-      "last_seen": "2026-12-12T06:17:01.497848+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
     "pattinson": {
       "count": 3,
       "last_seen": "2026-12-12T06:17:01.497848+00:00",
@@ -31842,13 +31906,6 @@
       "last_seen": "2026-12-12T06:17:01.497848+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "paramount": {
-      "count": 1,
-      "last_seen": "2026-12-12T02:06:32.846054+00:00",
-      "categories": [
-        "movie_news"
       ]
     },
     "the angry birds": {
@@ -33653,55 +33710,6 @@
     "luther": {
       "count": 1,
       "last_seen": "2026-12-06T17:37:41.535627+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "eve elba": {
-      "count": 1,
-      "last_seen": "2026-12-06T17:37:41.535627+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "have": {
-      "count": 1,
-      "last_seen": "2026-12-06T17:37:41.535627+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "fifteen": {
-      "count": 1,
-      "last_seen": "2026-12-06T17:37:41.535627+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "elba": {
-      "count": 1,
-      "last_seen": "2026-12-06T17:37:41.535627+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "rocky": {
-      "count": 1,
-      "last_seen": "2026-12-06T14:15:43.689916+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "sylvester stallone meets": {
-      "count": 1,
-      "last_seen": "2026-12-06T14:15:43.689916+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "anthony ippolito": {
-      "count": 1,
-      "last_seen": "2026-12-06T14:15:43.689916+00:00",
       "categories": [
         "actors_directors"
       ]
