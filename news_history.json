@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "f703adacbb322c68999fec33",
-      "story_id": "7c4bc26ffa0ce78a",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film"
-      ],
-      "multi_source_count": 1,
-      "url": "https://deadline.com/gallery/primetime-venice-film-festival-red-carpet-photos-robert-pattinson-merritt-wever-phoebe-bridgers-more",
-      "title": "‘Primetime’ Venice Film Festival Red Carpet Photos: Robert Pattinson, Merritt Wever, Phoebe Bridgers & More",
-      "category": "movie_news",
-      "score": 50.86,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.58,
-      "is_breaking": true,
-      "entities": [
-        "venice",
-        "primetime",
-        "venice film festival",
-        "red carpet photos",
-        "robert pattinson",
-        "merritt wever",
-        "phoebe bridgers",
-        "more the venice",
-        "film festival",
-        "lance oppenheim",
-        "skyler gisondo",
-        "attending"
-      ],
-      "hook": "رابرٹ پتینسون در جشنواره ونیز، Primetime را رونمایی می‌کند",
-      "hooks": [
-        "Primetime در ونیز، ستارگان در کمر بند",
-        "فیلم جدید رابرٹ پتینسون در جشنواره ونیز"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فیلم Primetime در جشنواره ونیز رونمایی شد"
-      ],
-      "status": "published",
-      "telegram_message_id": 91,
-      "published_at": "2026-09-05T17:04:57.438339+00:00",
-      "text": "رابرٹ پتینسون در جشنواره ونیز، Primetime را رونمایی می‌کند\n\n🎬 Primetime در جشنواره ونیز رونمایی شد: رابرٹ پتینسون، مریت ویور، فیو بریکرز در صحنه\n\nفیلم Primetime، کارگردان Lance Oppenheim، در جشنواره ونیز به نمایش گذاشته شد. رابرٹ پتینسون، مریت ویور، اسکایلر گیسوندو و فیو بریکرز در نقش‌های اصلی حضور داشتند.\n\nحضور اعضای تیم فیلم، از جمله آلی وینتر، آری آستر، بوکیم وودبین و سوکی واترهاوس، در مراسم رونمایی حضور یافتند.\n\n📌 نکات مهم:\n• فیلم Primetime در جشنواره ونیز رونمایی شد\n• رابرٹ پتینسون، مریت ویور، اسکایلر گیسوندو، فیو بریکرز در نقش اصلی\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/gallery/primetime-venice-film-festival-red-carpet-photos-robert-pattinson-merritt-wever-phoebe-bridgers-more",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "1f06314be5b496e6957d6a40",
       "story_id": "45450923f1f695fb",
       "source": "The Hollywood Reporter",
@@ -25964,6 +25912,55 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "69b0be2880d7ee55365278a0",
+      "story_id": "fa263cdf7c0412ed",
+      "source": "TheWrap",
+      "sources": [
+        "TheWrap"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.thewrap.com/creative-content/movies/dunesday-box-office-preview-analysis",
+      "title": "‘Dunesday’ Has Arrived, and Every Box Office Record Could Be Shattered",
+      "category": "box_office",
+      "score": 26.48,
+      "freshness": 100.0,
+      "credibility": 84.0,
+      "audience_interest": 81.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.52,
+      "is_breaking": true,
+      "entities": [
+        "dune",
+        "dunesday",
+        "has arrived",
+        "every box office",
+        "record could be",
+        "shattered",
+        "avengers",
+        "doomsday",
+        "part three"
+      ],
+      "hook": "دنیسدی: دوامسید و دنی: بخش سوم، رکوردهای بکس آفیس را می‌شکنند",
+      "hooks": [
+        "دنیسدی: دوامسید و دنی: بخش سوم، در انتظار رکوردهای جدید",
+        "دنیسدی: دوامسید، دنی: بخش سوم، هفته‌ی بزرگ‌ترین بازاریابی سینما"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "دوانسید با کمک دنی: بخش سوم، می‌تواند بزرگ‌ترین هفته‌ی بکس آفیس را رقم بزند"
+      ],
+      "status": "published",
+      "telegram_message_id": 592,
+      "published_at": "2026-12-16T15:52:30.741965+00:00",
+      "text": "دنیسدی: دوامسید و دنی: بخش سوم، رکوردهای بکس آفیس را می‌شکنند\n\n🎬 دنیسدی: دوامسید و دنی: بخش سوم، آماده‌شدن برای شکستن رکوردهای بکس آفیس\n\nدنیسدی، ترکیبی از دوامسید و دنی: بخش سوم، به‌عنوان یک هفته‌ی بزرگ در تاریخ سینما معرفی می‌شود.\nبا حضور دوامسید و پشتیبانی از دنی: بخش سوم، انتظار می‌رود رکوردهای بکس آفیس شکسته شود.\n\n📌 نکات مهم:\n• دوانسید در کنار دنی: بخش سوم، احتمالاً بزرگ‌ترین هفته‌ی بکس آفیس را رقم می‌زند\n• دنیسدی به‌عنوان ترکیب دوامسید و دنی: بخش سوم، در انتظار شکستن رکوردهای بکس آفیس است\n\n#سینما #فیلم\n\n🔗 منبع: TheWrap\nhttps://www.thewrap.com/creative-content/movies/dunesday-box-office-preview-analysis",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26552,7 +26549,8 @@
     "5bf45b5307c5ccc9886b90f0",
     "9ccaf593b2e87d4aeaf7780e",
     "952170b4a3515bc584d893c3",
-    "e1f7cde11e2fe063a7eee8ac"
+    "e1f7cde11e2fe063a7eee8ac",
+    "69b0be2880d7ee55365278a0"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27140,7 +27138,8 @@
     "https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o",
     "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
     "https://deadline.com/2026/12/oscars-shortlist-filipinana-agapito-philippines-1237251838",
-    "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries"
+    "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+    "https://www.thewrap.com/creative-content/movies/dunesday-box-office-preview-analysis"
   ],
   "category_stats": {
     "movie_news": {
@@ -27168,7 +27167,7 @@
       "samples_with_metrics": 0
     },
     "box_office": {
-      "published": 17,
+      "published": 18,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27236,7 +27235,7 @@
       "published": 10
     },
     "15": {
-      "published": 24
+      "published": 25
     },
     "1": {
       "published": 12
@@ -27276,64 +27275,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-05T22:53:46.342657+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-06T01:35:15.463398+00:00",
       "version": 2,
@@ -30291,6 +30232,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-16T15:52:30.742080+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 405,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30878,9 +30877,79 @@
     "82050648439232cf",
     "8b34b1553fdb5605",
     "7486969a6348217c",
-    "efa144954775ac06"
+    "efa144954775ac06",
+    "fa263cdf7c0412ed"
   ],
   "entity_memory": {
+    "avengers": {
+      "count": 4,
+      "last_seen": "2026-12-16T15:52:30.741996+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "doomsday": {
+      "count": 4,
+      "last_seen": "2026-12-16T15:52:30.741996+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "dune": {
+      "count": 7,
+      "last_seen": "2026-12-16T15:52:30.741996+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "part three": {
+      "count": 7,
+      "last_seen": "2026-12-16T15:52:30.741996+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "dunesday": {
+      "count": 1,
+      "last_seen": "2026-12-16T15:52:30.741996+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "has arrived": {
+      "count": 1,
+      "last_seen": "2026-12-16T15:52:30.741996+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "every box office": {
+      "count": 1,
+      "last_seen": "2026-12-16T15:52:30.741996+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "record could be": {
+      "count": 1,
+      "last_seen": "2026-12-16T15:52:30.741996+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "shattered": {
+      "count": 1,
+      "last_seen": "2026-12-16T15:52:30.741996+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
     "netflix": {
       "count": 9,
       "last_seen": "2026-12-16T09:10:07.133963+00:00",
@@ -31379,40 +31448,6 @@
       "last_seen": "2026-12-15T13:06:43.619640+00:00",
       "categories": [
         "trailers_first_look"
-      ]
-    },
-    "avengers": {
-      "count": 3,
-      "last_seen": "2026-12-15T10:28:00.627741+00:00",
-      "categories": [
-        "movie_news",
-        "box_office"
-      ]
-    },
-    "doomsday": {
-      "count": 3,
-      "last_seen": "2026-12-15T10:28:00.627741+00:00",
-      "categories": [
-        "movie_news",
-        "box_office"
-      ]
-    },
-    "dune": {
-      "count": 6,
-      "last_seen": "2026-12-15T10:28:00.627741+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors",
-        "box_office"
-      ]
-    },
-    "part three": {
-      "count": 6,
-      "last_seen": "2026-12-15T10:28:00.627741+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors",
-        "box_office"
       ]
     },
     "paramount": {
@@ -33690,41 +33725,6 @@
       ]
     },
     "it was quite": {
-      "count": 1,
-      "last_seen": "2026-12-08T05:30:00.285735+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "pivotal": {
-      "count": 1,
-      "last_seen": "2026-12-08T05:30:00.285735+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "my arc": {
-      "count": 1,
-      "last_seen": "2026-12-08T05:30:00.285735+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "chris hemsworth": {
-      "count": 1,
-      "last_seen": "2026-12-08T05:30:00.285735+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "chris hemsworth teases": {
-      "count": 1,
-      "last_seen": "2026-12-08T05:30:00.285735+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "speech in": {
       "count": 1,
       "last_seen": "2026-12-08T05:30:00.285735+00:00",
       "categories": [
