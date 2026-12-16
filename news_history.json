@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "dae617b52dd02dc86f6d2baf",
-      "story_id": "233fa81d47133cd7",
-      "source": "Deadline",
-      "sources": [
-        "Deadline"
-      ],
-      "multi_source_count": 1,
-      "url": "https://deadline.com/2026/09/richard-o-sullivan-dead-british-sitcom-star-was-82-1237068120",
-      "title": "Richard O’Sullivan Dies: British Sitcom Star Known For ‘Man About House’ & ‘Robin’s Nest’ Was 82",
-      "category": "actors_directors",
-      "score": 71.5,
-      "freshness": 100.0,
-      "credibility": 93.0,
-      "audience_interest": 66.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.565,
-      "is_breaking": true,
-      "entities": [
-        "richard",
-        "sullivan dies",
-        "british sitcom star",
-        "known for",
-        "man about house",
-        "robin",
-        "nest",
-        "sullivan",
-        "british",
-        "brinsworth house",
-        "royal variety charity",
-        "twickenham"
-      ],
-      "hook": "سکوتی در سینمای بریتانیا: ریچارد اوسلون درگذشت",
-      "hooks": [
-        "ریچارد اوسلون، ستاره کمدی بریتانیایی، درگذشت",
-        "دوران آخر زندگی ریچارد اوسلون، ستاره 'Man About House'"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "ریچارد اوسلون درگذشت و سن او 82 سال بود",
-        "او در سریال‌های 'Man About House' و 'Robin's Nest' نقش داشت"
-      ],
-      "status": "published",
-      "telegram_message_id": 86,
-      "published_at": "2026-09-04T17:05:22.995210+00:00",
-      "text": "سکوتی در سینمای بریتانیا: ریچارد اوسلون درگذشت\n\n🎬 ریچارد اوسلون، ستاره کمدی بریتانیایی، درگذشت؛ 82 ساله\n\nریچارد اوسلون، بازیگر مشهور سریال‌های کمدی بریتانیا، در سن 82 سالگی در خانه مراقبت برینسورث در تویکنغهام، لندن، درگذشت. او به خاطر لبخند چالش‌برانگیز و نقش‌های برجسته‌اش در سریال‌های 'Man About House' و 'Robin's Nest' شناخته می‌شد.\n\nدوران زندگی او در دنیای کمدی بریتانیایی، به‌عنوان یکی از چهره‌های شناخته‌شده در دهه 1970، هنوز در خاطره‌های مخاطبان باقی مانده است.\n\n📌 نکات مهم:\n• ریچارد اوسلون در سن 82 سالگی در خانه مراقبت برینسورث درگذشت\n• او به خاطر سریال‌های 'Man About House' و 'Robin's Nest' شناخته شد\n\n#سینما #فیلم\n\n🔗 منبع: Deadline\nhttps://deadline.com/2026/09/richard-o-sullivan-dead-british-sitcom-star-was-82-1237068120",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "e6296465f3d969f587bf7fb8",
       "story_id": "ee34523d4fcbc5c7",
       "source": "The Guardian",
@@ -25968,6 +25915,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "49970b04d7d136e482257e39",
+      "story_id": "8f7fe69fce2ee387",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film",
+        "Deadline"
+      ],
+      "multi_source_count": 2,
+      "url": "https://deadline.com/2026/12/sam-brown-dustin-thomason-curiosity-media-lionsgate-1237250817",
+      "title": "Veteran Studio Execs Sam Brown And Dustin Thomason Launch New Banner Curiosity Media; Sign First Look Film Deal With Lionsgate",
+      "category": "movie_news",
+      "score": 86.55,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "veteran studio execs",
+        "sam brown and",
+        "dustin thomason launch",
+        "new banner curiosity",
+        "media",
+        "sign first look",
+        "film deal with",
+        "lionsgate",
+        "sam brown",
+        "new line cinema",
+        "president",
+        "dustin thomason"
+      ],
+      "hook": "دو ستاد سینما، یک استارتاپ جدید",
+      "hooks": [
+        "سازمان جدید سینمایی با قرارداد اول دیدار",
+        "پیشگامان سینما در Curiosity Media"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "Curiosity Media قرارداد اولین دیدار با Lionsgate را امضا کرده"
+      ],
+      "status": "published",
+      "telegram_message_id": 587,
+      "published_at": "2026-12-16T00:57:56.176958+00:00",
+      "text": "دو ستاد سینما، یک استارتاپ جدید\n\n🎬 سردرگمی جدید: سام براون و داسن توماسون بنیان‌گذار Curiosity Media\n\nسام براون، مدیر سابق نیو لاین سینما و رئیس سابق STX، و داسن توماسون، نویسنده و تولیدکننده تلویزیونی، با هم برپایی Curiosity Media را اعلام کردند.\nاین شرکت، با تمرکز بر محتواهای مبتنی بر مفهوم و اولویت مخاطب، قرارداد اولین دیدار با Lionsgate را امضا کرده و در حال توسعه، تولید و تأمین مالی فیلم و سریال در انواع ژانرها با بودجه‌های منظم است.\n\n📌 نکات مهم:\n• سام براون و داسن توماسون بنیان‌گذاران Curiosity Media\n• Curiosity Media قرارداد اولین دیدار با Lionsgate را امضا کرده\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/sam-brown-dustin-thomason-curiosity-media-lionsgate-1237250817",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26551,7 +26551,8 @@
     "38d6e4fd579ccd749ca3faaa",
     "0bbc3fffb6d3a52d1550bda6",
     "c983e80a9f304cab9c0c2700",
-    "ee75aaf58130968312155a12"
+    "ee75aaf58130968312155a12",
+    "49970b04d7d136e482257e39"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27134,11 +27135,12 @@
     "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213",
     "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956",
     "https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275",
-    "https://deadline.com/2026/12/olafur-darri-olafsson-cast-halod-video-game-origin-story-1237249460"
+    "https://deadline.com/2026/12/olafur-darri-olafsson-cast-halod-video-game-origin-story-1237249460",
+    "https://deadline.com/2026/12/sam-brown-dustin-thomason-curiosity-media-lionsgate-1237250817"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 289,
+      "published": 290,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27248,7 +27250,7 @@
       "published": 13
     },
     "0": {
-      "published": 20
+      "published": 21
     },
     "4": {
       "published": 5
@@ -27270,64 +27272,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-04T23:37:12.253117+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Skip Hinnant, ‘The Electric Company’ Actor and Voice of Ralph Bakshi’s ‘Fritz the Cat’ Movies, Dies at 86",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 3
-        },
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-05T02:22:46.185797+00:00",
       "version": 2,
@@ -30285,6 +30229,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-16T00:57:56.177057+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "trailers_first_look",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 412,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30867,9 +30869,94 @@
     "e2a94cb7d8af2e20",
     "056c3f1d8faaaf56",
     "d0c3130069c79e47",
-    "4d9146c138a93ba4"
+    "4d9146c138a93ba4",
+    "8f7fe69fce2ee387"
   ],
   "entity_memory": {
+    "veteran studio execs": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "sam brown and": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "dustin thomason launch": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "new banner curiosity": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "media": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "sign first look": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "film deal with": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "lionsgate": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "sam brown": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "new line cinema": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "president": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "dustin thomason": {
+      "count": 1,
+      "last_seen": "2026-12-16T00:57:56.176992+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "actor": {
       "count": 5,
       "last_seen": "2026-12-15T14:56:57.778091+00:00",
@@ -33632,92 +33719,6 @@
     "shiver": {
       "count": 1,
       "last_seen": "2026-12-07T01:48:21.225258+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "starring olivia de": {
-      "count": 1,
-      "last_seen": "2026-12-07T01:48:21.225258+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "jonge": {
-      "count": 1,
-      "last_seen": "2026-12-07T01:48:21.225258+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "xavier samuel": {
-      "count": 1,
-      "last_seen": "2026-12-07T01:48:21.225258+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "gets first looks": {
-      "count": 1,
-      "last_seen": "2026-12-07T01:48:21.225258+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "from netflix netflix": {
-      "count": 1,
-      "last_seen": "2026-12-07T01:48:21.225258+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "antarctica": {
-      "count": 1,
-      "last_seen": "2026-12-07T01:48:21.225258+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "australian": {
-      "count": 1,
-      "last_seen": "2026-12-07T01:48:21.225258+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "robert connolly": {
-      "count": 1,
-      "last_seen": "2026-12-07T01:48:21.225258+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "olivia de jonge": {
-      "count": 1,
-      "last_seen": "2026-12-07T01:48:21.225258+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "awards": {
-      "count": 2,
-      "last_seen": "2026-12-06T23:01:12.352421+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "specialty box office": {
-      "count": 4,
-      "last_seen": "2026-12-06T23:01:12.352421+00:00",
-      "categories": [
-        "actors_directors",
-        "box_office",
-        "movie_news"
-      ]
-    },
-    "indies flex with": {
-      "count": 1,
-      "last_seen": "2026-12-06T23:01:12.352421+00:00",
       "categories": [
         "movie_news"
       ]
