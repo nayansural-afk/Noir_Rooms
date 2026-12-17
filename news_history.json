@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "7f3330373df6625ea172477f",
-      "story_id": "bf9820504f384e07",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film",
-        "Deadline"
-      ],
-      "multi_source_count": 2,
-      "url": "https://deadline.com/2026/09/rachael-leigh-cook-praises-kay-hanley-josie-pussycats-1237069354",
-      "title": "Rachael Leigh Cook Praises Letters To Cleo’s Kay Hanley At ‘Josie & the Pussycats’ Anniversary Screening: “I Am Only Half Of This Role”",
-      "category": "actors_directors",
-      "score": 71.37,
-      "freshness": 92.0,
-      "credibility": 96.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": false,
-      "entities": [
-        "rachael leigh cook",
-        "praises letters to",
-        "cleo",
-        "kay hanley at",
-        "josie",
-        "pussycats",
-        "anniversary screening",
-        "am only half",
-        "of this role",
-        "as rachael leigh",
-        "cook",
-        "during cinespia"
-      ],
-      "hook": "رچل لِی کُک، ستارهٔ Josie، به صدای Kay Hanley تحسین می‌کند",
-      "hooks": [
-        "سکوت در صدا: رچل لِی کُک به Kay Hanley تقدیر می‌کند",
-        "25 سال پس از Josie، رچل لِی کُک به Kay Hanley می‌گوید"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "رچل لِی کُک Kay Hanley را تحسین کرد"
-      ],
-      "status": "published",
-      "telegram_message_id": 96,
-      "published_at": "2026-09-06T17:04:43.083680+00:00",
-      "text": "رچل لِی کُک، ستارهٔ Josie، به صدای Kay Hanley تحسین می‌کند\n\n🎬 رچل لِی کُک در نمایش 25 ساله Josie & the Pussycats، Kay Hanley را تحسین می‌کند\n\nرچل لِی کُک در نمایش 25 ساله فیلم Josie & the Pussycats در Cinespia، که در قبرستان هالیوود فورِیور برگزار شد، حضور داشت. او به Kay Hanley، صدای اصلی شخصیت Josie و frontwoman گروه Letters to Cleo، تقدیر کرد و گفت که او فقط نیمی از نقش را بازی می‌کند.\n\n📌 نکات مهم:\n• رچل لِی کُک در نمایش 25 ساله Josie & the Pussycats حضور داشت\n• Kay Hanley صدای Josie بود و رچل لِی کُک او را تحسین کرد\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/09/rachael-leigh-cook-praises-kay-hanley-josie-pussycats-1237069354",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "5a954743081d9c719cc90d1c",
       "story_id": "e0f646c35463481b",
       "source": "The Hollywood Reporter",
@@ -25965,6 +25912,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "036aead6e1252595803b78c1",
+      "story_id": "2e843658b55355e9",
+      "source": "IndieWire",
+      "sources": [
+        "IndieWire",
+        "TheWrap"
+      ],
+      "multi_source_count": 2,
+      "url": "https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176",
+      "title": "‘Window Between Us’ First Look: ‘Your Name’ Director Makoto Shinkai Unveils Next Anime Film",
+      "category": "movie_news",
+      "score": 84.1,
+      "freshness": 92.0,
+      "credibility": 90.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "window between us",
+        "first look",
+        "your name",
+        "director makoto shinkai",
+        "unveils next anime",
+        "film toho co",
+        "japanese",
+        "north american",
+        "crunchyroll",
+        "makoto shinkai unveils",
+        "his next anime"
+      ],
+      "hook": "شیکانی، دوباره با انیمه‌ای نو، درهای جدیدی باز می‌کند",
+      "hooks": [
+        "انیمه‌ی جدید شیکانی، دروازه‌ای به آینده‌ی سینمایی",
+        "فلم جدید شیکانی، در ۲۰۲۷ در سینمای ژاپن"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "مخرج شیکانی انیمه‌ی جدید را معرفی کرده است"
+      ],
+      "status": "published",
+      "telegram_message_id": 597,
+      "published_at": "2026-12-17T11:30:56.122435+00:00",
+      "text": "شیکانی، دوباره با انیمه‌ای نو، درهای جدیدی باز می‌کند\n\n🎬 شیکانی با انیمه‌ی جدید 'Window Between Us' در ۲۰۲۷ به سینما می‌آید\n\nمخرج مشهور انیمه 'Your Name'، مکتو شیکانی، انیمه‌ی جدید خود به نام 'Window Between Us' را معرفی کرده است. فیلم در سال ۲۰۲۷ در سینمای ژاپن توسط شرکت Toho عرضه خواهد شد و در آینده، نسخه‌ی آمریکایی توسط Crunchyroll منتشر خواهد شد.\n\n📌 نکات مهم:\n• مخرج: مکتو شیکانی\n• عنوان: Window Between Us\n• سال انتشار در ژاپن: ۲۰۲۷\n• توزیع آمریکایی: Crunchyroll\n\n✅ تأیید چندمنبعی: IndieWire, TheWrap\n\n#سینما #فیلم\n\n🔗 منبع: IndieWire\nhttps://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26558,7 +26557,8 @@
     "7ef2d69864ac0c5190b9d073",
     "0922dfff2444a3a1d024076b",
     "69da1f98d140b677b6388881",
-    "dab78285b618cbc5a1deff21"
+    "dab78285b618cbc5a1deff21",
+    "036aead6e1252595803b78c1"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27151,11 +27151,12 @@
     "https://www.hollywoodreporter.com/tv/tv-news/landman-season-3-2027-first-look-1236778347",
     "https://deadline.com/2026/12/2026-anchorage-film-festival-awards-1237252534",
     "https://deadline.com/2026/12/palm-springs-film-awards-2027-list-1237206429",
-    "https://variety.com/2026/film/news/howard-stanton-ex-dead-movie-gaffer-1236977200"
+    "https://variety.com/2026/film/news/howard-stanton-ex-dead-movie-gaffer-1236977200",
+    "https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 292,
+      "published": 293,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27205,7 +27206,7 @@
       "published": 16
     },
     "11": {
-      "published": 25
+      "published": 26
     },
     "14": {
       "published": 22
@@ -27287,64 +27288,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-06T23:01:12.352498+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "actors_directors",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 410,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-07T01:48:21.225330+00:00",
       "version": 2,
@@ -30302,6 +30245,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-17T11:30:56.122552+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 410,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30894,9 +30895,87 @@
     "9c3c884898e09ed9",
     "4f3fc9ec56fcec09",
     "98d92a015b41c73c",
-    "dc100c3b4d7d8172"
+    "dc100c3b4d7d8172",
+    "2e843658b55355e9"
   ],
   "entity_memory": {
+    "first look": {
+      "count": 2,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "window between us": {
+      "count": 1,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "your name": {
+      "count": 1,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "director makoto shinkai": {
+      "count": 1,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "unveils next anime": {
+      "count": 1,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "film toho co": {
+      "count": 1,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "japanese": {
+      "count": 1,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "north american": {
+      "count": 1,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "crunchyroll": {
+      "count": 1,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "makoto shinkai unveils": {
+      "count": 1,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "his next anime": {
+      "count": 1,
+      "last_seen": "2026-12-17T11:30:56.122472+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "dies": {
       "count": 7,
       "last_seen": "2026-12-17T01:21:50.805699+00:00",
@@ -33058,13 +33137,6 @@
         "movie_news"
       ]
     },
-    "first look": {
-      "count": 1,
-      "last_seen": "2026-12-11T02:17:29.988977+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "title revealed": {
       "count": 1,
       "last_seen": "2026-12-11T02:17:29.988977+00:00",
@@ -33675,76 +33747,6 @@
       "categories": [
         "movie_news",
         "box_office"
-      ]
-    },
-    "abigail cowen": {
-      "count": 1,
-      "last_seen": "2026-12-08T23:52:01.645454+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "ryan bown underway": {
-      "count": 1,
-      "last_seen": "2026-12-08T23:52:01.645454+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "in australia on": {
-      "count": 1,
-      "last_seen": "2026-12-08T23:52:01.645454+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "stranded with you": {
-      "count": 1,
-      "last_seen": "2026-12-08T23:52:01.645454+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "jaggi entertainment inc": {
-      "count": 1,
-      "last_seen": "2026-12-08T23:52:01.645454+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "every year after": {
-      "count": 1,
-      "last_seen": "2026-12-08T23:52:01.645454+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "ryan bown": {
-      "count": 1,
-      "last_seen": "2026-12-08T23:52:01.645454+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "home": {
-      "count": 1,
-      "last_seen": "2026-12-08T23:52:01.645454+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "away": {
-      "count": 1,
-      "last_seen": "2026-12-08T23:52:01.645454+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "queensland": {
-      "count": 1,
-      "last_seen": "2026-12-08T23:52:01.645454+00:00",
-      "categories": [
-        "movie_news"
       ]
     }
   },
