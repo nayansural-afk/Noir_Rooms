@@ -2,64 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "56bfa97bbcfa0b58cf5fd218",
-      "story_id": "19b338caa6269ee3",
-      "source": "Variety Film",
-      "sources": [
-        "Variety Film",
-        "The Hollywood Reporter",
-        "Variety",
-        "Deadline"
-      ],
-      "multi_source_count": 4,
-      "url": "https://variety.com/2026/film/global/john-turturro-zurich-film-festival-golden-eye-award-1236854540",
-      "title": "John Turturro to Receive Zurich Film Festival’s Golden Eye Award",
-      "category": "movie_news",
-      "score": 95.05,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.95,
-      "is_breaking": true,
-      "entities": [
-        "john turturro",
-        "receive zurich film",
-        "festival",
-        "golden eye award",
-        "the zurich film",
-        "sept",
-        "turturro",
-        "the only living",
-        "pickpocket",
-        "new york",
-        "noah segan",
-        "grateful",
-        "zurich film festival",
-        "honor the",
-        "john turturro to"
-      ],
-      "hook": "جوانترین ستاره، جان تورتررو، برنده جایزه طلایی چشم زوریخ",
-      "hooks": [
-        "جان تورتررو در جشنواره فیلم زوریخ، جایزه طلایی چشم را می‌گیرد",
-        "جشنواره زوریخ، جان تورتررو را برای نقش در 'The Only Living Pickpocket in New York' تقدیر می‌کند"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "جان تورتررو برنده جایزه طلایی چشم در جشنواره فیلم زوریخ"
-      ],
-      "status": "published",
-      "telegram_message_id": 105,
-      "published_at": "2026-09-08T13:06:57.134459+00:00",
-      "text": "جوانترین ستاره، جان تورتررو، برنده جایزه طلایی چشم زوریخ\n\n🎬 جان تورتررو برنده جایزه طلایی چشم در جشنواره فیلم زوریخ\n\nجشنواره فیلم زوریخ در سال 22، از 24 سپتامبر تا 4 اکتبر برگزار می‌شود. جان تورتررو در این جشنواره جایزه طلایی چشم را دریافت خواهد کرد.\nاین جایزه به خاطر نقش او در فیلم 'The Only Living Pickpocket in New York' اعطا می‌شود که توسط نوآ سگان نوشته و کارگردانی شده است.\n\n📌 نکات مهم:\n• جشنواره فیلم زوریخ 22\n• جایزه طلایی چشم برای نقش جان تورتررو در 'The Only Living Pickpocket in New York'\n\n✅ تأیید چندمنبعی: Variety Film, The Hollywood Reporter, Variety, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/global/john-turturro-zurich-film-festival-golden-eye-award-1236854540",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "e36a8e56d6c9df673dd96708",
       "story_id": "edda68d2a0e3eb49",
       "source": "Variety Film",
@@ -25970,6 +25912,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "d242b3e824757838d48b02b4",
+      "story_id": "7f79e6144b8340ea",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film"
+      ],
+      "multi_source_count": 1,
+      "url": "https://deadline.com/2026/12/genevieve-bujold-dead-1237254512",
+      "title": "Geneviève Bujold Dies: ‘Anne Of The Thousand Days’, David Cronenberg’s ‘Dead Ringers’ Actor Was 84",
+      "category": "actors_directors",
+      "score": 71.76,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 71.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.58,
+      "is_breaking": true,
+      "entities": [
+        "oscar",
+        "bujold dies",
+        "anne of the",
+        "thousand days",
+        "david cronenberg",
+        "dead ringers",
+        "actor was",
+        "bujold",
+        "montreal",
+        "alain resnais",
+        "louis malle",
+        "philippe"
+      ],
+      "hook": "مغزهای سینما: درگذشت ژنویو بوجولد",
+      "hooks": [
+        "ژنویو بوجولد، ستارهٔ سینمایی، درگذشت",
+        "دوران سینمایی با بوجولد پایان یافت"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "ژنویو بوجولد در 18 دسامبر 2023 درگذشت",
+        "او در فیلم‌های \"Anne Of The Thousand Days\" و \"Dead Ringers\" بازی کرده است"
+      ],
+      "status": "published",
+      "telegram_message_id": 606,
+      "published_at": "2026-12-18T23:30:26.805341+00:00",
+      "text": "مغزهای سینما: درگذشت ژنویو بوجولد\n\n🎬 ژنویو بوجولد، بازیگر اوکراینی، درگذشت؛ 84 ساله\n\nژنویو بوجولد، بازیگر مونترال، درگذشت. او در فیلم‌های \"Anne Of The Thousand Days\" و \"Dead Ringers\" حضور داشت.\n\nاو با کارگردانان برجسته‌ای چون آلین رنس، لوئیس مال، و دایوید کرونبرگ همکاری کرده بود.\n\n📌 نکات مهم:\n• درگذشت در 18 دسامبر 2023، 84 ساله\n• کارگردانان برجسته: آلین رنس، لوئیس مال، دایوید کرونبرگ\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/genevieve-bujold-dead-1237254512",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26572,7 +26567,8 @@
     "5fe012c35ce5668afb582136",
     "f9821b81fff870e3b0a28a2d",
     "752f55f0a68520c820c0cdc5",
-    "f685d0af0d7698a1a18cfbde"
+    "f685d0af0d7698a1a18cfbde",
+    "d242b3e824757838d48b02b4"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27174,7 +27170,8 @@
     "https://www.theguardian.com/film/2026/dec/18/braddies-peter-bradshaw-fillm-picks-of-the-year-2026",
     "https://deadline.com/2026/12/kevin-connolly-break-randall-emmett-1237254184",
     "https://deadline.com/2026/12/peter-m-hoffman-dead-1237254376",
-    "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions"
+    "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+    "https://deadline.com/2026/12/genevieve-bujold-dead-1237254512"
   ],
   "category_stats": {
     "movie_news": {
@@ -27184,7 +27181,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 252,
+      "published": 253,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27246,7 +27243,7 @@
       "published": 40
     },
     "23": {
-      "published": 45
+      "published": 46
     },
     "3": {
       "published": 6
@@ -27310,64 +27307,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-08T23:52:01.645525+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 410,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-09T02:14:24.426921+00:00",
       "version": 2,
@@ -30325,6 +30264,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-18T23:30:26.805446+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 411,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30926,9 +30923,97 @@
     "71cf3d25482652df",
     "079c7d9287eca95d",
     "4d82e4b1eca9cc1f",
-    "24db5ce0fd159eb2"
+    "24db5ce0fd159eb2",
+    "7f79e6144b8340ea"
   ],
   "entity_memory": {
+    "oscar": {
+      "count": 59,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news",
+        "awards_festivals",
+        "trailers_first_look"
+      ]
+    },
+    "bujold dies": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "anne of the": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "thousand days": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "david cronenberg": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "dead ringers": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "actor was": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "bujold": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "montreal": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "alain resnais": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "louis malle": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "philippe": {
+      "count": 1,
+      "last_seen": "2026-12-18T23:30:26.805371+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "avengers": {
       "count": 5,
       "last_seen": "2026-12-18T20:54:21.466497+00:00",
@@ -32027,16 +32112,6 @@
       "last_seen": "2026-12-16T09:10:07.133963+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "oscar": {
-      "count": 58,
-      "last_seen": "2026-12-16T07:50:13.799997+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "awards_festivals",
-        "trailers_first_look"
       ]
     },
     "agapito": {
@@ -33701,83 +33776,6 @@
     "julie walters": {
       "count": 1,
       "last_seen": "2026-12-11T06:18:44.132097+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "title revealed": {
-      "count": 1,
-      "last_seen": "2026-12-11T02:17:29.988977+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "sets full remake": {
-      "count": 1,
-      "last_seen": "2026-12-11T02:17:29.988977+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "original game": {
-      "count": 1,
-      "last_seen": "2026-12-11T02:17:29.988977+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "memento mori": {
-      "count": 1,
-      "last_seen": "2026-12-11T02:17:29.988977+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "written": {
-      "count": 2,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "clarissa": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "directors chuko and": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "arie esiri on": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "adapting virginia woolf": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "for nigeria to": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "create": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
       "categories": [
         "movie_news"
       ]
