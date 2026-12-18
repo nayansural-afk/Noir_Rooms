@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "2641da5e1bcb7889b0dfa4e5",
-      "story_id": "c4bc446bfab4f6f8",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film",
-        "Deadline"
-      ],
-      "multi_source_count": 2,
-      "url": "https://deadline.com/2026/09/james-bond-steven-knight-007-gary-oldman-1237070634",
-      "title": "James Bond Writer Steven Knight Refuses To Deny That 007 Has Been Cast: “I Cannot Speak About This Subject”",
-      "category": "actors_directors",
-      "score": 75.2,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 68.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": false,
-      "entities": [
-        "james bond",
-        "james bond writer",
-        "steven knight refuses",
-        "to deny that",
-        "has been cast",
-        "cannot speak about",
-        "this subject",
-        "after gary oldman",
-        "steven knight",
-        "radio",
-        "today",
-        "tuesday"
-      ],
-      "hook": "نویسنده 007، سرنقش در انتخاب بازیگر، می‌گوید نمی‌تواند حرف بزند.",
-      "hooks": [
-        "سکوت نویسنده، سرنقش در انتخاب بازیگر 007.",
-        "شکاف در گفتار نویسنده، سرنقش 007."
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "نایت در مصاحبه BBC Radio 4، از تأیید یا رد انتخاب بازیگر 007 پرهیز کرد."
-      ],
-      "status": "published",
-      "telegram_message_id": 104,
-      "published_at": "2026-09-08T09:08:48.743481+00:00",
-      "text": "نویسنده 007، سرنقش در انتخاب بازیگر، می‌گوید نمی‌تواند حرف بزند.\n\n🎬 نویسنده 007، سرنقش، در برابر سرنقش بازیگر، می‌گوید نمی‌تواند حرف بزند.\n\nنویسنده فیلم 007، استیون نایت، در مصاحبه‌ای با برنامه Today BBC Radio 4، از اعلام انتخاب بازیگر جدید 007 سرنقش کرد. گاری اولدمان گفته بود که بازیگر جدید 007 انتخاب شده است، اما نایت با پاسخ‌های بازیگوشانه، از تأیید یا رد این ادعا پرهیز کرد.\n\n📌 نکات مهم:\n• استیون نایت از تأیید انتخاب بازیگر 007 پرهیز می‌کند.\n• گاری اولدمان ادعا کرد که بازیگر جدید 007 انتخاب شده است.\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/09/james-bond-steven-knight-007-gary-oldman-1237070634",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "56bfa97bbcfa0b58cf5fd218",
       "story_id": "19b338caa6269ee3",
       "source": "Variety Film",
@@ -25971,6 +25918,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "f685d0af0d7698a1a18cfbde",
+      "story_id": "24db5ce0fd159eb2",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+      "title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
+      "category": "movie_news",
+      "score": 79.7,
+      "freshness": 92.0,
+      "credibility": 94.0,
+      "audience_interest": 73.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": true,
+      "entities": [
+        "star wars",
+        "dune",
+        "avatar",
+        "fans",
+        "avengers",
+        "dunesday",
+        "letterboxd",
+        "doomsday",
+        "part three",
+        "some",
+        "empire",
+        "times square"
+      ],
+      "hook": "در تئاتر امک امپایر، دو فیلم برتر در یک شب",
+      "hooks": [
+        "نظرات هواداران در شب دنیسد، دو فیلم در یک نمایشگاه",
+        "یک شب، 24 صفحه، دو فیلم: آواترز و دونه"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "24 از 25 صفحه در 17 دسامبر به یکی از دو فیلم اختصاص یافتند"
+      ],
+      "status": "published",
+      "telegram_message_id": 605,
+      "published_at": "2026-12-18T20:54:21.466463+00:00",
+      "text": "در تئاتر امک امپایر، دو فیلم برتر در یک شب\n\n🎬 در امک امپایر، 24 صفحه به دو فیلم بزرگ: آواترز: دومسای و دونه: بخش سوم\n\nدر تئاتر AMC Empire در Times Square، 25 صفحه وجود دارد که معمولاً 40 فیلم مختلف را نمایش می‌دهد. اما در روز 17 دسامبر بعد از ساعت 2 بعد از ظهر، 24 صفحه از 25 صفحه به یکی از دو فیلم: Avengers: Doomsday یا Dune: Part Three اختصاص یافتند.\n\nاین تئاتر یکی از بیشترین درآمدهای سینمایی در ایالات متحده است و در آن هفته، بیش از 90٪ صندلی‌ها برای این دو فیلم پر شد.\n\n📌 نکات مهم:\n• AMC Empire در Times Square دارای 25 صفحه و معمولاً 40 فیلم است\n• در 17 دسامبر، 24 از 25 صفحه به Avengers: Doomsday یا Dune: Part Three اختصاص یافتند\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26572,7 +26571,8 @@
     "95dc698e8d1e73377bafd324",
     "5fe012c35ce5668afb582136",
     "f9821b81fff870e3b0a28a2d",
-    "752f55f0a68520c820c0cdc5"
+    "752f55f0a68520c820c0cdc5",
+    "f685d0af0d7698a1a18cfbde"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27173,11 +27173,12 @@
     "https://deadline.com/2026/12/dylan-obrien-to-star-magic-sam-raimi-lionsgate-1237253247",
     "https://www.theguardian.com/film/2026/dec/18/braddies-peter-bradshaw-fillm-picks-of-the-year-2026",
     "https://deadline.com/2026/12/kevin-connolly-break-randall-emmett-1237254184",
-    "https://deadline.com/2026/12/peter-m-hoffman-dead-1237254376"
+    "https://deadline.com/2026/12/peter-m-hoffman-dead-1237254376",
+    "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 296,
+      "published": 297,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27239,7 +27240,7 @@
       "published": 29
     },
     "20": {
-      "published": 51
+      "published": 52
     },
     "21": {
       "published": 40
@@ -27309,64 +27310,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-08T21:06:58.620067+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 410,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-08T23:52:01.645525+00:00",
       "version": 2,
@@ -30324,6 +30267,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-18T20:54:21.466581+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 406,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30924,9 +30925,101 @@
     "5fcb1f881e4b5549",
     "71cf3d25482652df",
     "079c7d9287eca95d",
-    "4d82e4b1eca9cc1f"
+    "4d82e4b1eca9cc1f",
+    "24db5ce0fd159eb2"
   ],
   "entity_memory": {
+    "avengers": {
+      "count": 5,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "doomsday": {
+      "count": 5,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "dune": {
+      "count": 8,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "part three": {
+      "count": 8,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "dunesday": {
+      "count": 2,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "box_office",
+        "movie_news"
+      ]
+    },
+    "avatar": {
+      "count": 2,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "star wars": {
+      "count": 1,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "fans": {
+      "count": 1,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "letterboxd": {
+      "count": 1,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "some": {
+      "count": 1,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "empire": {
+      "count": 1,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "times square": {
+      "count": 1,
+      "last_seen": "2026-12-18T20:54:21.466497+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "hollywood": {
       "count": 11,
       "last_seen": "2026-12-18T17:56:51.738735+00:00",
@@ -31862,47 +31955,6 @@
       "last_seen": "2026-12-16T19:15:25.747293+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "avengers": {
-      "count": 4,
-      "last_seen": "2026-12-16T15:52:30.741996+00:00",
-      "categories": [
-        "movie_news",
-        "box_office"
-      ]
-    },
-    "doomsday": {
-      "count": 4,
-      "last_seen": "2026-12-16T15:52:30.741996+00:00",
-      "categories": [
-        "movie_news",
-        "box_office"
-      ]
-    },
-    "dune": {
-      "count": 7,
-      "last_seen": "2026-12-16T15:52:30.741996+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors",
-        "box_office"
-      ]
-    },
-    "part three": {
-      "count": 7,
-      "last_seen": "2026-12-16T15:52:30.741996+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors",
-        "box_office"
-      ]
-    },
-    "dunesday": {
-      "count": 1,
-      "last_seen": "2026-12-16T15:52:30.741996+00:00",
-      "categories": [
-        "box_office"
       ]
     },
     "has arrived": {
@@ -33000,13 +33052,6 @@
         "movie_news"
       ]
     },
-    "avatar": {
-      "count": 1,
-      "last_seen": "2026-12-13T06:41:03.861815+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "james cameron slams": {
       "count": 1,
       "last_seen": "2026-12-13T06:41:03.861815+00:00",
@@ -33735,48 +33780,6 @@
       "last_seen": "2026-12-10T20:41:21.703967+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "african modernistic cinema": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "nigerian": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "chuko esiri": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "arie esiri": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "adapted": {
-      "count": 1,
-      "last_seen": "2026-12-10T20:41:21.703967+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "makkal kaavalan": {
-      "count": 1,
-      "last_seen": "2026-12-10T08:46:44.610143+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
