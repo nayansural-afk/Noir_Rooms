@@ -2,56 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "4d6aa4dcacca350cd447718e",
-      "story_id": "b79943e7984101eb",
-      "source": "The Hollywood Reporter",
-      "sources": [
-        "The Hollywood Reporter"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/get-smart-reboot-john-mulaney-warner-bros-1236694876",
-      "title": "John Mulaney in Talks to Star in ‘Get Smart’ Reboot for Warner Bros.",
-      "category": "actors_directors",
-      "score": 70.16,
-      "freshness": 92.0,
-      "credibility": 94.0,
-      "audience_interest": 66.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "warner bros",
-        "john mulaney",
-        "talks",
-        "star",
-        "get smart",
-        "reboot",
-        "seth grahame",
-        "smith",
-        "mel brooks",
-        "buck henry"
-      ],
-      "hook": "جان مولانِی در گفت‌وگو برای بازی در بازسازی 'گِت سمارت'",
-      "hooks": [
-        "جالب‌ترین اخبار بازیگری جان مولانِی در 'گِت سمارت'",
-        "سکوی جدید: جان مولانِی در نقش اصلی 'گِت سمارت'"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "جان مولانِی در گفت‌وگو برای بازی در بازسازی 'گِت سمارت'"
-      ],
-      "status": "published",
-      "telegram_message_id": 108,
-      "published_at": "2026-09-09T05:14:32.142984+00:00",
-      "text": "جان مولانِی در گفت‌وگو برای بازی در بازسازی 'گِت سمارت'\n\n🎬 جان مولانِی در گفت‌وگو برای بازی در بازسازی 'گِت سمارت'\n\nدر خبر تازه، بازیگر جان مولانِی در گفت‌وگوهای اولیه برای ایفای نقش در بازسازی فیلم 'گِت سمارت' شرکت می‌کند. این پروژه توسط شرکت وارنر برز در حال توسعه است. در ادامه، سِت گرهام-سِمیت، نویسنده‌ی فیلم، در حال نوشتن متن بر اساس سریال ۱۹۶۰ه‌ام 'گِت سمارت' است. این همکاری ترکیبی از طنز کلاسیک و نوآوری مدرن را به نمایش می‌گذارد.\n\n📌 نکات مهم:\n• جان مولانِی در گفت‌وگو برای بازی در بازسازی 'گِت سمارت'\n• سِت گرهام-سِمیت در حال نوشتن متن بر اساس سریال ۱۹۶۰ه‌ام 'گِت سمارت'\n\n#سینما #فیلم\n\n🔗 منبع: The Hollywood Reporter\nhttps://www.hollywoodreporter.com/movies/movie-news/get-smart-reboot-john-mulaney-warner-bros-1236694876",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "6d5a90c7bf9f80510a029ee7",
       "story_id": "a1d6dd3a89ca7ae5",
       "source": "Variety",
@@ -25963,6 +25913,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "caba0f6dad4028ee8324c4c2",
+      "story_id": "e3e7ec58afba2daf",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film",
+        "Deadline"
+      ],
+      "multi_source_count": 2,
+      "url": "https://deadline.com/2026/12/channing-wilroy-dead-1237254944",
+      "title": "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
+      "category": "movie_news",
+      "score": 85.3,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "channing wilroy dies",
+        "john waters",
+        "dreamlander",
+        "who appeared in",
+        "pink flamingos",
+        "female trouble",
+        "others was",
+        "channing wilroy",
+        "baltimore",
+        "charm city",
+        "waters",
+        "dreamlanders"
+      ],
+      "hook": "وفات چانین ویلیو، ستاره‌ی دِرِام‌لندر جان واترس",
+      "hooks": [
+        "دورانی در دنیای فیلم‌های جان واترس با رفتن چانین ویلیو",
+        "دریافت خبر وفات چانین ویلیو، بازیگر دِرِام‌لندر"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "طبق گزارش Deadline"
+      ],
+      "status": "published",
+      "telegram_message_id": 609,
+      "published_at": "2026-12-19T17:25:01.806328+00:00",
+      "text": "وفات چانین ویلیو، ستاره‌ی دِرِام‌لندر جان واترس\n\n🎬 وفات چانین ویلیو، بازیگر دِرِام‌لندر جان واترس\n\nچانین ویلیو، بازیگر بام‌تولان که در ده فیلم کلاسیک جان واترس حضور داشت، در روز سه‌شنبه ۱۵ دسامبر در خانه‌اش در پروین‌تاون، ماساچوست، درگذشت. او در سن ۸۶ سالگی از زندگی‌اش خداحافظی کرد و در میان دِرِام‌لندرهای مشهور، جایگاه ویژه‌ای داشت.\n\n📌 نکات مهم:\n• وفات چانین ویلیو در ۱۵ دسامبر در پروین‌تاون، ماساچوست\n• او در ۹ فیلم کلاسیک جان واترس حضور داشت\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/channing-wilroy-dead-1237254944",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26568,7 +26571,8 @@
     "f685d0af0d7698a1a18cfbde",
     "d242b3e824757838d48b02b4",
     "ff8c389ecea350ffea2d467a",
-    "deff09a6be4f42b0bbdeaf04"
+    "deff09a6be4f42b0bbdeaf04",
+    "caba0f6dad4028ee8324c4c2"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27173,11 +27177,12 @@
     "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
     "https://deadline.com/2026/12/genevieve-bujold-dead-1237254512",
     "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
-    "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel"
+    "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
+    "https://deadline.com/2026/12/channing-wilroy-dead-1237254944"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 297,
+      "published": 298,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27281,7 +27286,7 @@
       "published": 40
     },
     "17": {
-      "published": 51
+      "published": 52
     },
     "12": {
       "published": 13
@@ -27309,64 +27314,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-09T18:45:07.141539+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Michelle Monaghan & Justin Theroux Are Having A ‘Sleepover’ With Blumhouse Atomic & Universal",
-          "category": "movie_news",
-          "score": 95.05,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-09T23:51:48.365957+00:00",
       "version": 2,
@@ -30324,6 +30271,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-19T17:25:01.806447+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 412,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30928,9 +30933,94 @@
     "24db5ce0fd159eb2",
     "7f79e6144b8340ea",
     "906960ed27bb6986",
-    "9b2f179918d6d571"
+    "9b2f179918d6d571",
+    "e3e7ec58afba2daf"
   ],
   "entity_memory": {
+    "channing wilroy dies": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "john waters": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "dreamlander": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "who appeared in": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "pink flamingos": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "female trouble": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "others was": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "channing wilroy": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "baltimore": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "charm city": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "waters": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "dreamlanders": {
+      "count": 1,
+      "last_seen": "2026-12-19T17:25:01.806361+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "hollywood": {
       "count": 13,
       "last_seen": "2026-12-19T14:51:09.489089+00:00",
@@ -33699,93 +33789,6 @@
       "last_seen": "2026-12-11T21:48:55.592176+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "batman": {
-      "count": 1,
-      "last_seen": "2026-12-11T10:05:45.594591+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "asked": {
-      "count": 1,
-      "last_seen": "2026-12-11T10:05:45.594591+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "scytale": {
-      "count": 1,
-      "last_seen": "2026-12-11T10:05:45.594591+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "the batman": {
-      "count": 1,
-      "last_seen": "2026-12-11T10:05:45.594591+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "director": {
-      "count": 4,
-      "last_seen": "2026-12-11T08:17:51.946253+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "awards_festivals"
-      ]
-    },
-    "connor": {
-      "count": 2,
-      "last_seen": "2026-12-11T08:17:51.946253+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals"
-      ]
-    },
-    "sundance": {
-      "count": 2,
-      "last_seen": "2026-12-11T08:17:51.946253+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "oscar contender": {
-      "count": 1,
-      "last_seen": "2026-12-11T08:17:51.946253+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "barbara forever": {
-      "count": 1,
-      "last_seen": "2026-12-11T08:17:51.946253+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "about pioneering lesbian": {
-      "count": 1,
-      "last_seen": "2026-12-11T08:17:51.946253+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "filmmaker barbara hammer": {
-      "count": 1,
-      "last_seen": "2026-12-11T08:17:51.946253+00:00",
-      "categories": [
-        "awards_festivals"
-      ]
-    },
-    "earns awards for": {
-      "count": 1,
-      "last_seen": "2026-12-11T08:17:51.946253+00:00",
-      "categories": [
-        "awards_festivals"
       ]
     }
   },
