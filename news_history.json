@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "24705e584224ece5e917a4fa",
-      "story_id": "488d72995ef9bf14",
-      "source": "Deadline",
-      "sources": [
-        "Deadline"
-      ],
-      "multi_source_count": 1,
-      "url": "https://deadline.com/2026/09/tracy-letts-paul-mescal-uzo-aduba-national-theatre-2027-1237073199",
-      "title": "Paul Mescal, Tracy Letts & Uzo Aduba Among Names Set For National Theatre Productions In 2027",
-      "category": "movie_news",
-      "score": 77.44,
-      "freshness": 100.0,
-      "credibility": 93.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.565,
-      "is_breaking": true,
-      "entities": [
-        "paul mescal",
-        "tracy letts",
-        "uzo aduba among",
-        "names set for",
-        "national theatre productions",
-        "the national theatre",
-        "london",
-        "uzo aduba",
-        "letts",
-        "mescal",
-        "arthur miller",
-        "death"
-      ],
-      "hook": "تئاتر ملی لندن: مسکال، لِتِس و آدوبا در ۲۰۲۷",
-      "hooks": [
-        "پروژه‌های جدید در تئاتر ملی: مسکال، لِتِس و آدوبا",
-        "تئاتر ملی ۲۰۲۷: بازگشت مسکال و ورود لِتِس و آدوبا"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "پل مسکال در تئاتر ملی لندن بازگشت می‌کند"
-      ],
-      "status": "published",
-      "telegram_message_id": 114,
-      "published_at": "2026-09-10T09:08:14.344882+00:00",
-      "text": "تئاتر ملی لندن: مسکال، لِتِس و آدوبا در ۲۰۲۷\n\n🎬 مسکال، لِتِس و آدوبا در تئاتر ملی لندن برای سال ۲۰۲۷\n\nدر سال ۲۰۲۷، تئاتر ملی لندن برنامه‌ریزی خود را اعلام کرد. در این فهرست، بازیگرانی چون پل مسکال، ترسی لیست و اوزو آدوبا حضور خواهند داشت.\n\nلیست در کنار مسکال در نمایش «مرگ یک فروشنده» اثر آرث میلر، که توسط رِبِکا فریکنال هدایت می‌شود، نقش دارد. آدوبا و لیست در این نمایشگاه به عنوان اولین حضورشان در تئاتر ملی معرفی می‌شوند.\n\n📌 نکات مهم:\n• پل مسکال در تئاتر ملی لندن بازگشت می‌کند\n• ترسی لیست و اوزو آدوبا در ۲۰۲۷ به عنوان اولین حضورشان در تئاتر ملی معرفی می‌شوند\n• لیست در کنار مسکال در نمایش «مرگ یک فروشنده» اجرا می‌شود\n• این نمایش توسط رِبِکا فریکنال هدایت می‌شود\n\n#سینما #فیلم\n\n🔗 منبع: Deadline\nhttps://deadline.com/2026/09/tracy-letts-paul-mescal-uzo-aduba-national-theatre-2027-1237073199",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "f3e0d91d4fcccc31d6d8e7e3",
       "story_id": "95984bcbd17677e4",
       "source": "Variety Film",
@@ -25971,6 +25919,53 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "83fdd3e21ddce845b1ab770a",
+      "story_id": "c7f314a18c3843eb",
+      "source": "BBC",
+      "sources": [
+        "BBC"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "category": "movie_news",
+      "score": 32.87,
+      "freshness": 100.0,
+      "credibility": 92.0,
+      "audience_interest": 78.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.56,
+      "is_breaking": true,
+      "entities": [
+        "disney",
+        "dune",
+        "dunesday",
+        "avengers",
+        "doomsday",
+        "part three",
+        "canada"
+      ],
+      "hook": "دو فیلم عظیم، رکوردهای جدید را می‌سازند",
+      "hooks": [
+        "Avengers و Dune در کنار هم، 465 میلیون دلار",
+        "ساعت‌های شگفت‌انگیز در سینماهای آمریکا"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "درآمد 465 میلیون دلار در هفته آخر"
+      ],
+      "status": "published",
+      "telegram_message_id": 615,
+      "published_at": "2026-12-20T20:23:06.474468+00:00",
+      "text": "دو فیلم عظیم، رکوردهای جدید را می‌سازند\n\n🎬 Avengers: Doomsday و Dune: Part Three، با هم 465 میلیون دلار در هفته آخر\n\nدر آخر هفته، ترکیب دو فیلم بزرگ، Avengers: Doomsday و Dune: Part Three، در بازار سینمایی آمریکا و کانادا 465 میلیون دلار جمع‌آوری کرد. این رقم، رکوردهای گذشته را شکست و نشان داد که حتی با نقدهای منفی، حضور در تئاتر می‌تواند موفقیت مالی عظیمی به همراه داشته باشد.\nدر نتیجه، این موفقیت در مواجهه با نظرات انتقادی Disney، تأکید می‌کند که قدرت جذب مخاطب در تماشای فیلم‌های اکشن و فانتزی هنوز پابرجاست. در نتیجه، صنعت سینما می‌تواند از این نمونه برای برنامه‌ریزی استراتژیک در آینده بهره‌برداری کند.\n\n📌 نکات مهم:\n• در هفته آخر، دو فیلم 'Avengers: Doomsday' و 'Dune: Part Three' با هم 465 میلیون دلار درآمد داشتند.\n• این ترکیب باعث شکست رکوردهای سابق در آمریکا شد.\n\n#سینما #فیلم\n\n🔗 منبع: BBC\nhttps://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26582,7 +26577,8 @@
     "0ed4c73d44600d9c9830d9cc",
     "b8a76c4bae3b5c91ef09cab0",
     "05007791327f1c6a5cb87729",
-    "392f48a80a58bbac08af75eb"
+    "392f48a80a58bbac08af75eb",
+    "83fdd3e21ddce845b1ab770a"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27193,11 +27189,12 @@
     "https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739",
     "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202",
     "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451",
-    "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530"
+    "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530",
+    "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 299,
+      "published": 300,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27259,7 +27256,7 @@
       "published": 29
     },
     "20": {
-      "published": 52
+      "published": 53
     },
     "21": {
       "published": 40
@@ -27329,64 +27326,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-11T02:17:29.989044+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Mary Steenburgen, Kyra Sedgwick & Sophia Bush Set For Indie ‘Kindred Spirits’; Hilary Swank Among Producers",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 405,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-11T06:18:44.132167+00:00",
       "version": 2,
@@ -30344,6 +30283,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-20T20:23:06.474601+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 401,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30954,12 +30951,13 @@
     "668afb9b4327753c",
     "04005e8f39f25c3d",
     "8719a742fc53d7e3",
-    "b0c4a1cab860f19f"
+    "b0c4a1cab860f19f",
+    "c7f314a18c3843eb"
   ],
   "entity_memory": {
     "disney": {
-      "count": 4,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
+      "count": 5,
+      "last_seen": "2026-12-20T20:23:06.474517+00:00",
       "categories": [
         "movie_news",
         "actors_directors",
@@ -30967,8 +30965,8 @@
       ]
     },
     "dune": {
-      "count": 10,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
+      "count": 11,
+      "last_seen": "2026-12-20T20:23:06.474517+00:00",
       "categories": [
         "movie_news",
         "actors_directors",
@@ -30976,8 +30974,8 @@
       ]
     },
     "avengers": {
-      "count": 7,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
+      "count": 8,
+      "last_seen": "2026-12-20T20:23:06.474517+00:00",
       "categories": [
         "movie_news",
         "box_office",
@@ -30985,12 +30983,36 @@
       ]
     },
     "doomsday": {
-      "count": 7,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
+      "count": 8,
+      "last_seen": "2026-12-20T20:23:06.474517+00:00",
       "categories": [
         "movie_news",
         "box_office",
         "actors_directors"
+      ]
+    },
+    "part three": {
+      "count": 9,
+      "last_seen": "2026-12-20T20:23:06.474517+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "dunesday": {
+      "count": 3,
+      "last_seen": "2026-12-20T20:23:06.474517+00:00",
+      "categories": [
+        "box_office",
+        "movie_news"
+      ]
+    },
+    "canada": {
+      "count": 1,
+      "last_seen": "2026-12-20T20:23:06.474517+00:00",
+      "categories": [
+        "movie_news"
       ]
     },
     "marvel": {
@@ -31634,23 +31656,6 @@
       "last_seen": "2026-12-18T23:30:26.805371+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "part three": {
-      "count": 8,
-      "last_seen": "2026-12-18T20:54:21.466497+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors",
-        "box_office"
-      ]
-    },
-    "dunesday": {
-      "count": 2,
-      "last_seen": "2026-12-18T20:54:21.466497+00:00",
-      "categories": [
-        "box_office",
-        "movie_news"
       ]
     },
     "avatar": {
@@ -33799,14 +33804,6 @@
       "count": 1,
       "last_seen": "2026-12-12T20:30:39.580526+00:00",
       "categories": [
-        "actors_directors"
-      ]
-    },
-    "violent night": {
-      "count": 3,
-      "last_seen": "2026-12-12T10:28:52.921115+00:00",
-      "categories": [
-        "movie_news",
         "actors_directors"
       ]
     }
