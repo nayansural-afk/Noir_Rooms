@@ -2,56 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "428910489b81277244fd9228",
-      "story_id": "eedc6d869238420c",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film"
-      ],
-      "multi_source_count": 1,
-      "url": "https://deadline.com/2026/09/ross-butler-marc-evan-jackson-join-sayani-gupta-in-arya-1237073178",
-      "title": "Ross Butler & Marc Evan Jackson Join Sayani Gupta In ‘Arya’",
-      "category": "movie_news",
-      "score": 75.53,
-      "freshness": 82.0,
-      "credibility": 96.0,
-      "audience_interest": 63.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.58,
-      "is_breaking": true,
-      "entities": [
-        "ross butler",
-        "marc evan jackson",
-        "join sayani gupta",
-        "arya",
-        "sayani gupta",
-        "delhi crime",
-        "neil tuli",
-        "gupta",
-        "indian",
-        "minnesota"
-      ],
-      "hook": "نقش‌های جدید در فیلم 'آریا': راس بلیتر و مارک ایوان جکسون",
-      "hooks": [
-        "سایه‌های جدید در 'آریا': بلیتر و جکسون در کنار سایانی گوتا",
-        "آریا با حضور راس بلیتر و مارک ایوان جکسون، داستانی نو"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "Ross Butler and Marc Evan Jackson join the cast of Arya."
-      ],
-      "status": "published",
-      "telegram_message_id": 118,
-      "published_at": "2026-09-11T05:14:17.257866+00:00",
-      "text": "نقش‌های جدید در فیلم 'آریا': راس بلیتر و مارک ایوان جکسون\n\n🎬 سایان گوتا، راس بلیتر و مارک ایوان جکسون در فیلم 'آریا'\n\nفیلم 'آریا' که توسط نیل تولی نوشته و کارگردانی شده، در آن سایانی گوتا نقش آریا، معلم پیانو انضباط‌پذیر، را بازی می‌کند.\n\nنقش‌های جدید راس بلیتر و مارک ایوان جکسون به فیلم اضافه می‌شود؛ آریا در شمال مینه‌سوتا مأموریتی را قبول می‌کند تا به نجات برسد.\n\n📌 نکات مهم:\n• نقش‌های راس بلیتر و مارک ایوان جکسون در فیلم 'آریا' اضافه شد.\n• فیلم 'آریا' توسط نیل تولی نوشته و کارگردانی شده و داستان معلم پیانو در شمال مینه‌سوتا را روایت می‌کند.\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/09/ross-butler-marc-evan-jackson-join-sayani-gupta-in-arya-1237073178",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "80bc9050e7ae30d170e7d703",
       "story_id": "ade7e7362659c609",
       "source": "Variety Film",
@@ -25965,6 +25915,64 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "e3660f9cd64f6cc0ebd44339",
+      "story_id": "59965246c79a2531",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film",
+        "Variety Film",
+        "Deadline",
+        "Variety"
+      ],
+      "multi_source_count": 4,
+      "url": "https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830",
+      "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+      "category": "movie_news",
+      "score": 95.79,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 68.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.95,
+      "is_breaking": true,
+      "entities": [
+        "hbo",
+        "a24",
+        "robert pattinson",
+        "primetime",
+        "sets",
+        "max streaming release",
+        "date you",
+        "directed",
+        "lance oppenheim",
+        "chris hansen",
+        "dateline",
+        "to catch",
+        "gets",
+        "date",
+        "friday"
+      ],
+      "hook": "روبرت پاتینسون در 'پریمتایم' به نمایش در HBO Max می‌رسد",
+      "hooks": [
+        "پریمتایم: فیلم مستند با حضور روبرت پاتینسون در HBO Max",
+        "روبرت پاتینسون در مستند 'پریمتایم' به دست HBO Max می‌رسد"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "پریمتایم در 28 ژانویه در HBO Max پخش می‌شود"
+      ],
+      "status": "published",
+      "telegram_message_id": 619,
+      "published_at": "2026-12-21T21:23:38.811584+00:00",
+      "text": "روبرت پاتینسون در 'پریمتایم' به نمایش در HBO Max می‌رسد\n\n🎬 روبرت پاتینسون در 'پریمتایم' به نمایش در HBO Max می‌رسد\n\nفیلم مستند 'پریمتایم' از شرکت A24، که در آن روبرت پاتینسون نقش اصلی را بازی می‌کند، در تاریخ 28 ژانویه در سرویس HBO Max در ایالات متحده به نمایش درمی‌آید.\nاین فیلم، کارگردان مستند لانس اوپنهایم، به دنبال کارآگاه کریس هانسن می‌گردد و پس از 125 روز از انتشار سینمایی، در 30 ژانویه ساعت 8 شب به صورت لاینر در شبکه HBO پخش خواهد شد.\n\n📌 نکات مهم:\n• پریمتایم در 28 ژانویه در HBO Max پخش می‌شود\n• پریمتایم در 30 ژانویه ساعت 8 شب در شبکه HBO پخش می‌شود\n\n✅ تأیید چندمنبعی: Deadline Film, Variety Film, Deadline, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26580,7 +26588,8 @@
     "83fdd3e21ddce845b1ab770a",
     "c7c67db34ae4bbc4ad40d94a",
     "3295cdef2756714b31cb0517",
-    "3427baf12d3a19bb54677b7d"
+    "3427baf12d3a19bb54677b7d",
+    "e3660f9cd64f6cc0ebd44339"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27195,11 +27204,12 @@
     "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
     "https://deadline.com/2026/12/jennifer-aniston-wraps-olivia-wilde-naughty-1237255325",
     "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
-    "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378"
+    "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378",
+    "https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 302,
+      "published": 303,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27264,7 +27274,7 @@
       "published": 53
     },
     "21": {
-      "published": 40
+      "published": 41
     },
     "23": {
       "published": 47
@@ -27331,64 +27341,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-11T21:48:55.592249+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Louis Garrel And Harry Lawtey Join Jeremy Allen White In Ben Stiller-Directed ‘Airman’ From Laika Live-Action And A24",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-12T02:06:32.846127+00:00",
       "version": 2,
@@ -30346,6 +30298,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-21T21:23:38.811707+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 410,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30960,9 +30970,121 @@
     "c7f314a18c3843eb",
     "f8b7a9f7e9847a36",
     "c0d797920153e998",
-    "d449def0ba8700ea"
+    "d449def0ba8700ea",
+    "59965246c79a2531"
   ],
   "entity_memory": {
+    "hbo": {
+      "count": 2,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "friday": {
+      "count": 2,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "directed": {
+      "count": 2,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "robert pattinson": {
+      "count": 6,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "a24": {
+      "count": 8,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "primetime": {
+      "count": 1,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "sets": {
+      "count": 1,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "max streaming release": {
+      "count": 1,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "date you": {
+      "count": 1,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "lance oppenheim": {
+      "count": 1,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "chris hansen": {
+      "count": 1,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "dateline": {
+      "count": 1,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "to catch": {
+      "count": 1,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "gets": {
+      "count": 1,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "date": {
+      "count": 1,
+      "last_seen": "2026-12-21T21:23:38.811621+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "universal": {
       "count": 2,
       "last_seen": "2026-12-21T18:34:51.907935+00:00",
@@ -31415,13 +31537,6 @@
         "movie_news"
       ]
     },
-    "hbo": {
-      "count": 1,
-      "last_seen": "2026-12-20T10:40:15.235575+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "zendaya": {
       "count": 1,
       "last_seen": "2026-12-20T10:40:15.235575+00:00",
@@ -31624,13 +31739,6 @@
       ]
     },
     "obsession": {
-      "count": 1,
-      "last_seen": "2026-12-19T19:59:54.429784+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "friday": {
       "count": 1,
       "last_seen": "2026-12-19T19:59:54.429784+00:00",
       "categories": [
@@ -32418,13 +32526,6 @@
       ]
     },
     "ebenezer": {
-      "count": 1,
-      "last_seen": "2026-12-17T18:09:52.127201+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "directed": {
       "count": 1,
       "last_seen": "2026-12-17T18:09:52.127201+00:00",
       "categories": [
@@ -33627,14 +33728,6 @@
         "actors_directors"
       ]
     },
-    "robert pattinson": {
-      "count": 5,
-      "last_seen": "2026-12-14T04:03:53.673680+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
     "james bond casting": {
       "count": 1,
       "last_seen": "2026-12-14T04:03:53.673680+00:00",
@@ -33707,15 +33800,6 @@
         "box_office"
       ]
     },
-    "a24": {
-      "count": 7,
-      "last_seen": "2026-12-14T00:28:29.741639+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors",
-        "box_office"
-      ]
-    },
     "opens": {
       "count": 1,
       "last_seen": "2026-12-14T00:28:29.741639+00:00",
@@ -33742,76 +33826,6 @@
       "last_seen": "2026-12-14T00:28:29.741639+00:00",
       "categories": [
         "box_office"
-      ]
-    },
-    "screen average jesse": {
-      "count": 1,
-      "last_seen": "2026-12-14T00:28:29.741639+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "uncut gems": {
-      "count": 1,
-      "last_seen": "2026-12-14T00:28:29.741639+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "marty supreme": {
-      "count": 1,
-      "last_seen": "2026-12-14T00:28:29.741639+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "december": {
-      "count": 2,
-      "last_seen": "2026-12-13T19:47:49.109686+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "lee majors dies": {
-      "count": 1,
-      "last_seen": "2026-12-13T19:47:49.109686+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "star was": {
-      "count": 1,
-      "last_seen": "2026-12-13T19:47:49.109686+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "actor lee majors": {
-      "count": 1,
-      "last_seen": "2026-12-13T19:47:49.109686+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "the big valley": {
-      "count": 1,
-      "last_seen": "2026-12-13T19:47:49.109686+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "faith": {
-      "count": 1,
-      "last_seen": "2026-12-13T19:47:49.109686+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "born harvey lee": {
-      "count": 1,
-      "last_seen": "2026-12-13T19:47:49.109686+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
