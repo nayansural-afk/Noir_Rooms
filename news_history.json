@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "80bc9050e7ae30d170e7d703",
-      "story_id": "ade7e7362659c609",
-      "source": "Variety Film",
-      "sources": [
-        "Variety Film",
-        "Variety"
-      ],
-      "multi_source_count": 2,
-      "url": "https://variety.com/2026/film/awards/sian-heder-being-heumann-tiff-apple-oscars-contender-1236858078",
-      "title": "TIFF Opens With Siân Heder’s Crowd-Pleasing ‘Being Heumann’ — and Apple Has Its Next Oscar Contender",
-      "category": "actors_directors",
-      "score": 72.49,
-      "freshness": 92.0,
-      "credibility": 96.0,
-      "audience_interest": 63.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": false,
-      "entities": [
-        "oscar",
-        "opens with",
-        "heder",
-        "crowd",
-        "pleasing",
-        "being heumann",
-        "apple has its",
-        "next oscar contender",
-        "new york",
-        "judy heumann",
-        "there",
-        "just"
-      ],
-      "hook": "سینمای 'Being Heumann' در TIFF، پیامی قدرتمند از عدالت اجتماعی",
-      "hooks": [
-        "فیلم 'Being Heumann' در جشنواره TIFF، واکنش‌های قوی",
-        "سینمای Siân Heder در TIFF، پیغام‌دار و الهام‌بخش"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "Being Heumann در TIFF به‌عنوان فیلمی که استقبال زیادی داشت، معرفی شد"
-      ],
-      "status": "published",
-      "telegram_message_id": 119,
-      "published_at": "2026-09-11T09:08:00.067929+00:00",
-      "text": "سینمای 'Being Heumann' در TIFF، پیامی قدرتمند از عدالت اجتماعی\n\n🎬 سینمای 'Being Heumann' در TIFF: پیغام عدالت اجتماعی در صحنه‌ی واقعی\n\nفیلم 'Being Heumann' در جشنواره TIFF به نمایش گذاشته شد و با صحنه‌ای در خیابان نیویورک که مانع از عبور جودی هومن از آن می‌شود، تماشاگران را مجذوب کرد.\nسینماستری سِیان هدر در این اثر، در کنار حضور جودی هومن در ویلچر، پیام عدالت اجتماعی را به‌صورت بصری و احساسی منتقل می‌کند؛ در عین حال، اپل اعلام کرده است که این فیلم، یکی از نامزدهای احتمالی برای جایزه اسکار آینده است.\n\n📌 نکات مهم:\n• سینمای 'Being Heumann' در جشنواره TIFF نمایش داده شد\n• اپل اعلام کرده است که این فیلم، یکی از نامزدهای احتمالی برای جایزه اسکار آینده است\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/awards/sian-heder-being-heumann-tiff-apple-oscars-contender-1236858078",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "4148bb69c6d804d6c0619b90",
       "story_id": "81f56796fa7d4a85",
       "source": "Variety Film",
@@ -25973,6 +25920,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "428cf54bcb6ba6eb43c1ddf6",
+      "story_id": "294e4c038396f7db",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film",
+        "Deadline"
+      ],
+      "multi_source_count": 2,
+      "url": "https://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646",
+      "title": "‘Project Hail Mary’: Read The Screenplay That Turned A Mission To Save Humanity Into An Intergalactic Buddy Comedy, And A Blockbuster",
+      "category": "actors_directors",
+      "score": 79.69,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 71.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "ryan gosling",
+        "project hail mary",
+        "read the screenplay",
+        "that turned",
+        "mission to save",
+        "humanity into an",
+        "intergalactic buddy comedy",
+        "blockbuster deadline",
+        "read",
+        "screenplay",
+        "amazon",
+        "studios"
+      ],
+      "hook": "سفر فضایی به کمدی دوستانه: پروژه هیل ماری",
+      "hooks": [
+        "سینما و کمدی در فضا: پروژه هیل ماری",
+        "سفر نجات بشریت به کمدی فضایی"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "این فیلم بزرگترین موفقیت در بکس آفیس Amazon MGM Studios بود"
+      ],
+      "status": "published",
+      "telegram_message_id": 620,
+      "published_at": "2026-12-21T23:22:40.389432+00:00",
+      "text": "سفر فضایی به کمدی دوستانه: پروژه هیل ماری\n\n🎬 پروژه هیل ماری: نجات بشریت به کمدی فضایی\n\nدر این فیلم، نویسنده Drew Goddard و کارگردانان Phil Lord و Christopher Miller، ما را به یک ماجراجویی فضایی می‌برند که به کمدی دوستانه تبدیل می‌شود.\nبا بازی Ryan Gosling، Sandra Hüller و James Ortiz، این اثر در مارس منتشر شد و بزرگترین موفقیت در بکس آفیس Amazon MGM Studios شد.\n\n📌 نکات مهم:\n• نویسنده: Drew Goddard\n• کارگردانان: Phil Lord و Christopher Miller\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26589,7 +26589,8 @@
     "c7c67db34ae4bbc4ad40d94a",
     "3295cdef2756714b31cb0517",
     "3427baf12d3a19bb54677b7d",
-    "e3660f9cd64f6cc0ebd44339"
+    "e3660f9cd64f6cc0ebd44339",
+    "428cf54bcb6ba6eb43c1ddf6"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27205,7 +27206,8 @@
     "https://deadline.com/2026/12/jennifer-aniston-wraps-olivia-wilde-naughty-1237255325",
     "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
     "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378",
-    "https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830"
+    "https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830",
+    "https://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646"
   ],
   "category_stats": {
     "movie_news": {
@@ -27215,7 +27217,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 259,
+      "published": 260,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27277,7 +27279,7 @@
       "published": 41
     },
     "23": {
-      "published": 47
+      "published": 48
     },
     "3": {
       "published": 6
@@ -27341,64 +27343,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-12T02:06:32.846127+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-12T06:17:01.497921+00:00",
       "version": 2,
@@ -30356,6 +30300,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-21T23:22:40.389558+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 409,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30971,9 +30973,96 @@
     "f8b7a9f7e9847a36",
     "c0d797920153e998",
     "d449def0ba8700ea",
-    "59965246c79a2531"
+    "59965246c79a2531",
+    "294e4c038396f7db"
   ],
   "entity_memory": {
+    "project hail mary": {
+      "count": 2,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "amazon": {
+      "count": 3,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "read": {
+      "count": 2,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "ryan gosling": {
+      "count": 1,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "read the screenplay": {
+      "count": 1,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "that turned": {
+      "count": 1,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "mission to save": {
+      "count": 1,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "humanity into an": {
+      "count": 1,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "intergalactic buddy comedy": {
+      "count": 1,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "blockbuster deadline": {
+      "count": 1,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "screenplay": {
+      "count": 1,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "studios": {
+      "count": 1,
+      "last_seen": "2026-12-21T23:22:40.389479+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "hbo": {
       "count": 2,
       "last_seen": "2026-12-21T21:23:38.811621+00:00",
@@ -31859,13 +31948,6 @@
         "actors_directors"
       ]
     },
-    "project hail mary": {
-      "count": 1,
-      "last_seen": "2026-12-19T14:51:09.489089+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "starfighter": {
       "count": 1,
       "last_seen": "2026-12-19T14:51:09.489089+00:00",
@@ -32217,14 +32299,6 @@
         "movie_news"
       ]
     },
-    "amazon": {
-      "count": 2,
-      "last_seen": "2026-12-18T11:01:37.032400+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
     "james bond": {
       "count": 5,
       "last_seen": "2026-12-18T11:01:37.032400+00:00",
@@ -32263,13 +32337,6 @@
       ]
     },
     "more": {
-      "count": 1,
-      "last_seen": "2026-12-18T11:01:37.032400+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "read": {
       "count": 1,
       "last_seen": "2026-12-18T11:01:37.032400+00:00",
       "categories": [
@@ -33761,71 +33828,6 @@
       "last_seen": "2026-12-14T04:03:53.673680+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "could imagine": {
-      "count": 1,
-      "last_seen": "2026-12-14T04:03:53.673680+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "says christina ricci": {
-      "count": 1,
-      "last_seen": "2026-12-14T04:03:53.673680+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "turns": {
-      "count": 1,
-      "last_seen": "2026-12-14T04:03:53.673680+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "the debut": {
-      "count": 2,
-      "last_seen": "2026-12-14T00:28:29.741639+00:00",
-      "categories": [
-        "movie_news",
-        "box_office"
-      ]
-    },
-    "eisenberg": {
-      "count": 2,
-      "last_seen": "2026-12-14T00:28:29.741639+00:00",
-      "categories": [
-        "movie_news",
-        "box_office"
-      ]
-    },
-    "opens": {
-      "count": 1,
-      "last_seen": "2026-12-14T00:28:29.741639+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "limited release": {
-      "count": 1,
-      "last_seen": "2026-12-14T00:28:29.741639+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "scoring": {
-      "count": 1,
-      "last_seen": "2026-12-14T00:28:29.741639+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "second best per": {
-      "count": 1,
-      "last_seen": "2026-12-14T00:28:29.741639+00:00",
-      "categories": [
-        "box_office"
       ]
     }
   },
