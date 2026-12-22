@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "d07da20eb763d5a36a6134b0",
-      "story_id": "163c397d705d30cf",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.theguardian.com/film/2026/sep/11/naza-directors-film-israeli-intelligence-rachel-szor-yuval-abraham-",
-      "title": "‘They know the house they are bombing is full of children’: NAZA’s directors on their devastating film about Israeli intelligence",
-      "category": "movie_news",
-      "score": 77.71,
-      "freshness": 100.0,
-      "credibility": 94.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "hbo",
-        "they",
-        "israeli",
-        "rachel szor",
-        "yuval abraham",
-        "gazans",
-        "tel aviv",
-        "these",
-        "gaza",
-        "indirectly",
-        "guardian",
-        "szor"
-      ],
-      "hook": "سینمای NAZA: دروغ‌های هوش مصنوعی در نبردی بی‌رحم",
-      "hooks": [
-        "سینمای NAZA: نقش کوچک در قتل‌های بی‌پرده",
-        "NAZA: فیلمی که دروغ‌های هوش مصنوعی را نشان می‌دهد"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "این فیلم به‌صورت مستقیم نقش هوش مصنوعی در بمباران‌های گزه‌ای را نشان می‌دهد"
-      ],
-      "status": "published",
-      "telegram_message_id": 121,
-      "published_at": "2026-09-11T17:04:41.925195+00:00",
-      "text": "سینمای NAZA: دروغ‌های هوش مصنوعی در نبردی بی‌رحم\n\n🎬 NAZA: فیلمی که دروغ‌های هوش مصنوعی در نبردهای انسانی را آشکار می‌کند\n\nفیلم NAZA، ساخته ریکه سلور و یووال ابراهام، شهادت 24 فرد داخلی را جمع‌آوری می‌کند که در هدف‌گذاری خانه‌های گزه‌ای به صورت ریموت نقش داشتند.\nسینما با نمایش یک برج تاریک در تل‌آویو، نقش هوش مصنوعی در شناسایی سیگنال‌های تلفن و انتخاب ساختمان‌های مسکونی برای بمباران را نشان می‌دهد و مسئولیت‌های هزاران جان را به‌صورت غیرمستقیم بر عهده می‌گیرد.\n\n📌 نکات مهم:\n• فیلم NAZA توسط ریکه سلور و یووال ابراهام ساخته شده است\n• 24 شاهد داخلی در فیلم حضور دارند که به هدف‌گذاری خانه‌های گزه‌ای کمک کرده‌اند\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/sep/11/naza-directors-film-israeli-intelligence-rachel-szor-yuval-abraham-",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "d658604596934ca31d44ab9a",
       "story_id": "3c602f61bbcac671",
       "source": "The Hollywood Reporter",
@@ -25972,6 +25920,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "8e5889e31d49ab5b330a6513",
+      "story_id": "1948228c129970bc",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film"
+      ],
+      "multi_source_count": 1,
+      "url": "https://deadline.com/2026/12/peter-sorel-dead-set-photographer-1237256101",
+      "title": "Peter Sorel Dies: Set Photographer For ‘Cuckoo’s Next,’ ‘Close Encounters,’ ‘Die Hard,’ ‘Easy Rider’ & 100-Plus Other Pics Was 88",
+      "category": "movie_news",
+      "score": 75.53,
+      "freshness": 82.0,
+      "credibility": 96.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.58,
+      "is_breaking": true,
+      "entities": [
+        "oscar",
+        "peter sorel dies",
+        "set photographer for",
+        "cuckoo",
+        "next",
+        "close encounters",
+        "die hard",
+        "easy rider",
+        "plus other pics",
+        "peter sorel",
+        "one flew over",
+        "nest"
+      ],
+      "hook": "وفات عکاس ست، پیتر سورل، در سینمای جهان",
+      "hooks": [
+        "عکاس ست پیتر سورل درگذشت",
+        "پیتر سورل، عکاس ست، درگذشت"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "پیتر سورل عکاس ست برای فیلم‌های متعدد بود"
+      ],
+      "status": "published",
+      "telegram_message_id": 622,
+      "published_at": "2026-12-22T12:29:42.378092+00:00",
+      "text": "وفات عکاس ست، پیتر سورل، در سینمای جهان\n\n🎬 پیتر سورل، عکاس ست 88 ساله، درگذشت\n\nپیتر سورل، عکاس ست مشهور، درگذشت. او برای فیلم‌های برنده جایزه اسکار «One Flew Over the Cuckoo’s Nest» و دیگر آثار مانند «Die Hard»، «Close Encounters of the Third Kind» و «The Blues Brothers» عکس‌های ثابت گرفته بود.\n\nاو در ۱۵ دسامبر در شیکاگو درگذشت و ۸۸ ساله بود. گیلد بین‌المللی فیلم‌نامه‌نویسان، خبر را تأیید کرد.\n\n📌 نکات مهم:\n• پیتر سورل ۸۸ ساله بود\n• او برای فیلم‌های «One Flew Over the Cuckoo’s Nest»، «Die Hard» و «Close Encounters of the Third Kind» عکس گرفت\n• در ۱۵ دسامبر در شیکاگو درگذشت\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/peter-sorel-dead-set-photographer-1237256101",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26590,7 +26590,8 @@
     "3427baf12d3a19bb54677b7d",
     "e3660f9cd64f6cc0ebd44339",
     "428cf54bcb6ba6eb43c1ddf6",
-    "a8018b86e467c27d661adec2"
+    "a8018b86e467c27d661adec2",
+    "8e5889e31d49ab5b330a6513"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27208,11 +27209,12 @@
     "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378",
     "https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830",
     "https://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646",
-    "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone"
+    "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+    "https://deadline.com/2026/12/peter-sorel-dead-set-photographer-1237256101"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 304,
+      "published": 305,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27319,7 +27321,7 @@
       "published": 53
     },
     "12": {
-      "published": 14
+      "published": 15
     },
     "0": {
       "published": 21
@@ -27344,64 +27346,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-12T08:31:28.848051+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 406,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-12T10:28:52.921188+00:00",
       "version": 2,
@@ -30359,6 +30303,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-22T12:29:42.378207+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 409,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30976,9 +30978,99 @@
     "d449def0ba8700ea",
     "59965246c79a2531",
     "294e4c038396f7db",
-    "3f70f4a292c8f4ec"
+    "3f70f4a292c8f4ec",
+    "1948228c129970bc"
   ],
   "entity_memory": {
+    "close encounters": {
+      "count": 2,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "oscar": {
+      "count": 61,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news",
+        "awards_festivals",
+        "trailers_first_look"
+      ]
+    },
+    "die hard": {
+      "count": 4,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "peter sorel dies": {
+      "count": 1,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "set photographer for": {
+      "count": 1,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "cuckoo": {
+      "count": 1,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "next": {
+      "count": 1,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "easy rider": {
+      "count": 1,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "plus other pics": {
+      "count": 1,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "peter sorel": {
+      "count": 1,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "one flew over": {
+      "count": 1,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "nest": {
+      "count": 1,
+      "last_seen": "2026-12-22T12:29:42.378120+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "marvel": {
       "count": 5,
       "last_seen": "2026-12-22T02:01:46.996920+00:00",
@@ -31380,13 +31472,6 @@
       ]
     },
     "steven spielberg": {
-      "count": 1,
-      "last_seen": "2026-12-21T12:46:40.393427+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "close encounters": {
       "count": 1,
       "last_seen": "2026-12-21T12:46:40.393427+00:00",
       "categories": [
@@ -31855,16 +31940,6 @@
       "last_seen": "2026-12-19T19:59:54.429784+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "oscar": {
-      "count": 60,
-      "last_seen": "2026-12-19T19:59:54.429784+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "awards_festivals",
-        "trailers_first_look"
       ]
     },
     "thousand days": {
@@ -33746,14 +33821,6 @@
         "movie_news"
       ]
     },
-    "die hard": {
-      "count": 3,
-      "last_seen": "2026-12-14T08:57:16.186530+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
     "al leong": {
       "count": 3,
       "last_seen": "2026-12-14T08:57:16.186530+00:00",
@@ -33768,70 +33835,6 @@
       "categories": [
         "actors_directors",
         "movie_news"
-      ]
-    },
-    "leong": {
-      "count": 2,
-      "last_seen": "2026-12-14T08:57:16.186530+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "bill": {
-      "count": 2,
-      "last_seen": "2026-12-14T08:57:16.186530+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "excellent adventure": {
-      "count": 2,
-      "last_seen": "2026-12-14T08:57:16.186530+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "often": {
-      "count": 1,
-      "last_seen": "2026-12-14T08:57:16.186530+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "big trouble": {
-      "count": 1,
-      "last_seen": "2026-12-14T08:57:16.186530+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "little china": {
-      "count": 1,
-      "last_seen": "2026-12-14T08:57:16.186530+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "california": {
-      "count": 1,
-      "last_seen": "2026-12-14T08:57:16.186530+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "the six million": {
-      "count": 2,
-      "last_seen": "2026-12-14T06:53:03.590275+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "dollar man": {
-      "count": 2,
-      "last_seen": "2026-12-14T06:53:03.590275+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
