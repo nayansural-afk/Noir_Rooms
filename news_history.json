@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "4148bb69c6d804d6c0619b90",
-      "story_id": "81f56796fa7d4a85",
-      "source": "Variety Film",
-      "sources": [
-        "Variety Film",
-        "Variety"
-      ],
-      "multi_source_count": 2,
-      "url": "https://variety.com/2026/film/awards/tyler-hagan-toronto-film-fest-cmpa-feature-producer-award-1236858076",
-      "title": "‘In Alaska’ Producer Tyler Hagan Wins CMPA’s Feature Producer Indiescreen Award at Toronto Film Festival",
-      "category": "movie_news",
-      "score": 56.59,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": true,
-      "entities": [
-        "in alaska",
-        "producer tyler hagan",
-        "wins",
-        "feature producer indiescreen",
-        "award",
-        "toronto film festival",
-        "tyler hagan",
-        "experimental forest films",
-        "canadian media producers",
-        "association",
-        "feature film producer",
-        "indiescreen award"
-      ],
-      "hook": "تایلر هگان، برنده جایزه اندی‌سکین در تورنتو",
-      "hooks": [
-        "جایزه CMPA برای تولیدکننده‌ی ‘In Alaska’",
-        "تجربه‌ی برنده در جشنواره فیلم تورنتو"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "تایلر هگان برنده جایزه CMPA در تورنتو است"
-      ],
-      "status": "published",
-      "telegram_message_id": 120,
-      "published_at": "2026-09-11T13:05:08.413942+00:00",
-      "text": "تایلر هگان، برنده جایزه اندی‌سکین در تورنتو\n\n🎬 تایلر هگان، تولیدکننده‌ی ‘In Alaska’، برنده جایزه CMPA در تورنتو\n\nدر جشنواره فیلم تورنتو، تولیدکننده‌ی ‘In Alaska’، تایلر هگان، جایزه‌ی Feature Film Producer Indiescreen از انجمن تولیدکنندگان رسانه کانادا را کسب کرد. این افتخار در مراسم افتتاحیه 51م جشنواره، در هتل سوتون پلیس، در تاریخ 10 سپتامبر 2026 اعلام شد.\n\n📌 نکات مهم:\n• تایلر هگان، تولیدکننده‌ی ‘In Alaska’\n• جایزه Feature Film Producer Indiescreen از CMPA\n• مراسم در هتل سوتون پلیس، 10 سپتامبر 2026\n• جشنواره فیلم تورنتو 51م\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/awards/tyler-hagan-toronto-film-fest-cmpa-feature-producer-award-1236858076",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "d07da20eb763d5a36a6134b0",
       "story_id": "163c397d705d30cf",
       "source": "The Guardian",
@@ -25973,6 +25920,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "a8018b86e467c27d661adec2",
+      "story_id": "3f70f4a292c8f4ec",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+      "title": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+      "category": "movie_news",
+      "score": 60.0,
+      "freshness": 82.0,
+      "credibility": 94.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": true,
+      "entities": [
+        "marvel",
+        "what",
+        "inde navarrette",
+        "obsession",
+        "curry barker",
+        "bear",
+        "michael johnston",
+        "nikki",
+        "navarrette",
+        "learning",
+        "hollywood",
+        "in august"
+      ],
+      "hook": "نقش نادیده‌نیا در فیلم ترسناک Obsession، میلیاردها دلار به دست آورد",
+      "hooks": [
+        "از ناشناخته تا ستاره: سفر نادیده‌نیا در Obsession",
+        "Obsession: فیلمی که بودجه 750 هزار دلار را به 500 میلیون دلار تبدیل کرد"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "Obsession بیش از 500 میلیون دلار در سراسر جهان کسب کرد"
+      ],
+      "status": "published",
+      "telegram_message_id": 621,
+      "published_at": "2026-12-22T02:01:46.996885+00:00",
+      "text": "نقش نادیده‌نیا در فیلم ترسناک Obsession، میلیاردها دلار به دست آورد\n\n🎬 نقش نادیده‌نیا در Obsession، فیلمی که بودجه 750 هزار دلار را به 500 میلیون دلار تبدیل کرد\n\nفیلم ترسناک Obsession، نوشته و کارگردانی کرری بارکر، در سال جاری به‌عنوان یک اثر ترسناک-کمدی سیاه، بیش از 500 میلیون دلار در سراسر جهان کسب کرد. بودجهٔ 750 هزار دلار این فیلم، به‌سرعت تبدیل به یک پدیدهٔ تجاری شد.\nنادیه نواررت، بازیگر نقش نیکی، پس از این موفقیت، به‌عنوان ستارهٔ واقعی شناخته شد و در حال حاضر در نقش جدیدی در پروژهٔ مارول حضور دارد. او در مصاحبه‌ای دربارهٔ دورهٔ بی‌سرعت پس از فیلم و نقش آینده‌اش صحبت کرد.\n\n📌 نکات مهم:\n• فیلم Obsession بیش از 500 میلیون دلار درآمد داشت\n• بودجهٔ فیلم 750 هزار دلار بود\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26590,7 +26589,8 @@
     "3295cdef2756714b31cb0517",
     "3427baf12d3a19bb54677b7d",
     "e3660f9cd64f6cc0ebd44339",
-    "428cf54bcb6ba6eb43c1ddf6"
+    "428cf54bcb6ba6eb43c1ddf6",
+    "a8018b86e467c27d661adec2"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27207,11 +27207,12 @@
     "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
     "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378",
     "https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830",
-    "https://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646"
+    "https://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646",
+    "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 303,
+      "published": 304,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27309,7 +27310,7 @@
       "published": 13
     },
     "2": {
-      "published": 13
+      "published": 14
     },
     "13": {
       "published": 40
@@ -27343,64 +27344,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-12T06:17:01.497921+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 403,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-12T08:31:28.848051+00:00",
       "version": 2,
@@ -30358,6 +30301,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-22T02:01:46.996991+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 408,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -30974,9 +30975,99 @@
     "c0d797920153e998",
     "d449def0ba8700ea",
     "59965246c79a2531",
-    "294e4c038396f7db"
+    "294e4c038396f7db",
+    "3f70f4a292c8f4ec"
   ],
   "entity_memory": {
+    "marvel": {
+      "count": 5,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "obsession": {
+      "count": 2,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "hollywood": {
+      "count": 14,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "what": {
+      "count": 2,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "inde navarrette": {
+      "count": 1,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "curry barker": {
+      "count": 1,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "bear": {
+      "count": 1,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "michael johnston": {
+      "count": 1,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "nikki": {
+      "count": 1,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "navarrette": {
+      "count": 1,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "learning": {
+      "count": 1,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "in august": {
+      "count": 1,
+      "last_seen": "2026-12-22T02:01:46.996920+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "project hail mary": {
       "count": 2,
       "last_seen": "2026-12-21T23:22:40.389479+00:00",
@@ -31474,15 +31565,6 @@
         "movie_news"
       ]
     },
-    "marvel": {
-      "count": 4,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "box_office"
-      ]
-    },
     "box office": {
       "count": 3,
       "last_seen": "2026-12-20T17:34:25.003161+00:00",
@@ -31827,13 +31909,6 @@
         "actors_directors"
       ]
     },
-    "obsession": {
-      "count": 1,
-      "last_seen": "2026-12-19T19:59:54.429784+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "los angeles": {
       "count": 1,
       "last_seen": "2026-12-19T19:59:54.429784+00:00",
@@ -31925,14 +32000,6 @@
         "movie_news"
       ]
     },
-    "hollywood": {
-      "count": 13,
-      "last_seen": "2026-12-19T14:51:09.489089+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
     "star wars": {
       "count": 2,
       "last_seen": "2026-12-19T14:51:09.489089+00:00",
@@ -31949,13 +32016,6 @@
       ]
     },
     "starfighter": {
-      "count": 1,
-      "last_seen": "2026-12-19T14:51:09.489089+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "what": {
       "count": 1,
       "last_seen": "2026-12-19T14:51:09.489089+00:00",
       "categories": [
@@ -33770,62 +33830,6 @@
     "dollar man": {
       "count": 2,
       "last_seen": "2026-12-14T06:53:03.590275+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "the fall guy": {
-      "count": 2,
-      "last_seen": "2026-12-14T06:53:03.590275+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "majors": {
-      "count": 2,
-      "last_seen": "2026-12-14T06:53:03.590275+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "lee majors": {
-      "count": 1,
-      "last_seen": "2026-12-14T06:53:03.590275+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "james bond casting": {
-      "count": 1,
-      "last_seen": "2026-12-14T04:03:53.673680+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "real win": {
-      "count": 1,
-      "last_seen": "2026-12-14T04:03:53.673680+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ladies": {
-      "count": 1,
-      "last_seen": "2026-12-14T04:03:53.673680+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "because": {
-      "count": 1,
-      "last_seen": "2026-12-14T04:03:53.673680+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "least misogynistic man": {
-      "count": 1,
-      "last_seen": "2026-12-14T04:03:53.673680+00:00",
       "categories": [
         "actors_directors"
       ]
