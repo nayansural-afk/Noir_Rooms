@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "b60d693db96b6855453e1816",
-      "story_id": "d85dfabbdc598ead",
-      "source": "Variety Film",
-      "sources": [
-        "Variety Film",
-        "Variety"
-      ],
-      "multi_source_count": 2,
-      "url": "https://variety.com/2026/film/global/idda-toronto-platform-irene-dionisio-kino-produzioni-rai-1236859879",
-      "title": "TIFF Platform Competition Film ‘Idda’ Portrays Female Friendship, Grief and Memory Set on Sicily’s Mount Etna",
-      "category": "movie_news",
-      "score": 85.3,
-      "freshness": 92.0,
-      "credibility": 96.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": true,
-      "entities": [
-        "platform competition film",
-        "idda",
-        "portrays female friendship",
-        "grief",
-        "memory set",
-        "sicily",
-        "mount etna reaping",
-        "italian",
-        "toronto international film",
-        "festival",
-        "platform",
-        "english"
-      ],
-      "hook": "دوستی، غم و خاطره در اوج اتمه سیسیل",
-      "hooks": [
-        "فیلم ایدا: سفر در دل اتمه سیسیل",
-        "دوربین در اتمه: دوستی و رنج در ایدا"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فیلم ایدا در مسابقه Platform شرکت کرده"
-      ],
-      "status": "published",
-      "telegram_message_id": 130,
-      "published_at": "2026-09-13T13:05:09.053718+00:00",
-      "text": "دوستی، غم و خاطره در اوج اتمه سیسیل\n\n🎬 فیلم ایدا در تورنتو: دوستی، غم و خاطره بر اتمه سیسیل\n\nفیلم ایدا، ساخته‌ی ایرانیان، در مسابقه‌ی Platform در جشنواره‌ی تورنتو به نمایش درآمد.\n\nاین فیلم، که بر صحنه‌ی اتمه سیسیل ساخته شده، دوستی زنانه، غم و خاطره را به تصویر می‌کشد و برنده‌ی مسابقه‌ی Platform می‌تواند مستقیماً برای جایزه‌ی بهترین فیلم بین‌المللی اسکار نامزد شود.\n\n📌 نکات مهم:\n• فیلم ایدا در جشنواره تورنتو نمایش داده شد\n• فیلم برنده‌ی مسابقه Platform مستقیماً برای اسکار نامزد می‌شود\n• فیلم بر صحنه‌ی اتمه سیسیل ساخته شد\n• سینماپیشه‌های اصلی: ایرینه دیونیسیو و تکلا اینسلیا\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/global/idda-toronto-platform-irene-dionisio-kino-produzioni-rai-1236859879",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "76c1f88651539733545c50fc",
       "story_id": "594a4a01d6807597",
       "source": "Variety Film",
@@ -25978,6 +25925,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "9a97f2547367aa26ce630f9b",
+      "story_id": "d000788739b63bde",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
+      "title": "What happened next: the Anne Hathaway baby bump conspiracy theory",
+      "category": "movie_news",
+      "score": 59.0,
+      "freshness": 82.0,
+      "credibility": 94.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": true,
+      "entities": [
+        "what",
+        "anne hathaway",
+        "meghan",
+        "duchess",
+        "sussex",
+        "deciding",
+        "wear",
+        "shane gillis",
+        "october",
+        "french",
+        "in august",
+        "the end"
+      ],
+      "hook": "کشف راز پشت نظریهٔ کاذب بطن آنا هاثاوی",
+      "hooks": [
+        "آنا هاثاوی و نظریهٔ کاذب بطن",
+        "نظریهٔ کاذب بطن آنا هاثاوی"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "آنا هاثاوی در مراسم رونمایی حضور یافت"
+      ],
+      "status": "published",
+      "telegram_message_id": 630,
+      "published_at": "2026-12-23T21:44:59.858431+00:00",
+      "text": "کشف راز پشت نظریهٔ کاذب بطن آنا هاثاوی\n\n🎬 آنا هاثاوی: آیا واقعاً بطنش کاذب بود؟\n\nدر سال ۲۰۲۳، آنا هاثاوی در مراسم رونمایی فیلم خود حضور یافت و رسانه‌ها به سرعت به نظریهٔ کاذب بطن او پرداخته‌اند.\n\nاین ادعاها، همانند موارد مشابه با بیونسه و مگن، به بررسی نظارت بر بدن زنان می‌پردازد.\n\n📌 نکات مهم:\n• آنا هاثاوی در مراسم رونمایی حضور یافت\n• نظریهٔ کاذب بطن او به سرعت در رسانه‌ها پخش شد\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26604,7 +26603,8 @@
     "6b4bb7f0331145286411a153",
     "97d12b5fc2403bb4d1cfb261",
     "b1d622bfc517e624e2af412d",
-    "d776d758134563f714c08a67"
+    "d776d758134563f714c08a67",
+    "9a97f2547367aa26ce630f9b"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27230,11 +27230,12 @@
     "https://deadline.com/2026/12/digger-home-releae-date-1237256592",
     "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512",
     "https://www.hollywoodreporter.com/movies/movie-news/william-kennedy-dead-ironweed-novelist-screenwriter-1236782917",
-    "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making"
+    "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making",
+    "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 306,
+      "published": 307,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27299,7 +27300,7 @@
       "published": 53
     },
     "21": {
-      "published": 42
+      "published": 43
     },
     "23": {
       "published": 48
@@ -27366,64 +27367,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-14T00:28:29.741718+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 407,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-14T04:03:53.673782+00:00",
       "version": 2,
@@ -30381,6 +30324,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-23T21:44:59.858551+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "movie_news",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 409,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31006,9 +31007,96 @@
     "4ed9699c8d239ae8",
     "8eb7e1c4b56bdf7d",
     "6e80b54ac31c37d0",
-    "488a69fc7a383bad"
+    "488a69fc7a383bad",
+    "d000788739b63bde"
   ],
   "entity_memory": {
+    "what": {
+      "count": 3,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "in august": {
+      "count": 2,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "french": {
+      "count": 2,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "anne hathaway": {
+      "count": 1,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "meghan": {
+      "count": 1,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "duchess": {
+      "count": 1,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "sussex": {
+      "count": 1,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "deciding": {
+      "count": 1,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "wear": {
+      "count": 1,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "shane gillis": {
+      "count": 1,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "october": {
+      "count": 1,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the end": {
+      "count": 1,
+      "last_seen": "2026-12-23T21:44:59.858469+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "clint eastwood": {
       "count": 1,
       "last_seen": "2026-12-23T19:25:09.290823+00:00",
@@ -31687,14 +31775,6 @@
         "actors_directors"
       ]
     },
-    "what": {
-      "count": 2,
-      "last_seen": "2026-12-22T02:01:46.996920+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
     "inde navarrette": {
       "count": 1,
       "last_seen": "2026-12-22T02:01:46.996920+00:00",
@@ -31738,13 +31818,6 @@
       ]
     },
     "learning": {
-      "count": 1,
-      "last_seen": "2026-12-22T02:01:46.996920+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "in august": {
       "count": 1,
       "last_seen": "2026-12-22T02:01:46.996920+00:00",
       "categories": [
@@ -33117,13 +33190,6 @@
         "actors_directors"
       ]
     },
-    "french": {
-      "count": 1,
-      "last_seen": "2026-12-17T20:53:02.591493+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "seydoux": {
       "count": 1,
       "last_seen": "2026-12-17T20:53:02.591493+00:00",
@@ -33798,69 +33864,6 @@
       "last_seen": "2026-12-16T06:15:25.297840+00:00",
       "categories": [
         "trailers_first_look"
-      ]
-    },
-    "jamie dornan": {
-      "count": 1,
-      "last_seen": "2026-12-16T06:15:25.297840+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "kate winslet": {
-      "count": 1,
-      "last_seen": "2026-12-16T06:15:25.297840+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "anya taylor": {
-      "count": 1,
-      "last_seen": "2026-12-16T06:15:25.297840+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "andy serkis": {
-      "count": 1,
-      "last_seen": "2026-12-16T06:15:25.297840+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "peter jackson": {
-      "count": 1,
-      "last_seen": "2026-12-16T06:15:25.297840+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "serkis": {
-      "count": 1,
-      "last_seen": "2026-12-16T06:15:25.297840+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
-    "house": {
-      "count": 1,
-      "last_seen": "2026-12-16T04:04:25.154274+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "dragon": {
-      "count": 1,
-      "last_seen": "2026-12-16T04:04:25.154274+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "port talbot": {
-      "count": 1,
-      "last_seen": "2026-12-16T04:04:25.154274+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
