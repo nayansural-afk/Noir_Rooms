@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "5b3d4c8a09e66b1bd817ade9",
-      "story_id": "5232238ecd98cc95",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.theguardian.com/film/2026/sep/12/jeremy-thomas-producer-the-last-emperor-sexy-beast-dies",
-      "title": "Jeremy Thomas, British producer of The Last Emperor and Sexy Beast, dies aged 77",
-      "category": "movie_news",
-      "score": 71.26,
-      "freshness": 65.0,
-      "credibility": 94.0,
-      "audience_interest": 63.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "oscar",
-        "jeremy thomas",
-        "british",
-        "the last emperor",
-        "sexy beast",
-        "thomas",
-        "bernardo bertolucci",
-        "david cronenberg jeremy",
-        "high",
-        "rise",
-        "friday",
-        "oxfordshire"
-      ],
-      "hook": "سینمای بریتانیا از دست می‌دهد: جریمی توماس، ۷۷ ساله، درگذشت",
-      "hooks": [
-        "پروفسور تولید، جریمی توماس، درگذشت",
-        "سینمای جهان از دست می‌دهد: جریمی توماس، ۷۷ ساله"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "دوران درگذشت در خانهٔ روستایی‌اش در آکسفوردشای، در کنار خانواده"
-      ],
-      "status": "published",
-      "telegram_message_id": 134,
-      "published_at": "2026-09-14T09:09:54.308017+00:00",
-      "text": "سینمای بریتانیا از دست می‌دهد: جریمی توماس، ۷۷ ساله، درگذشت\n\n🎬 جریمی توماس، تهیه‌کنندهٔ برجستهٔ فیلم‌های «The Last Emperor» و «Sexy Beast»، درگذشت\n\nجریمی توماس، تهیه‌کنندهٔ بریتانیایی که با کارگردانان بزرگی چون برناردو برتوولی و دیوید کرونبرگ همکاری داشت، درگذشت. او برای فیلم‌هایی چون «Sexy Beast»، «High‑Rise» و برندهٔ چند جایزه اسکار «The Last Emperor» شناخته می‌شود و در روز جمعه در خانهٔ روستایی‌اش در آکسفوردشای، در کنار خانواده‌اش، آرام جان داد.\n\n📌 نکات مهم:\n• دوران عمر ۷۷ ساله\n• تولیدکنندهٔ فیلم‌های «Sexy Beast»، «High‑Rise» و «The Last Emperor»\n• همکاری با برناردو برتوولی و دیوید کرونبرگ\n• درگذشت در خانهٔ روستایی آکسفوردشای، در کنار خانواده\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/sep/12/jeremy-thomas-producer-the-last-emperor-sexy-beast-dies",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "cd6ebd64902280a9714cb1b3",
       "story_id": "d7a54e1e62adaa15",
       "source": "Variety Film",
@@ -25975,6 +25923,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "93db023e82516968f13e6fa0",
+      "story_id": "f3ae4a2ae9301d78",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+      "category": "actors_directors",
+      "score": 26.37,
+      "freshness": 65.0,
+      "credibility": 94.0,
+      "audience_interest": 71.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": true,
+      "entities": [
+        "oscar",
+        "clint eastwood",
+        "american",
+        "after",
+        "rawhide",
+        "eastwood",
+        "hollywood",
+        "arnold schwarzenegger",
+        "clint eastwood clint",
+        "share",
+        "his hollywood",
+        "susie arons"
+      ],
+      "hook": "کلینت استوود درگذشت: ستون سینمای آمریکا",
+      "hooks": [
+        "یک افسانهٔ سینما درگذشت",
+        "کلینت استوود، ستون سینمای آمریکا، درگذشت"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "کلینت استوود در ۹۶ سالگی درگذشت"
+      ],
+      "status": "published",
+      "telegram_message_id": 634,
+      "published_at": "2026-12-24T19:20:21.961251+00:00",
+      "text": "کلینت استوود درگذشت: ستون سینمای آمریکا\n\n🎬 کلینت استوود، ستون سینمای آمریکا، درگذشت در سن ۹۶ سالگی\n\nکلینت استوود، که در طول هشت دههٔ گذشته در سینمای آمریکا حضور داشت، در سن ۹۶ سالگی درگذشت. او پس از کار در سریال غربی 'Rawhide' به موفقیت‌های بزرگ در کارگردانی و بازیگری دست یافت. آرنولد شرواگر و دیگر هنرمندان از او تقدیر کردند و در بیانیهٔ خانواده، سوزی آرونز اعلام کرد که او در روز سه‌شنبه شب درگذشت.\n\n📌 نکات مهم:\n• کلینت استوود در ۹۶ سالگی درگذشت\n• سفرهٔ او در هشت دههٔ سینمای آمریکا\n• کار در سریال Rawhide\n• آرنولد شرواگر تقدیر کرد\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26605,7 +26605,8 @@
     "9a97f2547367aa26ce630f9b",
     "39ba51cf9272fd1791e244e2",
     "6cf838f60a79612136c0b74f",
-    "e1e7f26b646b8582879164ae"
+    "e1e7f26b646b8582879164ae",
+    "93db023e82516968f13e6fa0"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27235,7 +27236,8 @@
     "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
     "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
     "https://www.theguardian.com/film/live/2026/dec/23/clint-eastwood-death-reaction-cause-tributes-movies-live-updates",
-    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film"
+    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
+    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96"
   ],
   "category_stats": {
     "movie_news": {
@@ -27245,7 +27247,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 266,
+      "published": 267,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27316,7 +27318,7 @@
       "published": 25
     },
     "19": {
-      "published": 31
+      "published": 32
     },
     "22": {
       "published": 37
@@ -27371,64 +27373,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-14T22:10:35.080063+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-15T06:03:50.536411+00:00",
       "version": 2,
@@ -30386,6 +30330,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-24T19:20:21.961367+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 404,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31015,57 +31017,102 @@
     "d000788739b63bde",
     "82f6eb80c194d0d3",
     "63d49274d9d11dc0",
-    "38e698d266006e40"
+    "38e698d266006e40",
+    "f3ae4a2ae9301d78"
   ],
   "entity_memory": {
     "clint eastwood": {
-      "count": 4,
-      "last_seen": "2026-12-24T16:06:35.518614+00:00",
+      "count": 5,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
       "categories": [
         "actors_directors",
         "movie_news"
       ]
     },
     "clint eastwood clint": {
-      "count": 4,
-      "last_seen": "2026-12-24T16:06:35.518614+00:00",
+      "count": 5,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
       "categories": [
         "actors_directors",
         "movie_news"
       ]
     },
     "eastwood": {
-      "count": 4,
-      "last_seen": "2026-12-24T16:06:35.518614+00:00",
+      "count": 5,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
       "categories": [
         "actors_directors",
         "movie_news"
       ]
     },
     "american": {
-      "count": 4,
-      "last_seen": "2026-12-24T16:06:35.518614+00:00",
+      "count": 5,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
       "categories": [
         "actors_directors",
         "movie_news"
       ]
     },
     "share": {
-      "count": 4,
-      "last_seen": "2026-12-24T16:06:35.518614+00:00",
+      "count": 5,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
       "categories": [
         "actors_directors",
         "movie_news"
       ]
     },
     "oscar": {
-      "count": 63,
-      "last_seen": "2026-12-24T16:06:35.518614+00:00",
+      "count": 64,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
       "categories": [
         "actors_directors",
         "movie_news",
         "awards_festivals",
         "trailers_first_look"
+      ]
+    },
+    "hollywood": {
+      "count": 17,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "arnold schwarzenegger": {
+      "count": 3,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "after": {
+      "count": 1,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "rawhide": {
+      "count": 1,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "his hollywood": {
+      "count": 1,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "susie arons": {
+      "count": 1,
+      "last_seen": "2026-12-24T19:20:21.961286+00:00",
+      "categories": [
+        "actors_directors"
       ]
     },
     "spielberg": {
@@ -31110,14 +31157,6 @@
         "actors_directors"
       ]
     },
-    "hollywood": {
-      "count": 16,
-      "last_seen": "2026-12-24T12:13:24.576291+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
     "academy": {
       "count": 1,
       "last_seen": "2026-12-24T12:13:24.576291+00:00",
@@ -31158,14 +31197,6 @@
       "last_seen": "2026-12-24T12:13:24.576291+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "arnold schwarzenegger": {
-      "count": 2,
-      "last_seen": "2026-12-24T00:08:20.529392+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
       ]
     },
     "clint eastwood three": {
@@ -33849,34 +33880,6 @@
       "last_seen": "2026-12-16T15:52:30.741996+00:00",
       "categories": [
         "box_office"
-      ]
-    },
-    "nothing": {
-      "count": 1,
-      "last_seen": "2026-12-16T09:10:07.133963+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "allen hughes": {
-      "count": 1,
-      "last_seen": "2026-12-16T09:10:07.133963+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "emmy": {
-      "count": 1,
-      "last_seen": "2026-12-16T09:10:07.133963+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "depp": {
-      "count": 1,
-      "last_seen": "2026-12-16T09:10:07.133963+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
