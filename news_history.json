@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "df05aea4b8b249c8e2b6d6bb",
-      "story_id": "89ad29559346b7e8",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.theguardian.com/world/video/2026/sep/13/naza-directors-yuval-abraham-speech-venice-film-festival-video",
-      "title": "NAZA director says 'it's important Israelis watch this film' after win at Venice festival – video",
-      "category": "movie_news",
-      "score": 70.01,
-      "freshness": 65.0,
-      "credibility": 94.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "venice",
-        "israelis",
-        "yuval abraham",
-        "rachel szor",
-        "guardian",
-        "shot",
-        "tel aviv",
-        "israel",
-        "palestinian",
-        "gaza",
-        "abraham",
-        "isrealis"
-      ],
-      "hook": "فیلم NAZA برنده جایزه ویژه در ونیز؛ پیام مهم برای اسرائیلی‌ها",
-      "hooks": [
-        "فیلم NAZA در ونیز برنده شد؛ چرا باید اسرائیلی‌ها آن را ببینند؟",
-        "NAZA: فیلمی که در ونیز جایزه گرفت و پیام مهمی دارد"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "NAZA برنده جایزه ویژه هیئت داوران در جشنواره فیلم ونیز 83",
-        "NAZA سیستم‌های قتل عمدی اسرائیل بر روی شهروندان فلسطینی در غزه را نشان می‌دهد"
-      ],
-      "status": "published",
-      "telegram_message_id": 137,
-      "published_at": "2026-09-14T20:17:21.101376+00:00",
-      "text": "فیلم NAZA برنده جایزه ویژه در ونیز؛ پیام مهم برای اسرائیلی‌ها\n\n🎬 فیلم NAZA برنده جایزه ویژه در جشنواره ونیز؛ پیام مهم برای اسرائیلی‌ها\n\nفیلم NAZA، ساخته یوفال ابراهام و رچل سوز، در جشنواره فیلم ونیز 83، جایزه ویژه هیئت داوران را کسب کرد. این فیلم در شب، از بالای پشت‌بام‌های تل‌آویو، سیستم‌های قتل عمدی اسرائیل بر روی شهروندان فلسطینی در غزه را نشان می‌دهد و در سخنرانی برنده، ابراهام تأکید کرد که اسرائیلی‌ها باید آن را ببینند.\n\n📌 نکات مهم:\n• NAZA برنده جایزه ویژه هیئت داوران در جشنواره فیلم ونیز 83\n• NAZA سیستم‌های قتل عمدی اسرائیل بر روی شهروندان فلسطینی در غزه را نشان می‌دهد\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/world/video/2026/sep/13/naza-directors-yuval-abraham-speech-venice-film-festival-video",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "390ff7e02b39d49e9fd518c2",
       "story_id": "15f146be29b1d7c5",
       "source": "The Guardian",
@@ -25967,6 +25914,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "32946ddc2375c21226dd5e5c",
+      "story_id": "d028e07cd1896920",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film"
+      ],
+      "multi_source_count": 1,
+      "url": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987",
+      "title": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
+      "category": "movie_news",
+      "score": 65.04,
+      "freshness": 65.0,
+      "credibility": 96.0,
+      "audience_interest": 60.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.58,
+      "is_breaking": false,
+      "entities": [
+        "marvel",
+        "jonathan majors",
+        "wait",
+        "support",
+        "watch",
+        "avengers",
+        "doomsday",
+        "despite marvel firing",
+        "kang",
+        "like",
+        "see how they",
+        "put it all"
+      ],
+      "hook": "مژدهای جانی‌تان اوضاع مارول و دیدن 'آواترز: دوومسید'",
+      "hooks": [
+        "جانی‌تان در انتظار دیدن 'آواترز: دوومسید'",
+        "مارول او را اخراج کرد، او می‌خواهد فیلم را ببینند"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "جانی‌تان می‌خواهد فیلم 'آواترز: دوومسید' را ببینند"
+      ],
+      "status": "published",
+      "telegram_message_id": 637,
+      "published_at": "2026-12-25T11:59:50.505219+00:00",
+      "text": "مژدهای جانی‌تان اوضاع مارول و دیدن 'آواترز: دوومسید'\n\n🎬 جانی‌تان: مشتاق دیدن 'آواترز: دوومسید' پس از اخراج از نقش کنگ\n\nجانی‌تان در مصاحبه ویدئویی با TMZ اعلام کرد که مشتاق دیدن فیلم 'آواترز: دوومسید' است، فیلمی که فقط به دلیل اخراج او از نقش کنگ در مارول وجود دارد.\nاو گفت که می‌خواهد ببینند چگونه این اثر را ترکیب کرده‌اند و از حضور خود در نقش کنگ یاد می‌کند.\n\n📌 نکات مهم:\n• جانی‌تان می‌خواهد فیلم 'آواترز: دوومسید' را ببینند\n• مارول او را از نقش کنگ اخراج کرد\n• او در نقش کنگ ظاهر شد\n• او می‌خواهد ببینند چگونه فیلم را ترکیب کرده‌اند\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26600,7 +26599,8 @@
     "e1e7f26b646b8582879164ae",
     "93db023e82516968f13e6fa0",
     "023c06d51572b397ae7dd8f5",
-    "4c798dc0b53eed61a86d8cda"
+    "4c798dc0b53eed61a86d8cda",
+    "32946ddc2375c21226dd5e5c"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27233,11 +27233,12 @@
     "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
     "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
     "https://www.thewrap.com/creative-content/movies/best-2026-netflix-original-movies-ranked",
-    "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188"
+    "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188",
+    "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 309,
+      "published": 310,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27287,7 +27288,7 @@
       "published": 18
     },
     "11": {
-      "published": 27
+      "published": 28
     },
     "14": {
       "published": 23
@@ -27369,64 +27370,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-15T13:06:43.619728+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "trailers_first_look",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-15T14:56:57.778162+00:00",
       "version": 2,
@@ -30384,6 +30327,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-25T11:59:50.505339+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 With $6.42 Million as ‘Violent Night 2’ Opens to $3 Million on Friday",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 408,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31016,9 +31017,101 @@
     "38e698d266006e40",
     "f3ae4a2ae9301d78",
     "2b1a7e47c82a7993",
-    "3089f4b423e88bc5"
+    "3089f4b423e88bc5",
+    "d028e07cd1896920"
   ],
   "entity_memory": {
+    "marvel": {
+      "count": 7,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "avengers": {
+      "count": 10,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "movie_news",
+        "box_office",
+        "actors_directors"
+      ]
+    },
+    "doomsday": {
+      "count": 10,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "movie_news",
+        "box_office",
+        "actors_directors"
+      ]
+    },
+    "watch": {
+      "count": 2,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "trailers_first_look",
+        "movie_news"
+      ]
+    },
+    "jonathan majors": {
+      "count": 1,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "wait": {
+      "count": 1,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "support": {
+      "count": 1,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "despite marvel firing": {
+      "count": 1,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "kang": {
+      "count": 1,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "like": {
+      "count": 1,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "see how they": {
+      "count": 1,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "put it all": {
+      "count": 1,
+      "last_seen": "2026-12-25T11:59:50.505255+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "frieren": {
       "count": 1,
       "last_seen": "2026-12-25T00:01:25.633754+00:00",
@@ -31703,15 +31796,6 @@
         "actors_directors"
       ]
     },
-    "marvel": {
-      "count": 6,
-      "last_seen": "2026-12-22T21:45:49.581417+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "box_office"
-      ]
-    },
     "disney": {
       "count": 6,
       "last_seen": "2026-12-22T21:45:49.581417+00:00",
@@ -31728,24 +31812,6 @@
         "movie_news",
         "actors_directors",
         "box_office"
-      ]
-    },
-    "avengers": {
-      "count": 9,
-      "last_seen": "2026-12-22T21:45:49.581417+00:00",
-      "categories": [
-        "movie_news",
-        "box_office",
-        "actors_directors"
-      ]
-    },
-    "doomsday": {
-      "count": 9,
-      "last_seen": "2026-12-22T21:45:49.581417+00:00",
-      "categories": [
-        "movie_news",
-        "box_office",
-        "actors_directors"
       ]
     },
     "part three": {
@@ -33621,13 +33687,6 @@
         "trailers_first_look"
       ]
     },
-    "watch": {
-      "count": 1,
-      "last_seen": "2026-12-17T15:35:14.682976+00:00",
-      "categories": [
-        "trailers_first_look"
-      ]
-    },
     "window between us": {
       "count": 1,
       "last_seen": "2026-12-17T11:30:56.122472+00:00",
@@ -33822,62 +33881,6 @@
       "last_seen": "2026-12-16T23:18:17.572946+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "set for desert": {
-      "count": 1,
-      "last_seen": "2026-12-16T23:18:17.572946+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "palm achievement prize": {
-      "count": 1,
-      "last_seen": "2026-12-16T23:18:17.572946+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "kikuyu land": {
-      "count": 1,
-      "last_seen": "2026-12-16T21:28:49.230122+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "wins outstanding documentary": {
-      "count": 1,
-      "last_seen": "2026-12-16T21:28:49.230122+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "feature and audience": {
-      "count": 1,
-      "last_seen": "2026-12-16T21:28:49.230122+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "award at anchorage": {
-      "count": 1,
-      "last_seen": "2026-12-16T21:28:49.230122+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "film festival the": {
-      "count": 1,
-      "last_seen": "2026-12-16T21:28:49.230122+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "anchorage international film": {
-      "count": 1,
-      "last_seen": "2026-12-16T21:28:49.230122+00:00",
-      "categories": [
-        "movie_news"
       ]
     }
   },
