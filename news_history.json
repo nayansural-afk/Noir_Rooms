@@ -2,59 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "6c0d9d73b28b4a99a6be988d",
-      "story_id": "c1a3867d64eb63ec",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film",
-        "Deadline"
-      ],
-      "multi_source_count": 2,
-      "url": "https://deadline.com/2026/09/patricio-guzman-dead-documentary-director-chile-85-1237105061",
-      "title": "Patricio Guzmán Dies: Documentarian Who Chronicled Chile’s Turbulent Modern History Was 85",
-      "category": "actors_directors",
-      "score": 80.15,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 66.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.72,
-      "is_breaking": true,
-      "entities": [
-        "cannes",
-        "patricio",
-        "dies",
-        "documentarian who chronicled",
-        "chile",
-        "turbulent modern history",
-        "chilean",
-        "the battle",
-        "the cordillera",
-        "dreams",
-        "paris",
-        "september"
-      ],
-      "hook": "موت پاتریکیو گوزمان، مستندساز برنده جایزه کنس",
-      "hooks": [
-        "پاتریکیو گوزمان، مستندساز برنده کنس، درگذشت",
-        "مستندساز برنده کنس، پاتریکیو گوزمان، درگذشت"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "مستندساز برنده جایزه کنس، پاتریکیو گوزمان درگذشت"
-      ],
-      "status": "published",
-      "telegram_message_id": 145,
-      "published_at": "2026-09-16T13:07:30.711148+00:00",
-      "text": "موت پاتریکیو گوزمان، مستندساز برنده جایزه کنس\n\n🎬 مستندساز برنده کنس، پاتریکیو گوزمان درگذشت\n\nپاتریکیو گوزمان، مستندساز برجسته شیلی، در تاریخ ۱۵ سپتامبر در پاریس درگذشت. او ۸۵ ساله بود. گوزمان، که در سال ۱۹۴۱ در شیلی تولد یافت، آثار برجسته‌ای چون 'جنگ شیلی' و 'کوردیلا دِیُام' را خلق کرد و به عنوان یکی از مهم‌ترین کارگردانان مستند لاتین شناخته می‌شود.\n\n📌 نکات مهم:\n• درگذشت در پاریس در ۱۵ سپتامبر\n• تولد ۱۱ آگوست ۱۹۴۱ در شیلی\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/09/patricio-guzman-dead-documentary-director-chile-85-1237105061",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "284207ec4c2f9d18d2be09d0",
       "story_id": "fdab982a3c68eaf8",
       "source": "TheWrap",
@@ -25968,6 +25915,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "bd0e23604e7e87f7b15e5fb2",
+      "story_id": "afa9dcfcd908502e",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752",
+      "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
+      "category": "actors_directors",
+      "score": 72.95,
+      "freshness": 100.0,
+      "credibility": 96.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": false,
+      "entities": [
+        "werwulf",
+        "composer",
+        "using medieval instruments",
+        "create",
+        "otherworldly",
+        "sound",
+        "teaming with robert",
+        "eggers",
+        "romeo",
+        "juliet",
+        "night",
+        "robin carolan"
+      ],
+      "hook": "موسیقی‌ساز رُبِی کارلین و ربات اگرز، دو دوست فانتزی در دنیای میانه‌دور",
+      "hooks": [
+        "سازهای قدیمی، صدای دیگرجهانی، و دو دوست در سینما",
+        "ربِی کارلین و ربات اگرز، دو خلاق در دنیای میانه"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "Robin Carolan از سازهای میانه‌دور برای خلق صدای دیگرجهانی استفاده می‌کند"
+      ],
+      "status": "published",
+      "telegram_message_id": 645,
+      "published_at": "2026-12-26T20:35:44.237870+00:00",
+      "text": "موسیقی‌ساز رُبِی کارلین و ربات اگرز، دو دوست فانتزی در دنیای میانه‌دور\n\n🎬 موسیقی‌ساز رُبِی کارلین، با ربات اگرز، صدای دیگرجهانی میانه‌دور را خلق می‌کند\n\nموسیقی‌ساز رُبِی کارلین، که در فیلم \"Werwulf\" نقش مهمی داشت، با استفاده از سازهای قدیمی و میانه‌دور، صدایی دیگرجهانی خلق می‌کند. او و کارگردان \"Romeo & Juliet\" ربات اگرز، که علاقه مشترک به فولکلور و تاریخ میانه‌دور دارند، به سرعت دوست شد و برای پروژه جدید همکاری کردند.\n\n📌 نکات مهم:\n• Robin Carolan از سازهای میانه‌دور برای خلق صدای دیگرجهانی استفاده می‌کند\n• Robin Carolan و Robert Eggers برای فیلم \"Romeo & Juliet\" دوباره همکاری می‌کنند\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26609,7 +26609,8 @@
     "227afd34881c7708f74ff96b",
     "88e8fbd229c7172cc291b41f",
     "4dfdcc5e730f9af41c960b3b",
-    "eea59889db3f6a4f5045c2a4"
+    "eea59889db3f6a4f5045c2a4",
+    "bd0e23604e7e87f7b15e5fb2"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27250,7 +27251,8 @@
     "https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071",
     "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527",
     "https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434",
-    "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo"
+    "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo",
+    "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752"
   ],
   "category_stats": {
     "movie_news": {
@@ -27260,7 +27262,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 272,
+      "published": 273,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27316,7 +27318,7 @@
       "published": 30
     },
     "20": {
-      "published": 53
+      "published": 54
     },
     "21": {
       "published": 45
@@ -27386,64 +27388,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-16T19:15:25.747376+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 407,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-16T21:28:49.230205+00:00",
       "version": 2,
@@ -30401,6 +30345,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-26T20:35:44.237984+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Love Island USA’ Winner Amaya Espinal Makes Movie Acting Debut In Comedy ‘One Last Bad Decision’",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 412,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31041,9 +31043,94 @@
     "fcddc5a3b004acc9",
     "d6a3d0ce36df99fb",
     "6134ce327884c0e4",
-    "ace497882c2f8078"
+    "ace497882c2f8078",
+    "afa9dcfcd908502e"
   ],
   "entity_memory": {
+    "werwulf": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "composer": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "using medieval instruments": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "create": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "otherworldly": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "sound": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "teaming with robert": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "eggers": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "romeo": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "juliet": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "night": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "robin carolan": {
+      "count": 1,
+      "last_seen": "2026-12-26T20:35:44.237906+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "musicians": {
       "count": 1,
       "last_seen": "2026-12-26T17:53:57.147819+00:00",
@@ -33822,93 +33909,6 @@
       "categories": [
         "actors_directors",
         "movie_news"
-      ]
-    },
-    "they": {
-      "count": 2,
-      "last_seen": "2026-12-18T11:01:37.032400+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
-    "braddies": {
-      "count": 1,
-      "last_seen": "2026-12-18T11:01:37.032400+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "peter bradshaw": {
-      "count": 1,
-      "last_seen": "2026-12-18T11:01:37.032400+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "more": {
-      "count": 1,
-      "last_seen": "2026-12-18T11:01:37.032400+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "these": {
-      "count": 1,
-      "last_seen": "2026-12-18T11:01:37.032400+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "guardian film": {
-      "count": 1,
-      "last_seen": "2026-12-18T11:01:37.032400+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "jeff bezos": {
-      "count": 1,
-      "last_seen": "2026-12-18T11:01:37.032400+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "lionsgate": {
-      "count": 2,
-      "last_seen": "2026-12-17T23:29:09.389402+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "deadline": {
-      "count": 2,
-      "last_seen": "2026-12-17T23:29:09.389402+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "dylan": {
-      "count": 1,
-      "last_seen": "2026-12-17T23:29:09.389402+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "brien reteaming with": {
-      "count": 1,
-      "last_seen": "2026-12-17T23:29:09.389402+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "send help": {
-      "count": 1,
-      "last_seen": "2026-12-17T23:29:09.389402+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
