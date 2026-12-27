@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "5c48fe315e9be852a79b982d",
-      "story_id": "24f34bc7ed04f6e9",
-      "source": "Deadline",
-      "sources": [
-        "Deadline"
-      ],
-      "multi_source_count": 1,
-      "url": "https://deadline.com/2026/09/jia-zhangke-pingyao-film-festival-spring-in-a-small-town-1237106295",
-      "title": "Pingyao Film Festival Unveils 10th Edition Line-up; ‘Spring In A Small Town’ Set As Opening Film",
-      "category": "movie_news",
-      "score": 77.44,
-      "freshness": 100.0,
-      "credibility": 93.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.565,
-      "is_breaking": true,
-      "entities": [
-        "pingyao film festival",
-        "unveils",
-        "edition line",
-        "spring in",
-        "small town",
-        "set as opening",
-        "film china",
-        "pingyao international film",
-        "festival",
-        "fei mu",
-        "good trip",
-        "hong kong"
-      ],
-      "hook": "فستیوال سینمایی پینگیاو: ده ساله، بازتاب 4K، و پایان‌نامهٔ Good Trip",
-      "hooks": [
-        "پینگیاو 10م: بازسازی 4K Spring In A Small Town",
-        "Good Trip، پایان جشنواره پینگیاو"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فستیوال پینگیاو 10م با بازسازی 4K Spring In A Small Town آغاز شد"
-      ],
-      "status": "published",
-      "telegram_message_id": 150,
-      "published_at": "2026-09-17T13:07:12.844828+00:00",
-      "text": "فستیوال سینمایی پینگیاو: ده ساله، بازتاب 4K، و پایان‌نامهٔ Good Trip\n\n🎬 پینگیاو 10م: بازسازی 4K Spring In A Small Town به عنوان فیلم افتتاحیه\n\nفستیوال بین‌المللی سینمایی پینگیاو در چین، با جشنوارهٔ ده‌امین سالگرد خود، فهرست برنامهٔ خود را اعلام کرد. فیلم «Spring In A Small Town» اثر فی مو، در نسخهٔ بازسازی 4K، به عنوان فیلم افتتاحیه انتخاب شد.\nفیلم کوتاه «Good Trip»، که توسط نرس و هو ونگ از هنگ کنگ هم‌نویس و هم‌کارگردان شده، به عنوان فیلم پایانی فستیوال معرفی شد. همچنین «Torino Shadow»، اثر ژیا ژانگ‌ک، به عنوان فیلم کوتاه در برنامه حضور دارد.\n\n📌 نکات مهم:\n• فصل ده‌امین فستیوال بین‌المللی سینمایی پینگیاو\n• فیلم افتتاحیه: Spring In A Small Town (بازسازی 4K)\n• فیلم پایانی: Good Trip (نرس و هو ونگ)\n• فیلم کوتاه: Torino Shadow (ژیا ژانگ‌ک)\n\n#سینما #فیلم\n\n🔗 منبع: Deadline\nhttps://deadline.com/2026/09/jia-zhangke-pingyao-film-festival-spring-in-a-small-town-1237106295",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "7e889d5d905f4bf5d93385e1",
       "story_id": "69662cedb9c6173a",
       "source": "The Guardian",
@@ -25981,6 +25929,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "f9d29fe1260abca00d7c9198",
+      "story_id": "a968f95a7687757e",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730",
+      "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+      "category": "box_office",
+      "score": 68.44,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 83.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": false,
+      "entities": [
+        "marvel",
+        "disney",
+        "paramount",
+        "a24",
+        "box office",
+        "avengers",
+        "doomsday",
+        "dominates with",
+        "million over christmas",
+        "weekend",
+        "jumanji",
+        "open world"
+      ],
+      "hook": "آواتار: روزه‌دوم، قهرمانان Marvel برتر آمدن",
+      "hooks": [
+        "دومین فصل Avengers، $118 میلیون در تعطیلات",
+        "Jumanji: Open World با $56 میلیون رونق می‌دهد"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "Avengers: Doomsday earned $118 million over Christmas weekend"
+      ],
+      "status": "published",
+      "telegram_message_id": 650,
+      "published_at": "2026-12-27T21:12:30.149573+00:00",
+      "text": "آواتار: روزه‌دوم، قهرمانان Marvel برتر آمدن\n\n🎬 Avengers: Doomsday با 118 میلیون دلار، برتر شومیت در تعطیلات کریسمس\n\nدر هفته تعطیلات کریسمس، فیلم «Avengers: Doomsday» از Marvel با 118 میلیون دلار فروش، صدر جدول شومیت را به دست گرفت. در کنار آن، «Jumanji: Open World» از Sony با 56 میلیون دلار، جایگاه دوم را به خود اختصاص داد و سایر فیلم‌های جدید نیز در شومیت حضور داشتند.\n\n📌 نکات مهم:\n• Avengers: Doomsday – 118 میلیون دلار در تعطیلات کریسمس\n• Jumanji: Open World – 56 میلیون دلار در تعطیلات کریسمس\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26627,7 +26628,8 @@
     "e601946c202f9aeb1af4ea61",
     "727302948f2c632f086bdb22",
     "4e97d1346030062df07ce01f",
-    "e529d767e353f491519f1a1e"
+    "e529d767e353f491519f1a1e",
+    "f9d29fe1260abca00d7c9198"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27273,7 +27275,8 @@
     "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013",
     "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945",
     "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719",
-    "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762"
+    "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762",
+    "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730"
   ],
   "category_stats": {
     "movie_news": {
@@ -27301,7 +27304,7 @@
       "samples_with_metrics": 0
     },
     "box_office": {
-      "published": 21,
+      "published": 22,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27342,7 +27345,7 @@
       "published": 54
     },
     "21": {
-      "published": 45
+      "published": 46
     },
     "23": {
       "published": 50
@@ -27409,64 +27412,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-17T15:35:14.683054+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 406,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-17T18:09:52.127278+00:00",
       "version": 2,
@@ -30424,6 +30369,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-27T21:12:30.149690+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "category": "movie_news",
+          "score": 90.81,
+          "multi_source_count": 2
+        },
+        {
+          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 406,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31069,9 +31072,105 @@
     "fe8432a177ae695a",
     "8176f182725ab0bb",
     "e5460f0a0156af9a",
-    "b54c39dd2330c5c3"
+    "b54c39dd2330c5c3",
+    "a968f95a7687757e"
   ],
   "entity_memory": {
+    "marvel": {
+      "count": 8,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "avengers": {
+      "count": 11,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "movie_news",
+        "box_office",
+        "actors_directors"
+      ]
+    },
+    "doomsday": {
+      "count": 11,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "movie_news",
+        "box_office",
+        "actors_directors"
+      ]
+    },
+    "disney": {
+      "count": 7,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "a24": {
+      "count": 9,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors",
+        "box_office"
+      ]
+    },
+    "box office": {
+      "count": 4,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "movie_news",
+        "box_office"
+      ]
+    },
+    "paramount": {
+      "count": 1,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "dominates with": {
+      "count": 1,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "million over christmas": {
+      "count": 1,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "weekend": {
+      "count": 1,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "jumanji": {
+      "count": 1,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
+    "open world": {
+      "count": 1,
+      "last_seen": "2026-12-27T21:12:30.149610+00:00",
+      "categories": [
+        "box_office"
+      ]
+    },
     "star wars": {
       "count": 3,
       "last_seen": "2026-12-27T18:18:52.246228+00:00",
@@ -32021,33 +32120,6 @@
         "upcoming_movies"
       ]
     },
-    "marvel": {
-      "count": 7,
-      "last_seen": "2026-12-25T11:59:50.505255+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "box_office"
-      ]
-    },
-    "avengers": {
-      "count": 10,
-      "last_seen": "2026-12-25T11:59:50.505255+00:00",
-      "categories": [
-        "movie_news",
-        "box_office",
-        "actors_directors"
-      ]
-    },
-    "doomsday": {
-      "count": 10,
-      "last_seen": "2026-12-25T11:59:50.505255+00:00",
-      "categories": [
-        "movie_news",
-        "box_office",
-        "actors_directors"
-      ]
-    },
     "watch": {
       "count": 2,
       "last_seen": "2026-12-25T11:59:50.505255+00:00",
@@ -32717,15 +32789,6 @@
         "actors_directors"
       ]
     },
-    "disney": {
-      "count": 6,
-      "last_seen": "2026-12-22T21:45:49.581417+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors",
-        "box_office"
-      ]
-    },
     "ireland box office": {
       "count": 2,
       "last_seen": "2026-12-22T21:45:49.581417+00:00",
@@ -33185,15 +33248,6 @@
         "movie_news"
       ]
     },
-    "a24": {
-      "count": 8,
-      "last_seen": "2026-12-21T21:23:38.811621+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors",
-        "box_office"
-      ]
-    },
     "primetime": {
       "count": 1,
       "last_seen": "2026-12-21T21:23:38.811621+00:00",
@@ -33454,14 +33508,6 @@
       "last_seen": "2026-12-20T20:23:06.474517+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "box office": {
-      "count": 3,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
-      "categories": [
-        "movie_news",
-        "box_office"
       ]
     },
     "spider-man": {
@@ -33888,48 +33934,6 @@
       ]
     },
     "sebastian stan": {
-      "count": 1,
-      "last_seen": "2026-12-19T10:32:07.272256+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "volodymyr zelenskyy": {
-      "count": 1,
-      "last_seen": "2026-12-19T10:32:07.272256+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "tonya": {
-      "count": 1,
-      "last_seen": "2026-12-19T10:32:07.272256+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "craig gillespie": {
-      "count": 1,
-      "last_seen": "2026-12-19T10:32:07.272256+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ukrainian": {
-      "count": 1,
-      "last_seen": "2026-12-19T10:32:07.272256+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "supergirl": {
-      "count": 1,
-      "last_seen": "2026-12-19T10:32:07.272256+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "stan": {
       "count": 1,
       "last_seen": "2026-12-19T10:32:07.272256+00:00",
       "categories": [
