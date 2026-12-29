@@ -2,55 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "ff9e03d5828af7f65d45a8da",
-      "story_id": "dc17dc657ddc8fcd",
-      "source": "The Hollywood Reporter",
-      "sources": [
-        "The Hollywood Reporter"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/sweet-magnolias-canceled-five-seasons-netflix-1236705797",
-      "title": "‘Sweet Magnolias’ Canceled at Netflix After Five Seasons",
-      "category": "actors_directors",
-      "score": 55.44,
-      "freshness": 82.0,
-      "credibility": 94.0,
-      "audience_interest": 71.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "netflix",
-        "sweet magnolias",
-        "canceled",
-        "netflix after five",
-        "seasons showrunner sheryl",
-        "anderson",
-        "garcia swisher",
-        "ladies",
-        "house"
-      ],
-      "hook": "سریال 'سوییت مگنولیا' پایان یافت، تیم جدید در راه.",
-      "hooks": [
-        "نویسنده و ستاره، در حال ساخت سریال جدید",
-        "سریال محبوب، پایان یافت، تیم در حال ساخت"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "سریال 'سوییت مگنولیا' پس از پنج فصل لغو شد"
-      ],
-      "status": "published",
-      "telegram_message_id": 159,
-      "published_at": "2026-09-19T12:50:54.818717+00:00",
-      "text": "سریال 'سوییت مگنولیا' پایان یافت، تیم جدید در راه.\n\n🎬 سریال 'سوییت مگنولیا' در نتفلیکس پس از پنج فصل لغو شد\n\nسریال محبوب 'سوییت مگنولیا' پس از پنج فصل در نتفلیکس لغو شد. این تصمیم باعث شد که طرفداران سریال به دنبال ادامه داستان باشند.\nسازندهٔ سریال، شریل ج. اندرسون، و ستارهٔ آن، جوآنا گارسیا سوایسر، در حال کار بر روی یک سریال جدید به نام 'لیدز آف دی هاوس' هستند.\n\n📌 نکات مهم:\n• لغو سریال 'سوییت مگنولیا' پس از پنج فصل\n• شریل ج. اندرسون و جوآنا گارسیا سوایسر در حال ساخت سریال 'لیدز آف دی هاوس'\n\n#سینما #فیلم\n\n🔗 منبع: The Hollywood Reporter\nhttps://www.hollywoodreporter.com/tv/tv-news/sweet-magnolias-canceled-five-seasons-netflix-1236705797",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "30118bef45148d8e30a44f3e",
       "story_id": "f67f821902caa740",
       "source": "Deadline Film",
@@ -25978,6 +25929,48 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "10076a0e0e053a52fa044dff",
+      "story_id": "19e5e2fcdab28383",
+      "source": "TheWrap",
+      "sources": [
+        "TheWrap"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.thewrap.com/creative-content/movies/best-overlooked-movies-2026",
+      "title": "The 11 Best Overlooked Movies of 2026",
+      "category": "movie_news",
+      "score": 76.31,
+      "freshness": 100.0,
+      "credibility": 84.0,
+      "audience_interest": 63.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.52,
+      "is_breaking": true,
+      "entities": [
+        "best overlooked movies",
+        "brilliant"
+      ],
+      "hook": "11 فیلم کمتر دیده در سال 2026، حتماً نباید از دست بدهید",
+      "hooks": [
+        "فیلم‌های پنهان سال 2026 که باید دید",
+        "کشف 11 اثر بی‌طرف در سینمای 2026"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "فهرست 11 فیلم کمتر دیده در سال 2026"
+      ],
+      "status": "published",
+      "telegram_message_id": 659,
+      "published_at": "2026-12-29T20:34:24.385817+00:00",
+      "text": "11 فیلم کمتر دیده در سال 2026، حتماً نباید از دست بدهید\n\n🎬 11 فیلم کمتر دیده در سال 2026: لیست برتر از پنهان‌سازی‌های سینمایی\n\nدر سال 2026، 11 فیلم کمتر دیده شده که در دسته‌بندی‌های بی‌نظیر، از دُدهای فروش بلیطی بی‌نظیر تا میکروبودجه‌های مخفی، قرار دارند.\nاین فهرست شامل یک سوپرکات شگفت‌انگیز است که فیلم‌های کمتر دیده را به‌صورت جذابی به هم پیوند می‌دهد.\n\n📌 نکات مهم:\n• 11 فیلم کمتر دیده در سال 2026\n• شامل دُدهای فروش بلیطی، میکروبودجه‌های مخفی و سوپرکات شگفت‌انگیز\n\n#سینما #فیلم\n\n🔗 منبع: TheWrap\nhttps://www.thewrap.com/creative-content/movies/best-overlooked-movies-2026",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26633,7 +26626,8 @@
     "f9571acc2b97ac57214b23df",
     "ba634aabece9a55d60e1ef84",
     "38bad2b8ca28e7041af76d1a",
-    "d0f2f901a1786d1a1d8d4e0a"
+    "d0f2f901a1786d1a1d8d4e0a",
+    "10076a0e0e053a52fa044dff"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27288,11 +27282,12 @@
     "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540",
     "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227",
     "https://deadline.com/2026/12/marlin-boots-southerland-dead-yellowstone-actor-1237259196",
-    "https://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577"
+    "https://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577",
+    "https://www.thewrap.com/creative-content/movies/best-overlooked-movies-2026"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 312,
+      "published": 313,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27354,7 +27349,7 @@
       "published": 31
     },
     "20": {
-      "published": 54
+      "published": 55
     },
     "21": {
       "published": 46
@@ -27424,64 +27419,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-19T10:32:07.272327+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 409,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-19T14:51:09.489184+00:00",
       "version": 2,
@@ -30439,6 +30376,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-29T20:34:24.385912+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Peter M. Hoffman Dies: Former Carolco Pictures CEO And Seven Arts Founder Was 77",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Veteran Studio Execs Sam Brown And Dustin Thomason Launch New Banner Curiosity Media; Sign First Look Film Deal With Lionsgate",
+          "category": "movie_news",
+          "score": 86.55,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 402,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31093,9 +31088,24 @@
     "f7086631b0238ca4",
     "b7c7a4b4ace849da",
     "c96e63129d98a2d2",
-    "44ce91b6ed8b8398"
+    "44ce91b6ed8b8398",
+    "19e5e2fcdab28383"
   ],
   "entity_memory": {
+    "best overlooked movies": {
+      "count": 1,
+      "last_seen": "2026-12-29T20:34:24.385851+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "brilliant": {
+      "count": 1,
+      "last_seen": "2026-12-29T20:34:24.385851+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "dies": {
       "count": 11,
       "last_seen": "2026-12-29T16:55:55.257642+00:00",
@@ -33943,21 +33953,6 @@
       "count": 1,
       "last_seen": "2026-12-20T23:18:46.527492+00:00",
       "categories": [
-        "movie_news"
-      ]
-    },
-    "wilde": {
-      "count": 1,
-      "last_seen": "2026-12-20T23:18:46.527492+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "dunesday": {
-      "count": 3,
-      "last_seen": "2026-12-20T20:23:06.474517+00:00",
-      "categories": [
-        "box_office",
         "movie_news"
       ]
     }
