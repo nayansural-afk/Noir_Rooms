@@ -2,50 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "fa20348724c8670d38e8d27a",
-      "story_id": "43ffdb58620e9057",
-      "source": "BBC",
-      "sources": [
-        "BBC"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.bbc.co.uk/news/articles/ckz7zg4ez0peo",
-      "title": "Tenko and Coronation Street actress Stephanie Cole dies aged 84",
-      "category": "actors_directors",
-      "score": 67.7,
-      "freshness": 82.0,
-      "credibility": 92.0,
-      "audience_interest": 66.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.56,
-      "is_breaking": true,
-      "entities": [
-        "tenko",
-        "coronation street",
-        "stephanie cole",
-        "dr beatrice mason"
-      ],
-      "hook": "استاد سینما و تلویزیون، استیفانی کول، درگذشت",
-      "hooks": [
-        "استیفانی کول، بازیگر برجسته، درگذشت",
-        "کول، ستاره تلویزیون، از جهان رفت"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "استیفانی کول درگذشت در سن 84 سالگی"
-      ],
-      "status": "published",
-      "telegram_message_id": 158,
-      "published_at": "2026-09-19T09:18:29.243887+00:00",
-      "text": "استاد سینما و تلویزیون، استیفانی کول، درگذشت\n\n🎬 استیفانی کول، بازیگر برجسته تلویزیون، درگذشت در سن 84 سالگی\n\nاستیفانی کول، بازیگر برجسته تلویزیون بریتانیا، درگذشت. او در سال 2024 در سن 84 سالگی درگذشت.\nشهروندی که نقش دکتر بیاتریس ماسن در سریال جنگی دهه 80 \"Tenko\" را به یاد می‌آورند، در کنار نقش‌های دیگرش در \"Coronation Street\" شناخته می‌شود.\n\n📌 نکات مهم:\n• درگذشت در سن 84 سالگی\n• نقش برجسته در سریال Tenko به عنوان دکتر بیاتریس ماسن\n\n#سینما #فیلم\n\n🔗 منبع: BBC\nhttps://www.bbc.co.uk/news/articles/ckz7zg4ez0peo",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "ff9e03d5828af7f65d45a8da",
       "story_id": "dc17dc657ddc8fcd",
       "source": "The Hollywood Reporter",
@@ -25971,6 +25927,57 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "d0f2f901a1786d1a1d8d4e0a",
+      "story_id": "44ce91b6ed8b8398",
+      "source": "The Hollywood Reporter",
+      "sources": [
+        "The Hollywood Reporter"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577",
+      "title": "Stephen Karpf, Co-Creator of the Soap Opera ‘Capitol,’ Dies at 86",
+      "category": "actors_directors",
+      "score": 46.63,
+      "freshness": 100.0,
+      "credibility": 94.0,
+      "audience_interest": 66.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": true,
+      "entities": [
+        "stephen karpf",
+        "creator",
+        "soap opera",
+        "capitol",
+        "dies",
+        "elinor karpf",
+        "adam",
+        "michael douglas",
+        "the jayne mansfield",
+        "story",
+        "loni anderson"
+      ],
+      "hook": "وفات ستین کرف، خالق سریال 'کاپیتال' و نویسنده آثار بزرگ",
+      "hooks": [
+        "ستین کرف، خالق 'کاپیتال'، درگذشت؛ آثارش با لونی اندرسون",
+        "نویسنده 'آدام در شش صبح' و 'جین مانسفرد' درگذشت"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "ستین کرف درگذشت در سن 86 سالگی"
+      ],
+      "status": "published",
+      "telegram_message_id": 658,
+      "published_at": "2026-12-29T16:55:55.257608+00:00",
+      "text": "وفات ستین کرف، خالق سریال 'کاپیتال' و نویسنده آثار بزرگ\n\n🎬 ستین کرف، خالق سریال 'کاپیتال' درگذشت\n\nستین کرف، خالق و نویسندهٔ سریال محبوب 'کاپیتال' درگذشت. او در سن 86 سالگی از دنیا رفت.\nبا همسر مرحومش، الینور کرف، آثار برجسته‌ای چون 'آدام در شش صبح' با بازی مایکل دوگلاس و 'داستان جین مانسفرد' با لونی اندرسون را خلق کرد.\n\n📌 نکات مهم:\n• ستین کرف درگذشت و در سن 86 سالگی بود\n• او با همسرش الینور کرف، نویسندهٔ سریال 'کاپیتال' و آثار دیگر بود\n\n#سینما #فیلم\n\n🔗 منبع: The Hollywood Reporter\nhttps://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26625,7 +26632,8 @@
     "15bcd069e55838289742dc0c",
     "f9571acc2b97ac57214b23df",
     "ba634aabece9a55d60e1ef84",
-    "38bad2b8ca28e7041af76d1a"
+    "38bad2b8ca28e7041af76d1a",
+    "d0f2f901a1786d1a1d8d4e0a"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27279,7 +27287,8 @@
     "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324",
     "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540",
     "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227",
-    "https://deadline.com/2026/12/marlin-boots-southerland-dead-yellowstone-actor-1237259196"
+    "https://deadline.com/2026/12/marlin-boots-southerland-dead-yellowstone-actor-1237259196",
+    "https://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577"
   ],
   "category_stats": {
     "movie_news": {
@@ -27289,7 +27298,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 283,
+      "published": 284,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27339,7 +27348,7 @@
       "published": 23
     },
     "16": {
-      "published": 32
+      "published": 33
     },
     "18": {
       "published": 31
@@ -27415,64 +27424,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-18T23:30:26.805446+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-19T10:32:07.272327+00:00",
       "version": 2,
@@ -30430,6 +30381,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-29T16:55:55.257725+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "awards_festivals",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Peter M. Hoffman Dies: Former Carolco Pictures CEO And Seven Arts Founder Was 77",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Veteran Studio Execs Sam Brown And Dustin Thomason Launch New Banner Curiosity Media; Sign First Look Film Deal With Lionsgate",
+          "category": "movie_news",
+          "score": 86.55,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 410,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31083,9 +31092,89 @@
     "2a60294ef58a34d3",
     "f7086631b0238ca4",
     "b7c7a4b4ace849da",
-    "c96e63129d98a2d2"
+    "c96e63129d98a2d2",
+    "44ce91b6ed8b8398"
   ],
   "entity_memory": {
+    "dies": {
+      "count": 11,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "movie_news",
+        "awards_festivals",
+        "actors_directors"
+      ]
+    },
+    "stephen karpf": {
+      "count": 1,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "creator": {
+      "count": 1,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "soap opera": {
+      "count": 1,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "capitol": {
+      "count": 1,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "elinor karpf": {
+      "count": 1,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "adam": {
+      "count": 1,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "michael douglas": {
+      "count": 1,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "the jayne mansfield": {
+      "count": 1,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "story": {
+      "count": 1,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "loni anderson": {
+      "count": 1,
+      "last_seen": "2026-12-29T16:55:55.257642+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "marlin": {
       "count": 2,
       "last_seen": "2026-12-29T13:23:30.313513+00:00",
@@ -31192,15 +31281,6 @@
       "last_seen": "2026-12-29T02:52:50.010479+00:00",
       "categories": [
         "movie_news",
-        "actors_directors"
-      ]
-    },
-    "dies": {
-      "count": 10,
-      "last_seen": "2026-12-29T02:52:50.010479+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals",
         "actors_directors"
       ]
     },
@@ -33879,77 +33959,6 @@
       "categories": [
         "box_office",
         "movie_news"
-      ]
-    },
-    "canada": {
-      "count": 1,
-      "last_seen": "2026-12-20T20:23:06.474517+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "spider-man": {
-      "count": 1,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "shatters opening weekend": {
-      "count": 1,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "records with": {
-      "count": 1,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "million": {
-      "count": 1,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "launches": {
-      "count": 1,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "million the avengers": {
-      "count": 1,
-      "last_seen": "2026-12-20T17:34:25.003161+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "variety": {
-      "count": 4,
-      "last_seen": "2026-12-20T15:01:12.230909+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
-    "chalamet": {
-      "count": 1,
-      "last_seen": "2026-12-20T15:01:12.230909+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "pete davidson reunite": {
-      "count": 1,
-      "last_seen": "2026-12-20T15:01:12.230909+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
