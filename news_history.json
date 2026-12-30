@@ -2,64 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "6d15a7b3555551a2b70235f4",
-      "story_id": "5799a1e569184a10",
-      "source": "Deadline Film",
-      "sources": [
-        "Deadline Film",
-        "Deadline",
-        "IndieWire",
-        "TheWrap"
-      ],
-      "multi_source_count": 4,
-      "url": "https://deadline.com/2026/09/la-bola-negra-wins-oscar-predictive-toronto-film-festival-peoples-choice-award-1237108736",
-      "title": "‘La Bola Negra’ Wins Oscar-Predictive Toronto Film Festival People’s Choice Award",
-      "category": "movie_news",
-      "score": 96.3,
-      "freshness": 100.0,
-      "credibility": 96.0,
-      "audience_interest": 63.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.95,
-      "is_breaking": true,
-      "entities": [
-        "oscar",
-        "la bola negra",
-        "wins oscar",
-        "predictive toronto film",
-        "festival people",
-        "choice award the",
-        "people",
-        "choice award",
-        "toronto film festival",
-        "javier calvo",
-        "javier ambrossi",
-        "play rocky",
-        "cannes",
-        "wins",
-        "toronto international film"
-      ],
-      "hook": "La Bola Negra برنده جایزه انتخاب مردم تورنتو شد",
-      "hooks": [
-        "La Bola Negra در تورنتو برنده شد",
-        "Elsinore جایزه بین‌المللی را گرفت"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "La Bola Negra برنده جایزه انتخاب مردم جشنواره فیلم تورنتو ۵۱ شد"
-      ],
-      "status": "published",
-      "telegram_message_id": 165,
-      "published_at": "2026-09-20T16:39:02.676484+00:00",
-      "text": "La Bola Negra برنده جایزه انتخاب مردم تورنتو شد\n\n🎬 La Bola Negra در جشنواره فیلم تورنتو جایزه انتخاب مردم را کسب کرد\n\nدر جشنواره فیلم تورنتو ۵۱، فیلم La Bola Negra اثر جویفر کالو و جویفر آمبورسی، جایزه انتخاب مردم را برنده شد.\nهمچنین جایزه انتخاب مردم بین‌المللی به Elsinore اثر سیمون استون اختصاص یافت و I Play Rocky و Being Heumann به ترتیب جایزه‌های دو و سه‌ام دریافت کردند.\n\n📌 نکات مهم:\n• La Bola Negra برنده جایزه انتخاب مردم جشنواره فیلم تورنتو ۵۱ شد\n• Elsinore جایزه انتخاب مردم بین‌المللی را دریافت کرد\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline, IndieWire, TheWrap\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/09/la-bola-negra-wins-oscar-predictive-toronto-film-festival-peoples-choice-award-1237108736",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "869f396fb15a2a832c3d98b5",
       "story_id": "948b58639da871c2",
       "source": "Variety Film",
@@ -25962,6 +25904,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "1c907e5bd00e023d8e9abc92",
+      "story_id": "2b29bdc4ed59890e",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film",
+        "Deadline"
+      ],
+      "multi_source_count": 2,
+      "url": "https://deadline.com/2026/12/john-leguizamo-american-cinematheque-retrospective-1237260019",
+      "title": "John Leguizamo To Receive American Cinematheque Retrospective",
+      "category": "movie_news",
+      "score": 81.05,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 65.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": false,
+      "entities": [
+        "christopher nolan",
+        "nolan",
+        "john leguizamo to",
+        "receive american cinematheque",
+        "retrospective",
+        "john leguizamo",
+        "the odyssey",
+        "the american cinematheque",
+        "aero theatre",
+        "los feliz",
+        "wednesday january",
+        "sunday january"
+      ],
+      "hook": "جولان لوگیزامو در نمایشگاه بازنگری سینمایی آمریکا",
+      "hooks": [
+        "جولان لوگیزامو در نمایشگاه ویژه در لاس فلیز",
+        "بازنگری کامل در سینمایی آمریکایی"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "جولان لوگیزامو در نمایشگاه بازنگری سینمایی آمریکا"
+      ],
+      "status": "published",
+      "telegram_message_id": 665,
+      "published_at": "2026-12-30T22:36:38.459644+00:00",
+      "text": "جولان لوگیزامو در نمایشگاه بازنگری سینمایی آمریکا\n\n🎬 جولان لوگیزامو در نمایشگاه بازنگری سینمایی آمریکا\n\nجولان لوگیزامو پس از اجرای برجسته‌اش در فیلم \"اودیسه\" کریستوفر نولان، در نمایشگاه بازنگری سینمایی آمریکا حضور دارد.\nنمایشگاه در تئاتر آرو و لووس فلیز ۳ از سه‌شنبه ۹ ژانویه ۲۰۲۷ تا یکشنبه ۱۷ ژانویه ۲۰۲۷ برگزار می‌شود.\n\n📌 نکات مهم:\n• جولان لوگیزامو در نمایشگاه بازنگری سینمایی آمریکا\n• نمایشگاه در تئاتر آرو و لووس فلیز ۳ از ۹ تا ۱۷ ژانویه ۲۰۲۷\n• این بازنگری پس از اجرای او در فیلم کریستوفر نولان \"اودیسه\" است\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/john-leguizamo-american-cinematheque-retrospective-1237260019",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26623,7 +26618,8 @@
     "98152e481d41d4bc9718606e",
     "270c6a1c1d4641dd844fec43",
     "84ebea4b1e55bd6eaa129486",
-    "4da9d109d32f75c097f4b74a"
+    "4da9d109d32f75c097f4b74a",
+    "1c907e5bd00e023d8e9abc92"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27284,11 +27280,12 @@
     "https://deadline.com/gallery/highest-grossing-movies-all-time",
     "https://www.bbc.co.uk/news/articles/cme33450xl04o",
     "https://www.hollywoodreporter.com/movies/movie-news/sidney-kimmel-dead-producer-financier-crazy-rich-asians-1236787497",
-    "https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402"
+    "https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402",
+    "https://deadline.com/2026/12/john-leguizamo-american-cinematheque-retrospective-1237260019"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 317,
+      "published": 318,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27368,7 +27365,7 @@
       "published": 36
     },
     "22": {
-      "published": 38
+      "published": 39
     },
     "7": {
       "published": 4
@@ -27420,64 +27417,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-20T15:01:12.230981+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 411,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-20T17:34:25.003241+00:00",
       "version": 2,
@@ -30435,6 +30374,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-30T22:36:38.459758+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Peter M. Hoffman Dies: Former Carolco Pictures CEO And Seven Arts Founder Was 77",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Veteran Studio Execs Sam Brown And Dustin Thomason Launch New Banner Curiosity Media; Sign First Look Film Deal With Lionsgate",
+          "category": "movie_news",
+          "score": 86.55,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 410,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31095,9 +31092,94 @@
     "1c8de3faa50022ab",
     "8b2bb13bfe2c0b35",
     "6c0bb0764bd2dc9c",
-    "46866e5a5db609c8"
+    "46866e5a5db609c8",
+    "2b29bdc4ed59890e"
   ],
   "entity_memory": {
+    "christopher nolan": {
+      "count": 2,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "nolan": {
+      "count": 2,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "john leguizamo to": {
+      "count": 1,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "receive american cinematheque": {
+      "count": 1,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "retrospective": {
+      "count": 1,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "john leguizamo": {
+      "count": 1,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the odyssey": {
+      "count": 1,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the american cinematheque": {
+      "count": 1,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "aero theatre": {
+      "count": 1,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "los feliz": {
+      "count": 1,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "wednesday january": {
+      "count": 1,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "sunday january": {
+      "count": 1,
+      "last_seen": "2026-12-30T22:36:38.459679+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "denis villeneuve": {
       "count": 9,
       "last_seen": "2026-12-30T19:59:49.302771+00:00",
@@ -31318,20 +31400,6 @@
       "last_seen": "2026-12-30T01:16:16.108868+00:00",
       "categories": [
         "trailers_first_look",
-        "movie_news"
-      ]
-    },
-    "christopher nolan": {
-      "count": 1,
-      "last_seen": "2026-12-30T01:16:16.108868+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "nolan": {
-      "count": 1,
-      "last_seen": "2026-12-30T01:16:16.108868+00:00",
-      "categories": [
         "movie_news"
       ]
     },
@@ -33886,78 +33954,6 @@
       "last_seen": "2026-12-21T23:22:40.389479+00:00",
       "categories": [
         "actors_directors"
-      ]
-    },
-    "read the screenplay": {
-      "count": 1,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "that turned": {
-      "count": 1,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "mission to save": {
-      "count": 1,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "humanity into an": {
-      "count": 1,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "intergalactic buddy comedy": {
-      "count": 1,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "blockbuster deadline": {
-      "count": 1,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "screenplay": {
-      "count": 1,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "studios": {
-      "count": 1,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "friday": {
-      "count": 2,
-      "last_seen": "2026-12-21T21:23:38.811621+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
-    "directed": {
-      "count": 2,
-      "last_seen": "2026-12-21T21:23:38.811621+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
       ]
     }
   },
