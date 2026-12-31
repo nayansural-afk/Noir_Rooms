@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "04089915a94efd187a6b2f9c",
-      "story_id": "f8647857fa3d7647",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.theguardian.com/film/2026/sep/21/the-seasons-review-portuguese-pastoral-offers-poetic-excavation-of-myth-and-mapping",
-      "title": "The Seasons review – Portuguese pastoral offers poetic excavation of myth and mapping",
-      "category": "movie_news",
-      "score": 77.2,
-      "freshness": 92.0,
-      "credibility": 94.0,
-      "audience_interest": 63.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.57,
-      "is_breaking": true,
-      "entities": [
-        "marvel",
-        "the seasons",
-        "portuguese",
-        "portugal",
-        "maureen fazendeiro",
-        "lisbon",
-        "french",
-        "alentejo",
-        "mirroring",
-        "fazendeiro",
-        "observational",
-        "german"
-      ],
-      "hook": "سفر در دل آلتنجه: فیلم 'The Seasons'",
-      "hooks": [
-        "پیش‌نمایش فیلم 'The Seasons' در پرتغال جنوبی",
-        "سفر به‌دست Maureen Fazendeiro: کشف تاریخ و طبیعت"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فیلم 'The Seasons' به‌عنوان یک 'pastoral marvel' در میان مستندهای اکولوژیک شناخته می‌شود"
-      ],
-      "status": "published",
-      "telegram_message_id": 169,
-      "published_at": "2026-09-21T15:37:22.265435+00:00",
-      "text": "سفر در دل آلتنجه: فیلم 'The Seasons'\n\n🎬 فیلم 'The Seasons' – سفری شاعرانه در دل آلتنجه\n\nفیلم 'The Seasons' کارگردانی Maureen Fazendeiro، اولین فیلم‌سازانگی‌اش، در دل آلتنجه، منطقه‌ای روستایی در جنوب پرتغال، روایت می‌کند.\nبا صداگذاری پرانرژی و صحنه‌های طبیعتی، فیلم به‌عنوان یک 'pastoral marvel' در میان مستندهای اکولوژیک شناخته می‌شود و جستجوی ابزارهای باستانی در لایه‌های خاک را نشان می‌دهد.\n\n📌 نکات مهم:\n• فیلم 'The Seasons' کارگردانی Maureen Fazendeiro، کارگردان فرانسوی مستقر در لیسبون\n• فیلم به‌عنوان یک 'pastoral marvel' در میان مستندهای اکولوژیک شناخته شده است\n\n#سینما #فیلم\n\n🔗 منبع: The Guardian\nhttps://www.theguardian.com/film/2026/sep/21/the-seasons-review-portuguese-pastoral-offers-poetic-excavation-of-myth-and-mapping",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "431a14b1f1299be220dd2b88",
       "story_id": "c056375cc711463e",
       "source": "IndieWire",
@@ -25960,6 +25908,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "a7880ff150e67244d75f94f5",
+      "story_id": "b6b6bd2cef47d792",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film",
+        "Variety"
+      ],
+      "multi_source_count": 2,
+      "url": "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100",
+      "title": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
+      "category": "movie_news",
+      "score": 89.56,
+      "freshness": 100.0,
+      "credibility": 96.0,
+      "audience_interest": 68.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "netflix",
+        "tarantino",
+        "does cliff booth",
+        "survive his",
+        "adventures",
+        "how quentin tarantino",
+        "definitively answers that",
+        "his novelization",
+        "plus other book",
+        "film differences millions",
+        "the mis",
+        "cliff booth"
+      ],
+      "hook": "کلاپ بوث زنده است؟ پاسخ قطعی تارانتینو در نوولیزیشن",
+      "hooks": [
+        "آیا کلاپ بوث در پایان زنده می‌ماند؟",
+        "تارانتینو در نوولیزیشن راز را فاش می‌کند"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "نوولیزیشن تارانتینو تأیید می‌کند کلاپ بوث زنده است"
+      ],
+      "status": "published",
+      "telegram_message_id": 669,
+      "published_at": "2026-12-31T20:20:49.033169+00:00",
+      "text": "کلاپ بوث زنده است؟ پاسخ قطعی تارانتینو در نوولیزیشن\n\n🎬 تارانتینو در نوولیزیشن راز زنده‌بودن کلاپ بوث را فاش می‌کند\n\nفیلم «ماجراهای نادرست کلاپ بوث» در نتفلیکس و سینماها به سوالی مهم می‌انجامد: آیا او زنده است یا مرده؟\nتارانتینو در نوولیزیشن خود، به‌طور قطعی پاسخ می‌دهد و تفاوت‌های دیگر بین کتاب و فیلم را نیز روشن می‌کند.\n\n📌 نکات مهم:\n• پاسخ قطعی تارانتینو در نوولیزیشن درباره زنده‌بودن کلاپ بوث\n• تارانتینو تفاوت‌های کتاب و فیلم را توضیح می‌دهد\n\n✅ تأیید چندمنبعی: Variety Film, Variety\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26625,7 +26626,8 @@
     "1c907e5bd00e023d8e9abc92",
     "4edf5dbaa3bd672ef546cc2d",
     "5635d4e4e37c9f118800e484",
-    "7dbf9e210e300094ef8e0c66"
+    "7dbf9e210e300094ef8e0c66",
+    "a7880ff150e67244d75f94f5"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27290,11 +27292,12 @@
     "https://deadline.com/2026/12/john-leguizamo-american-cinematheque-retrospective-1237260019",
     "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665",
     "https://deadline.com/lists/2027-movies-most-anticipated-release-dates",
-    "https://variety.com/2026/film/features/pendulum-director-grew-up-hippie-cult-1236986570"
+    "https://variety.com/2026/film/features/pendulum-director-grew-up-hippie-cult-1236986570",
+    "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 320,
+      "published": 321,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27356,7 +27359,7 @@
       "published": 31
     },
     "20": {
-      "published": 55
+      "published": 56
     },
     "21": {
       "published": 46
@@ -27426,64 +27429,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-21T12:46:40.393502+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 412,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-21T18:34:51.908025+00:00",
       "version": 2,
@@ -30441,6 +30386,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-31T20:20:49.033271+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Peter M. Hoffman Dies: Former Carolco Pictures CEO And Seven Arts Founder Was 77",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 411,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31105,9 +31108,97 @@
     "2b29bdc4ed59890e",
     "6b0fe68a3197cf37",
     "294f850fafd6ffa1",
-    "aa72abd08f575fa6"
+    "aa72abd08f575fa6",
+    "b6b6bd2cef47d792"
   ],
   "entity_memory": {
+    "netflix": {
+      "count": 13,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news",
+        "trailers_first_look",
+        "upcoming_movies"
+      ]
+    },
+    "tarantino": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "does cliff booth": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "survive his": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "adventures": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "how quentin tarantino": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "definitively answers that": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "his novelization": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "plus other book": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "film differences millions": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "the mis": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "cliff booth": {
+      "count": 1,
+      "last_seen": "2026-12-31T20:20:49.033202+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "pendulum": {
       "count": 1,
       "last_seen": "2026-12-31T16:57:17.595672+00:00",
@@ -33097,16 +33188,6 @@
         "movie_news"
       ]
     },
-    "netflix": {
-      "count": 12,
-      "last_seen": "2026-12-25T16:12:17.704351+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "trailers_first_look",
-        "upcoming_movies"
-      ]
-    },
     "season": {
       "count": 4,
       "last_seen": "2026-12-25T16:12:17.704351+00:00",
@@ -33879,86 +33960,6 @@
     },
     "lance henriksen": {
       "count": 2,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "aliens": {
-      "count": 2,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "millennium": {
-      "count": 2,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "the terminator": {
-      "count": 2,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "actors": {
-      "count": 2,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "guardian": {
-      "count": 2,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "continue": {
-      "count": 12,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news",
-        "box_office"
-      ]
-    },
-    "james cameron": {
-      "count": 1,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ben stiller": {
-      "count": 1,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "friends": {
-      "count": 1,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "terminator": {
-      "count": 1,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "lance": {
-      "count": 1,
       "last_seen": "2026-12-22T19:46:14.535216+00:00",
       "categories": [
         "actors_directors"
