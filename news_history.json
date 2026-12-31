@@ -2,57 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "869f396fb15a2a832c3d98b5",
-      "story_id": "948b58639da871c2",
-      "source": "Variety Film",
-      "sources": [
-        "Variety Film"
-      ],
-      "multi_source_count": 1,
-      "url": "https://variety.com/2026/film/global/kazakhstan-mugalim-ayana-nurdinova-premiere-san-sebastian-1236866627",
-      "title": "Kazakhstan’s ‘Mugalim’ From Director Ayana Nurdinova World Premieres in the New Directors Section of San Sebastián",
-      "category": "movie_news",
-      "score": 76.48,
-      "freshness": 92.0,
-      "credibility": 96.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.58,
-      "is_breaking": true,
-      "entities": [
-        "kazakhstan",
-        "mugalim",
-        "from director ayana",
-        "nurdinova world premieres",
-        "new directors section",
-        "kazakhstani",
-        "film festival",
-        "new directors",
-        "sept",
-        "ayana nurdinova",
-        "balkhash"
-      ],
-      "hook": "مغلیم: اولین نمایش در سان سیاسین، داستان معلم موسیقی",
-      "hooks": [
-        "مغلیم: معلم موسیقی در جستجوی شهر بزرگ",
-        "مغلیم: اولین نمایش در بخش نویسندگان جدید سان سیاسین"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فیلم «مغلیم» در بخش نویسندگان جدید جشنواره سان سیاسین به نمایش درآمد"
-      ],
-      "status": "published",
-      "telegram_message_id": 166,
-      "published_at": "2026-09-20T19:12:13.955984+00:00",
-      "text": "مغلیم: اولین نمایش در سان سیاسین، داستان معلم موسیقی\n\n🎬 مغلیم: فیلمی از آیانا نوردینوا در بخش نویسندگان جدید سان سیاسین\n\nفیلم «مغلیم»، ساخته و هم‌نویس آیانا نوردینوا، در تاریخ ۲۰ سپتامبر در جشنواره فیلم سان سیاسین به نمایش درآمد.\nداستان معلم موسیقی از بلک‌هاش، که آرزوی مهاجرت به شهر بزرگ برای اجرا دارد، در قالب روایت احساسی به تصویر کشیده شده است.\n\n📌 نکات مهم:\n• نمایش جهانی در جشنواره فیلم سان سیاسین\n• بخش نویسندگان جدید\n• سینمای قزاقستان\n• معلم موسیقی از بلک‌هاش\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/global/kazakhstan-mugalim-ayana-nurdinova-premiere-san-sebastian-1236866627",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "2ff0a8ad4e7d0e4a773256de",
       "story_id": "0e04c1ba81964a3a",
       "source": "Variety Film",
@@ -25957,6 +25906,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "4edf5dbaa3bd672ef546cc2d",
+      "story_id": "6b0fe68a3197cf37",
+      "source": "The Hollywood Reporter",
+      "sources": [
+        "The Hollywood Reporter"
+      ],
+      "multi_source_count": 1,
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665",
+      "title": "Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99",
+      "category": "movie_news",
+      "score": 40.41,
+      "freshness": 100.0,
+      "credibility": 94.0,
+      "audience_interest": 58.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.57,
+      "is_breaking": true,
+      "entities": [
+        "peter walker",
+        "marlboro man",
+        "actor",
+        "television",
+        "broadway",
+        "dies",
+        "elinor donahue",
+        "father knows best",
+        "sterling hayden",
+        "anita ekberg",
+        "valerie",
+        "somerset"
+      ],
+      "hook": "پیتر واکر، مرد مارلبورو، درگذشت در سن ۹۹ سالگی",
+      "hooks": [
+        "مرد مارلبورو، بازیگر سینما و تلویزیون، درگذشت",
+        "پیتر واکر، ستاره تلویزیون و تئاتر، درگذشت در ۹۹ سالگی"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "پیتر واکر درگذشت در سن ۹۹ سالگی و به عنوان مرد مارلبورو شناخته می‌شد"
+      ],
+      "status": "published",
+      "telegram_message_id": 666,
+      "published_at": "2026-12-31T00:57:52.669365+00:00",
+      "text": "پیتر واکر، مرد مارلبورو، درگذشت در سن ۹۹ سالگی\n\n🎬 پیتر واکر، مرد مارلبورو و بازیگر برجسته، درگذشت در سن ۹۹ سالگی\n\nپیتر واکر، بازیگر برجسته در سینما، تلویزیون و تئاتر، درگذشت. او به عنوان مرد مارلبورو شناخته می‌شد.\nدر سریال \"Father Knows Best\" با الینور دوناهو بوسید، در فیلم \"Valerie\" با استرلینگ هاین و آنایک اکربگ حضور داشت و در سریال \"Somerset\" نقش دادستان را بازی کرد.\n\n📌 نکات مهم:\n• پیتر واکر درگذشت در سن ۹۹ سالگی\n• او مرد مارلبورو بود\n• در سریال Father Knows Best با الینور دوناهو بوسید\n• در Valerie با استرلینگ هاین و آنایک اکربگ حضور داشت\n\n#سینما #فیلم\n\n🔗 منبع: The Hollywood Reporter\nhttps://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26619,7 +26620,8 @@
     "270c6a1c1d4641dd844fec43",
     "84ebea4b1e55bd6eaa129486",
     "4da9d109d32f75c097f4b74a",
-    "1c907e5bd00e023d8e9abc92"
+    "1c907e5bd00e023d8e9abc92",
+    "4edf5dbaa3bd672ef546cc2d"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27281,11 +27283,12 @@
     "https://www.bbc.co.uk/news/articles/cme33450xl04o",
     "https://www.hollywoodreporter.com/movies/movie-news/sidney-kimmel-dead-producer-financier-crazy-rich-asians-1236787497",
     "https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402",
-    "https://deadline.com/2026/12/john-leguizamo-american-cinematheque-retrospective-1237260019"
+    "https://deadline.com/2026/12/john-leguizamo-american-cinematheque-retrospective-1237260019",
+    "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665"
   ],
   "category_stats": {
     "movie_news": {
-      "published": 318,
+      "published": 319,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27395,7 +27398,7 @@
       "published": 18
     },
     "0": {
-      "published": 25
+      "published": 26
     },
     "4": {
       "published": 6
@@ -27417,64 +27420,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-20T17:34:25.003241+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 406,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-20T20:23:06.474601+00:00",
       "version": 2,
@@ -30432,6 +30377,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-31T00:57:52.669492+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Peter M. Hoffman Dies: Former Carolco Pictures CEO And Seven Arts Founder Was 77",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Veteran Studio Execs Sam Brown And Dustin Thomason Launch New Banner Curiosity Media; Sign First Look Film Deal With Lionsgate",
+          "category": "movie_news",
+          "score": 86.55,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 410,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31093,9 +31096,97 @@
     "8b2bb13bfe2c0b35",
     "6c0bb0764bd2dc9c",
     "46866e5a5db609c8",
-    "2b29bdc4ed59890e"
+    "2b29bdc4ed59890e",
+    "6b0fe68a3197cf37"
   ],
   "entity_memory": {
+    "dies": {
+      "count": 14,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news",
+        "awards_festivals",
+        "actors_directors"
+      ]
+    },
+    "actor": {
+      "count": 4,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "peter walker": {
+      "count": 1,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "marlboro man": {
+      "count": 1,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "television": {
+      "count": 1,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "broadway": {
+      "count": 1,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "elinor donahue": {
+      "count": 1,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "father knows best": {
+      "count": 1,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "sterling hayden": {
+      "count": 1,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "anita ekberg": {
+      "count": 1,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "valerie": {
+      "count": 1,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
+    "somerset": {
+      "count": 1,
+      "last_seen": "2026-12-31T00:57:52.669399+00:00",
+      "categories": [
+        "movie_news"
+      ]
+    },
     "christopher nolan": {
       "count": 2,
       "last_seen": "2026-12-30T22:36:38.459679+00:00",
@@ -31263,15 +31354,6 @@
       "last_seen": "2026-12-30T19:59:49.302771+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "dies": {
-      "count": 13,
-      "last_seen": "2026-12-30T19:46:51.353384+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals",
-        "actors_directors"
       ]
     },
     "sidney kimmel": {
@@ -31443,13 +31525,6 @@
       "last_seen": "2026-12-30T01:16:16.108868+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "actor": {
-      "count": 3,
-      "last_seen": "2026-12-29T22:32:57.438279+00:00",
-      "categories": [
-        "actors_directors"
       ]
     },
     "barry cutler": {
@@ -33882,78 +33957,6 @@
       "last_seen": "2026-12-22T02:01:46.996920+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "curry barker": {
-      "count": 1,
-      "last_seen": "2026-12-22T02:01:46.996920+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "bear": {
-      "count": 1,
-      "last_seen": "2026-12-22T02:01:46.996920+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "michael johnston": {
-      "count": 1,
-      "last_seen": "2026-12-22T02:01:46.996920+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "nikki": {
-      "count": 1,
-      "last_seen": "2026-12-22T02:01:46.996920+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "navarrette": {
-      "count": 1,
-      "last_seen": "2026-12-22T02:01:46.996920+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "learning": {
-      "count": 1,
-      "last_seen": "2026-12-22T02:01:46.996920+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "project hail mary": {
-      "count": 2,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "amazon": {
-      "count": 3,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
-    "read": {
-      "count": 2,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "movie_news",
-        "actors_directors"
-      ]
-    },
-    "ryan gosling": {
-      "count": 1,
-      "last_seen": "2026-12-21T23:22:40.389479+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
