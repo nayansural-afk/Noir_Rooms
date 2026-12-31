@@ -2,57 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "431a14b1f1299be220dd2b88",
-      "story_id": "c056375cc711463e",
-      "source": "IndieWire",
-      "sources": [
-        "IndieWire"
-      ],
-      "multi_source_count": 1,
-      "url": "https://www.indiewire.com/news/box-office/resident-evil-box-office-hit-zach-cregger-opening-weekend-1235217930",
-      "title": "Zach Cregger’s ‘Resident Evil’ Grossed More in Its Opening Weekend Than the First Film Made in Its Entire Run",
-      "category": "movie_news",
-      "score": 72.69,
-      "freshness": 82.0,
-      "credibility": 90.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.55,
-      "is_breaking": true,
-      "entities": [
-        "zach cregger",
-        "resident evil",
-        "grossed more",
-        "its opening weekend",
-        "than",
-        "first film made",
-        "its entire run",
-        "weapons",
-        "barbarian",
-        "hollywood"
-      ],
-      "hook": "زک کرگر: رزیدنت ایویپ، بیش از اولین فیلم در بازه‌ی افتتاحیه",
-      "hooks": [
-        "گزارش: رزیدنت ایویپ، بیش از اولین فیلم در هفته‌ی اول",
-        "زک کرگر: رزیدنت ایویپ، 108.3 میلیون دلار در هفته اول"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "فیلم رزیدنت ایویپ در هفته اول بیش از اولین فیلم در کل دوران",
-        "زک کرگر کارگردان 'Weapons' و 'Barbarian'"
-      ],
-      "status": "published",
-      "telegram_message_id": 170,
-      "published_at": "2026-09-21T18:24:30.383191+00:00",
-      "text": "زک کرگر: رزیدنت ایویپ، بیش از اولین فیلم در بازه‌ی افتتاحیه\n\n🎬 زک کرگر: رزیدنت ایویپ در هفته اول بیش از اولین فیلم در کل دوران خود\n\nفیلم جدید زک کرگر، کارگردان معروف به‌دست‌کاری‌های 'Weapons' و 'Barbarian', در هفته‌ی اول خود 108.3 میلیون دلار جمع‌آوری کرد. این رقم، بیش از مجموع درآمد اولین فیلم او در تمام دوران تولید و عرضه، می‌باشد و او را در میان بزرگ‌ترین موفقیت‌های هالیوود قرار می‌دهد.\n\n📌 نکات مهم:\n• $108.3M در هفته اول\n• بیش از مجموع درآمد اولین فیلم در کل دوران\n\n#سینما #فیلم\n\n🔗 منبع: IndieWire\nhttps://www.indiewire.com/news/box-office/resident-evil-box-office-hit-zach-cregger-opening-weekend-1235217930",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "2758a493361a954574b71bde",
       "story_id": "4cb4cc9ed18d957e",
       "source": "The Hollywood Reporter",
@@ -25961,6 +25910,59 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "406b693e46aff78ab93561fc",
+      "story_id": "f18f9d0ebc29024b",
+      "source": "Deadline Film",
+      "sources": [
+        "Deadline Film",
+        "Deadline"
+      ],
+      "multi_source_count": 2,
+      "url": "https://deadline.com/2026/12/caroline-thompson-dead-1237260827",
+      "title": "Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70",
+      "category": "actors_directors",
+      "score": 78.57,
+      "freshness": 92.0,
+      "credibility": 96.0,
+      "audience_interest": 66.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.72,
+      "is_breaking": true,
+      "entities": [
+        "caroline thompson dies",
+        "edward scissorhands",
+        "the nightmare before",
+        "christmas",
+        "writer was",
+        "caroline thompson",
+        "tim burton",
+        "henry selick",
+        "tuesday",
+        "december",
+        "santa ynez",
+        "california"
+      ],
+      "hook": "دورانی از زندگی‌نامه‌ای بی‌نظیر در سینمای تاریک",
+      "hooks": [
+        "یک نویسنده‌ی بی‌نظیر در دنیای تاریک",
+        "وفات کارولین توماس، ستاره‌ی تاریک‌سینما"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "وفات در اثر ALS در مزرعه‌ی خود در سانتا ینس"
+      ],
+      "status": "published",
+      "telegram_message_id": 670,
+      "published_at": "2026-12-31T22:26:22.600797+00:00",
+      "text": "دورانی از زندگی‌نامه‌ای بی‌نظیر در سینمای تاریک\n\n🎬 وفات کارولین توماس، نویسنده‌ی «دستگاه برش» و «شب‌خواب کابوس»\n\nکارولین توماس، نویسنده‌ی برجسته‌ی فیلم‌های تاریک، در 29 دسامبر در مزرعه‌ی خود در سانتا ینس، کالیفرنیا، در اثر بیماری ALS درگذشت. او در طول زندگی‌اش با کارگردان تیم برتون همکاری فراوانی داشت و در فیلم‌های «دستگاه برش» و «شب‌خواب کابوس» نقش مهمی ایفا کرد.\nوفات او توسط دوست و نماینده‌ی او، جین اییر، اعلام شد. او در 70 سالگی درگذشت و در دنیای سینما جایگاه ویژه‌ای داشت.\n\n📌 نکات مهم:\n• وفات در اثر ALS در مزرعه‌ی خود در سانتا ینس\n• نویسنده‌ی فیلم‌های «دستگاه برش» و «شب‌خواب کابوس»\n\n✅ تأیید چندمنبعی: Deadline Film, Deadline\n\n#سینما #فیلم\n\n🔗 منبع: Deadline Film\nhttps://deadline.com/2026/12/caroline-thompson-dead-1237260827",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26627,7 +26629,8 @@
     "4edf5dbaa3bd672ef546cc2d",
     "5635d4e4e37c9f118800e484",
     "7dbf9e210e300094ef8e0c66",
-    "a7880ff150e67244d75f94f5"
+    "a7880ff150e67244d75f94f5",
+    "406b693e46aff78ab93561fc"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27293,7 +27296,8 @@
     "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665",
     "https://deadline.com/lists/2027-movies-most-anticipated-release-dates",
     "https://variety.com/2026/film/features/pendulum-director-grew-up-hippie-cult-1236986570",
-    "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100"
+    "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100",
+    "https://deadline.com/2026/12/caroline-thompson-dead-1237260827"
   ],
   "category_stats": {
     "movie_news": {
@@ -27303,7 +27307,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 286,
+      "published": 287,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27377,7 +27381,7 @@
       "published": 36
     },
     "22": {
-      "published": 39
+      "published": 40
     },
     "7": {
       "published": 4
@@ -27429,64 +27433,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-21T18:34:51.908025+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
-          "category": "movie_news",
-          "score": 88.31,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 408,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-21T21:23:38.811707+00:00",
       "version": 2,
@@ -30444,6 +30390,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2026-12-31T22:26:22.600910+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Peter M. Hoffman Dies: Former Carolco Pictures CEO And Seven Arts Founder Was 77",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 409,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31109,9 +31113,95 @@
     "6b0fe68a3197cf37",
     "294f850fafd6ffa1",
     "aa72abd08f575fa6",
-    "b6b6bd2cef47d792"
+    "b6b6bd2cef47d792",
+    "f18f9d0ebc29024b"
   ],
   "entity_memory": {
+    "december": {
+      "count": 2,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "california": {
+      "count": 3,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "christmas": {
+      "count": 3,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "caroline thompson dies": {
+      "count": 1,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "edward scissorhands": {
+      "count": 1,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "the nightmare before": {
+      "count": 1,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "writer was": {
+      "count": 1,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "caroline thompson": {
+      "count": 1,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "tim burton": {
+      "count": 1,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "henry selick": {
+      "count": 1,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "tuesday": {
+      "count": 1,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "santa ynez": {
+      "count": 1,
+      "last_seen": "2026-12-31T22:26:22.600832+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "netflix": {
       "count": 13,
       "last_seen": "2026-12-31T20:20:49.033202+00:00",
@@ -31955,13 +32045,6 @@
         "actors_directors"
       ]
     },
-    "december": {
-      "count": 1,
-      "last_seen": "2026-12-29T13:23:30.313513+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
     "today": {
       "count": 1,
       "last_seen": "2026-12-29T13:23:30.313513+00:00",
@@ -32012,13 +32095,6 @@
       "last_seen": "2026-12-29T02:52:50.010479+00:00",
       "categories": [
         "movie_news",
-        "actors_directors"
-      ]
-    },
-    "california": {
-      "count": 2,
-      "last_seen": "2026-12-29T02:52:50.010479+00:00",
-      "categories": [
         "actors_directors"
       ]
     },
@@ -32524,14 +32600,6 @@
       "count": 1,
       "last_seen": "2026-12-27T15:50:34.430319+00:00",
       "categories": [
-        "actors_directors"
-      ]
-    },
-    "christmas": {
-      "count": 2,
-      "last_seen": "2026-12-27T11:39:35.517808+00:00",
-      "categories": [
-        "movie_news",
         "actors_directors"
       ]
     },
@@ -33898,69 +33966,6 @@
     "legendary": {
       "count": 1,
       "last_seen": "2026-12-23T00:18:41.870934+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "alejandro": {
-      "count": 1,
-      "last_seen": "2026-12-23T00:18:41.870934+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "april": {
-      "count": 1,
-      "last_seen": "2026-12-23T00:18:41.870934+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "ireland box office": {
-      "count": 2,
-      "last_seen": "2026-12-22T21:45:49.581417+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "ireland": {
-      "count": 2,
-      "last_seen": "2026-12-22T21:45:49.581417+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "shatters": {
-      "count": 1,
-      "last_seen": "2026-12-22T21:45:49.581417+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "records": {
-      "count": 1,
-      "last_seen": "2026-12-22T21:45:49.581417+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "hits franchise high": {
-      "count": 1,
-      "last_seen": "2026-12-22T21:45:49.581417+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "wednesday": {
-      "count": 1,
-      "last_seen": "2026-12-22T21:45:49.581417+00:00",
-      "categories": [
-        "box_office"
-      ]
-    },
-    "lance henriksen": {
-      "count": 2,
-      "last_seen": "2026-12-22T19:46:14.535216+00:00",
       "categories": [
         "actors_directors"
       ]
