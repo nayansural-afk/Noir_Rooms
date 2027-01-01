@@ -2,58 +2,6 @@
   "version": 2,
   "posts": [
     {
-      "news_id": "69b1fb0ef5ff498044e5321c",
-      "story_id": "29e3123b2c7a358c",
-      "source": "Deadline",
-      "sources": [
-        "Deadline"
-      ],
-      "multi_source_count": 1,
-      "url": "https://deadline.com/2026/09/john-oliver-business-daddy-david-ellison-stephen-colbert-1237109634",
-      "title": "John Oliver Calls Out “Soon-To-Be Business Daddy” David Ellison & Throws Stephen Colbert Under The Bus",
-      "category": "movie_news",
-      "score": 77.44,
-      "freshness": 100.0,
-      "credibility": 93.0,
-      "audience_interest": 58.0,
-      "potential_engagement": 45.0,
-      "verification_confidence": 0.565,
-      "is_breaking": true,
-      "entities": [
-        "warner bros",
-        "paramount",
-        "john oliver calls",
-        "soon",
-        "be business daddy",
-        "david ellison",
-        "throws stephen colbert",
-        "under the bus",
-        "john oliver",
-        "last week tonight",
-        "oliver",
-        "ellison"
-      ],
-      "hook": "جولن اولِور به دایوید الی‌سون می‌خندد و ستین کولبر را می‌کوبد",
-      "hooks": [
-        "دیوید الی‌سون، پدر کسب‌وکار آینده، هدف شوخی اولِور",
-        "اوِلِور در آخر هفته‌ی هفته، به ستین کولبر می‌خندد"
-      ],
-      "confidence": "high",
-      "supported_claims": [
-        "جولن اولِور در برنامه‌ی Last Week Tonight به دایوید الی‌سون اشاره کرد"
-      ],
-      "status": "published",
-      "telegram_message_id": 172,
-      "published_at": "2026-09-21T23:09:33.619124+00:00",
-      "text": "جولن اولِور به دایوید الی‌سون می‌خندد و ستین کولبر را می‌کوبد\n\n🎬 جولن اولِور به دایوید الی‌سون و ستین کولبر شوخی می‌کند\n\nدر آخر هفته‌ی هفته، جولن اولِور در برنامه‌ی Last Week Tonight به دایوید الی‌سون، مدیر جدید Paramount‑Warner Bros، اشاره می‌کند و او را «پدر کسب‌وکار آینده» می‌نامد.\nاو همچنین در مورد انکار ادعاهای بیمه‌ای UnitedHealthcare صحبت می‌کند و به ستین کولبر می‌گوید که باید در مسیر خود باقی بماند.\n\n📌 نکات مهم:\n• جولن اولِور در برنامه‌ی Last Week Tonight به دایوید الی‌سون اشاره کرد\n• او در مورد انکار ادعاهای بیمه‌ای UnitedHealthcare صحبت کرد\n\n#سینما #فیلم\n\n🔗 منبع: Deadline\nhttps://deadline.com/2026/09/john-oliver-business-daddy-david-ellison-stephen-colbert-1237109634",
-      "analytics": {
-        "views": null,
-        "forwards": null,
-        "reactions": null,
-        "source": "unavailable_via_bot_api"
-      }
-    },
-    {
       "news_id": "1a770070dbe202d592086ebc",
       "story_id": "994a8501bcea3054",
       "source": "The Guardian",
@@ -25960,6 +25908,58 @@
         "reactions": null,
         "source": "unavailable_via_bot_api"
       }
+    },
+    {
+      "news_id": "8ba506bc086ff87c1f252cae",
+      "story_id": "2dab27f061140de2",
+      "source": "Variety Film",
+      "sources": [
+        "Variety Film"
+      ],
+      "multi_source_count": 1,
+      "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749",
+      "title": "Peter Walker, Marlboro Man and ‘Somerset’ Actor, Dies at 99",
+      "category": "actors_directors",
+      "score": 43.94,
+      "freshness": 82.0,
+      "credibility": 96.0,
+      "audience_interest": 66.0,
+      "potential_engagement": 45.0,
+      "verification_confidence": 0.58,
+      "is_breaking": true,
+      "entities": [
+        "peter walker",
+        "marlboro man",
+        "somerset",
+        "actor",
+        "dies",
+        "west haven",
+        "medical center",
+        "connecticut",
+        "walker",
+        "susan thomas walker",
+        "variety",
+        "instagram"
+      ],
+      "hook": "پیتر واکر، چهره مارلبورو، درگذشت در سن ۹۹ سالگی",
+      "hooks": [
+        "مردی که مارلبورو را به تصویر کشید، درگذشت",
+        "پیتر واکر، ستاره Somerset، درگذشت در سن ۹۹"
+      ],
+      "confidence": "high",
+      "supported_claims": [
+        "پیتر واکر چهره تبلیغاتی مارلبورو در دهه ۱۹۵۰ بود"
+      ],
+      "status": "published",
+      "telegram_message_id": 672,
+      "published_at": "2027-01-01T13:28:39.325260+00:00",
+      "text": "پیتر واکر، چهره مارلبورو، درگذشت در سن ۹۹ سالگی\n\n🎬 پیتر واکر، چهره مارلبورو و بازیگر Somerset، درگذشت\n\nپیتر واکر، بازیگر و چهره تبلیغاتی مارلبورو در دهه ۱۹۵۰، در ۱۲ دسامبر در مرکز پزشکی VA West Haven در کنتیکت درگذشت. او ۹۹ ساله بود.\nخواهر پسرش، سوزان توماس واکر، مرگ او را به Variety تأیید کرد و در همان روز پست معشوقه‌ای در اینستاگرام با عنوان «پر شده با…» منتشر کرد.\n\n📌 نکات مهم:\n• پیتر واکر، ۹۹ ساله، بازیگر و چهره تبلیغاتی مارلبورو در دهه ۱۹۵۰، درگذشت\n• خواهر پسرش، سوزان توماس واکر، مرگ او را به Variety تأیید کرد و در همان روز پست معشوقه‌ای در اینستاگرام منتشر کرد\n\n#سینما #فیلم\n\n🔗 منبع: Variety Film\nhttps://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749",
+      "analytics": {
+        "views": null,
+        "forwards": null,
+        "reactions": null,
+        "source": "unavailable_via_bot_api"
+      }
     }
   ],
   "seen_news_ids": [
@@ -26628,7 +26628,8 @@
     "7dbf9e210e300094ef8e0c66",
     "a7880ff150e67244d75f94f5",
     "406b693e46aff78ab93561fc",
-    "0d4dca6c089fcfb029c327f0"
+    "0d4dca6c089fcfb029c327f0",
+    "8ba506bc086ff87c1f252cae"
   ],
   "seen_urls": [
     "https://variety.com/2026/tv/news/india-epic-studios-rusk-media-50-title-vertical-drama-deal-1236838805",
@@ -27296,7 +27297,8 @@
     "https://variety.com/2026/film/features/pendulum-director-grew-up-hippie-cult-1236986570",
     "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100",
     "https://deadline.com/2026/12/caroline-thompson-dead-1237260827",
-    "https://deadline.com/lists/top-10-genre-films-2026"
+    "https://deadline.com/lists/top-10-genre-films-2026",
+    "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749"
   ],
   "category_stats": {
     "movie_news": {
@@ -27306,7 +27308,7 @@
       "samples_with_metrics": 0
     },
     "actors_directors": {
-      "published": 287,
+      "published": 288,
       "avg_views": null,
       "avg_reactions": null,
       "samples_with_metrics": 0
@@ -27401,7 +27403,7 @@
       "published": 15
     },
     "13": {
-      "published": 42
+      "published": 43
     },
     "17": {
       "published": 54
@@ -27432,64 +27434,6 @@
     }
   },
   "weekly_reports": [
-    {
-      "generated_at": "2026-12-21T23:22:40.389558+00:00",
-      "version": 2,
-      "posts": 100,
-      "average_views": null,
-      "best_category": "movie_news",
-      "worst_category": "awards_festivals",
-      "best_hook": null,
-      "top_news": [
-        {
-          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
-          "category": "movie_news",
-          "score": 95.79,
-          "multi_source_count": 4
-        },
-        {
-          "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-          "category": "movie_news",
-          "score": 90.81,
-          "multi_source_count": 2
-        },
-        {
-          "title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        },
-        {
-          "title": "V And Soledad O’Brien Join Oscar Contender ‘Comparsa’ As Executive Producers",
-          "category": "movie_news",
-          "score": 89.56,
-          "multi_source_count": 2
-        }
-      ],
-      "entity_memory_size": 409,
-      "growth": null,
-      "recommended_strategy": {
-        "exploration_rate": 0.3,
-        "category_weights": {
-          "movie_news": 30,
-          "actors_directors": 20,
-          "upcoming_movies": 15,
-          "trailers_first_look": 10,
-          "box_office": 10,
-          "awards_festivals": 5,
-          "streaming": 5,
-          "short_analysis": 5,
-          "breaking_news": 0,
-          "controversy": 0
-        }
-      }
-    },
     {
       "generated_at": "2026-12-22T02:01:46.996991+00:00",
       "version": 2,
@@ -30447,6 +30391,64 @@
           "controversy": 0
         }
       }
+    },
+    {
+      "generated_at": "2027-01-01T13:28:39.325373+00:00",
+      "version": 2,
+      "posts": 100,
+      "average_views": null,
+      "best_category": "actors_directors",
+      "worst_category": "upcoming_movies",
+      "best_hook": null,
+      "top_news": [
+        {
+          "title": "Robert Pattinson’s ‘Primetime’ Gets HBO Max Streaming Release Date",
+          "category": "movie_news",
+          "score": 95.79,
+          "multi_source_count": 4
+        },
+        {
+          "title": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
+          "category": "movie_news",
+          "score": 89.56,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "category": "movie_news",
+          "score": 88.31,
+          "multi_source_count": 2
+        },
+        {
+          "title": "‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        },
+        {
+          "title": "Peter M. Hoffman Dies: Former Carolco Pictures CEO And Seven Arts Founder Was 77",
+          "category": "movie_news",
+          "score": 87.06,
+          "multi_source_count": 2
+        }
+      ],
+      "entity_memory_size": 407,
+      "growth": null,
+      "recommended_strategy": {
+        "exploration_rate": 0.3,
+        "category_weights": {
+          "movie_news": 30,
+          "actors_directors": 20,
+          "upcoming_movies": 15,
+          "trailers_first_look": 10,
+          "box_office": 10,
+          "awards_festivals": 5,
+          "streaming": 5,
+          "short_analysis": 5,
+          "breaking_news": 0,
+          "controversy": 0
+        }
+      }
     }
   ],
   "analytics_snapshots": [],
@@ -31114,9 +31116,100 @@
     "aa72abd08f575fa6",
     "b6b6bd2cef47d792",
     "f18f9d0ebc29024b",
-    "e062ac85ee4e722b"
+    "e062ac85ee4e722b",
+    "2dab27f061140de2"
   ],
   "entity_memory": {
+    "dies": {
+      "count": 15,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "movie_news",
+        "awards_festivals",
+        "actors_directors"
+      ]
+    },
+    "actor": {
+      "count": 5,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "actors_directors",
+        "movie_news"
+      ]
+    },
+    "peter walker": {
+      "count": 2,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "marlboro man": {
+      "count": 2,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "somerset": {
+      "count": 2,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "movie_news",
+        "actors_directors"
+      ]
+    },
+    "west haven": {
+      "count": 1,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "medical center": {
+      "count": 1,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "connecticut": {
+      "count": 1,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "walker": {
+      "count": 1,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "susan thomas walker": {
+      "count": 1,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "variety": {
+      "count": 1,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
+    "instagram": {
+      "count": 1,
+      "last_seen": "2027-01-01T13:28:39.325294+00:00",
+      "categories": [
+        "actors_directors"
+      ]
+    },
     "the odyssey": {
       "count": 2,
       "last_seen": "2027-01-01T01:19:29.838942+00:00",
@@ -31509,37 +31602,6 @@
         "movie_news"
       ]
     },
-    "dies": {
-      "count": 14,
-      "last_seen": "2026-12-31T00:57:52.669399+00:00",
-      "categories": [
-        "movie_news",
-        "awards_festivals",
-        "actors_directors"
-      ]
-    },
-    "actor": {
-      "count": 4,
-      "last_seen": "2026-12-31T00:57:52.669399+00:00",
-      "categories": [
-        "actors_directors",
-        "movie_news"
-      ]
-    },
-    "peter walker": {
-      "count": 1,
-      "last_seen": "2026-12-31T00:57:52.669399+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "marlboro man": {
-      "count": 1,
-      "last_seen": "2026-12-31T00:57:52.669399+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
     "television": {
       "count": 1,
       "last_seen": "2026-12-31T00:57:52.669399+00:00",
@@ -31583,13 +31645,6 @@
       ]
     },
     "valerie": {
-      "count": 1,
-      "last_seen": "2026-12-31T00:57:52.669399+00:00",
-      "categories": [
-        "movie_news"
-      ]
-    },
-    "somerset": {
       "count": 1,
       "last_seen": "2026-12-31T00:57:52.669399+00:00",
       "categories": [
@@ -33919,55 +33974,6 @@
       "last_seen": "2026-12-23T16:15:32.342379+00:00",
       "categories": [
         "movie_news"
-      ]
-    },
-    "bollywood star govinda": {
-      "count": 1,
-      "last_seen": "2026-12-23T12:04:23.410010+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "confirmed": {
-      "count": 1,
-      "last_seen": "2026-12-23T12:04:23.410010+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "alliance": {
-      "count": 1,
-      "last_seen": "2026-12-23T12:04:23.410010+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "prime video unveils": {
-      "count": 1,
-      "last_seen": "2026-12-23T12:04:23.410010+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "prime video": {
-      "count": 1,
-      "last_seen": "2026-12-23T12:04:23.410010+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "govinda": {
-      "count": 1,
-      "last_seen": "2026-12-23T12:04:23.410010+00:00",
-      "categories": [
-        "actors_directors"
-      ]
-    },
-    "contestants": {
-      "count": 1,
-      "last_seen": "2026-12-23T12:04:23.410010+00:00",
-      "categories": [
-        "actors_directors"
       ]
     }
   },
